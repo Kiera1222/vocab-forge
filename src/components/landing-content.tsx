@@ -48,7 +48,7 @@ export function LandingContent() {
           </h1>
           <p className="max-w-md text-base leading-relaxed text-muted-foreground">
             Drill exam vocabulary by language. Choose a course and practice by
-            CEFR, JLPT, TOPIK, ALPT, or LatinCert level.
+            CEFR, JLPT, TOPIK, ALPT, LatinCert, or TORFL level.
           </p>
         </header>
 

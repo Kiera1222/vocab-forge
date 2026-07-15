@@ -8,6 +8,7 @@ import jaVocab from "@/data/ja/vocabulary.json";
 import koVocab from "@/data/ko/vocabulary.json";
 import arVocab from "@/data/ar/vocabulary.json";
 import laVocab from "@/data/la/vocabulary.json";
+import ruVocab from "@/data/ru/vocabulary.json";
 import {
   ALL_LEVELS,
   CEFR_LEVELS,
@@ -27,6 +28,7 @@ const BANKS: Record<LanguageCode, VocabularyWord[]> = {
   ko: koVocab as VocabularyWord[],
   ar: arVocab as VocabularyWord[],
   la: laVocab as VocabularyWord[],
+  ru: ruVocab as VocabularyWord[],
 };
 
 export function getVocabulary(lang: LanguageCode): VocabularyWord[] {

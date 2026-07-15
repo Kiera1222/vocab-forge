@@ -10,7 +10,8 @@
     "vocab:rebuild": "node scripts/rebuild-vocabulary.mjs",
     "vocab:romance": "node scripts/build-romance-vocab.mjs",
     "vocab:asian": "node scripts/build-asian-vocab.mjs",
-    "vocab:ar-la": "node scripts/build-ar-la-vocab.mjs"
+    "vocab:ar-la": "node scripts/build-ar-la-vocab.mjs",
+    "vocab:russian": "node scripts/build-russian-vocab.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",

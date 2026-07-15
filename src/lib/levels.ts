@@ -43,6 +43,8 @@ export function getLevelFrameworkLabel(lang: LanguageCode): string {
       return "ALPT levels";
     case "la":
       return "LatinCert levels";
+    case "ru":
+      return "TORFL levels";
     default:
       return "CEFR levels";
   }

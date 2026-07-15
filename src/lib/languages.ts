@@ -120,6 +120,17 @@ export const LANGUAGES: LanguageConfig[] = [
     levels: [...CEFR_LEVELS],
     levelLabel: getLevelFrameworkLabel("la"),
   },
+  {
+    code: "ru",
+    name: "Russian",
+    native: "Русский",
+    framework: "TORFL (ТРКИ) A1–C2",
+    description: "TORFL / ТРКИ vocabulary practice from A1 to C2",
+    available: true,
+    homeTitle: "Russian Vocab Drill",
+    levels: [...CEFR_LEVELS],
+    levelLabel: getLevelFrameworkLabel("ru"),
+  },
 ];
 
 export const LANGUAGE_CODES = LANGUAGES.map((l) => l.code);
