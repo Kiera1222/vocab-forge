@@ -98,6 +98,28 @@ export const LANGUAGES: LanguageConfig[] = [
     levels: [...TOPIK_LEVELS],
     levelLabel: getLevelFrameworkLabel("ko"),
   },
+  {
+    code: "ar",
+    name: "Arabic",
+    native: "العربية",
+    framework: "ALPT A1–C2",
+    description: "ALPT vocabulary practice, supplemented with CIMA / Hamza profiles",
+    available: true,
+    homeTitle: "Arabic Vocab Drill",
+    levels: [...CEFR_LEVELS],
+    levelLabel: getLevelFrameworkLabel("ar"),
+  },
+  {
+    code: "la",
+    name: "Latin",
+    native: "Latina",
+    framework: "LatinCert A1–C2",
+    description: "LatinCert vocabulary practice, supplemented with Latinum lists",
+    available: true,
+    homeTitle: "Latin Vocab Drill",
+    levels: [...CEFR_LEVELS],
+    levelLabel: getLevelFrameworkLabel("la"),
+  },
 ];
 
 export const LANGUAGE_CODES = LANGUAGES.map((l) => l.code);

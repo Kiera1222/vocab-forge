@@ -218,7 +218,11 @@ export function QuizContent({ lang }: { lang: LanguageCode }) {
 
         <main className="space-y-12">
           <div className="py-8 text-center">
-            <p className="text-4xl font-light tracking-tight">
+            <p
+              className="text-4xl font-light tracking-tight"
+              dir={lang === "ar" ? "rtl" : undefined}
+              lang={lang === "ar" ? "ar" : undefined}
+            >
               {formatWord(currentQuestion.word, lang)}
             </p>
           </div>
@@ -271,7 +275,10 @@ export function QuizContent({ lang }: { lang: LanguageCode }) {
                     key={option.id}
                     className="flex justify-between gap-4 text-sm"
                   >
-                    <span className="text-muted-foreground">
+                    <span
+                      className="text-muted-foreground"
+                      dir={lang === "ar" ? "rtl" : undefined}
+                    >
                       {formatWord(option, lang)}
                     </span>
                     <span className="text-right">{option.english}</span>

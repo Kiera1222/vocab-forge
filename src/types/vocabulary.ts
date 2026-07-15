@@ -1,4 +1,13 @@
-export type LanguageCode = "de" | "fr" | "es" | "pt" | "it" | "ja" | "ko";
+export type LanguageCode =
+  | "de"
+  | "fr"
+  | "es"
+  | "pt"
+  | "it"
+  | "ja"
+  | "ko"
+  | "ar"
+  | "la";
 
 export type CefrLevel = "A1" | "A2" | "B1" | "B2" | "C1" | "C2";
 export type JlptLevel = "N5" | "N4" | "N3" | "N2" | "N1";

@@ -136,7 +136,13 @@ export function StatsContent({ lang }: { lang: LanguageCode }) {
                     className="flex items-center justify-between rounded-2xl border border-border px-5 py-4"
                   >
                     <div>
-                      <p className="font-medium">{formatWord(word, lang)}</p>
+                      <p
+                        className="font-medium"
+                        dir={lang === "ar" ? "rtl" : undefined}
+                        lang={lang === "ar" ? "ar" : undefined}
+                      >
+                        {formatWord(word, lang)}
+                      </p>
                       <p className="text-sm text-muted-foreground">
                         {word.english}
                       </p>

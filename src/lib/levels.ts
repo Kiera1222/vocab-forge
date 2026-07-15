@@ -39,6 +39,10 @@ export function getLevelFrameworkLabel(lang: LanguageCode): string {
       return "JLPT levels";
     case "ko":
       return "TOPIK levels";
+    case "ar":
+      return "ALPT levels";
+    case "la":
+      return "LatinCert levels";
     default:
       return "CEFR levels";
   }
