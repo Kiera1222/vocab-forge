@@ -7,45 +7,90 @@ import { Badge } from "@/components/ui/badge";
 import { LevelCompletionList } from "@/components/level-completion";
 import { getLanguage } from "@/lib/languages";
 import { formatLevelLabel } from "@/lib/levels";
+import { PHRASE_LEVELS } from "@/data/phrases";
 import {
   getCompletionByLevel,
   getOverallCompletion,
   getWrongAnswers,
 } from "@/lib/storage";
+import {
+  getPhraseCompletionByLevel,
+  getPhraseOverallCompletion,
+  getPhraseWrongAnswers,
+} from "@/lib/phrases-storage";
 import { QUIZ_COUNTS } from "@/lib/quiz";
 import type { LanguageCode, Level, LevelCompletion } from "@/types/vocabulary";
+import type { PhraseCompletion, PhraseLevel } from "@/types/phrases";
 
 export function HomeContent({ lang }: { lang: LanguageCode }) {
   const config = getLanguage(lang)!;
-  const levels = config.levels;
+  const isGerman = lang === "de";
+  const [quizType, setQuizType] = useState<"vocab" | "phrases">("vocab");
   const [selectedCount, setSelectedCount] = useState<number>(10);
-  const [selectedLevels, setSelectedLevels] = useState<Level[]>([]);
-  const [wrongCount, setWrongCount] = useState(0);
-  const [completion, setCompletion] = useState<LevelCompletion[]>([]);
-  const [overall, setOverall] = useState({ mastered: 0, total: 0, percent: 0 });
+  const [selectedWordLevels, setSelectedWordLevels] = useState<Level[]>([]);
+  const [selectedPhraseLevels, setSelectedPhraseLevels] = useState<PhraseLevel[]>([]);
+  const [wordWrongCount, setWordWrongCount] = useState(0);
+  const [phraseWrongCount, setPhraseWrongCount] = useState(0);
+  const [wordCompletion, setWordCompletion] = useState<LevelCompletion[]>([]);
+  const [phraseCompletion, setPhraseCompletion] = useState<PhraseCompletion[]>([]);
+  const [wordOverall, setWordOverall] = useState({ mastered: 0, total: 0, percent: 0 });
+  const [phraseOverall, setPhraseOverall] = useState({
+    mastered: 0,
+    total: 0,
+    percent: 0,
+  });
 
   useEffect(() => {
-    setWrongCount(getWrongAnswers(lang).length);
-    setCompletion(getCompletionByLevel(lang));
-    setOverall(getOverallCompletion(lang));
+    setWordWrongCount(getWrongAnswers(lang).length);
+    setWordCompletion(getCompletionByLevel(lang));
+    setWordOverall(getOverallCompletion(lang));
+    if (isGerman) {
+      setPhraseWrongCount(getPhraseWrongAnswers().length);
+      setPhraseCompletion(getPhraseCompletionByLevel());
+      setPhraseOverall(getPhraseOverallCompletion());
+    }
   }, [lang]);
 
-  const toggleLevel = (level: Level) => {
-    setSelectedLevels((prev) =>
+  const toggleWordLevel = (level: Level) => {
+    setSelectedWordLevels((prev) =>
       prev.includes(level)
         ? prev.filter((l) => l !== level)
         : [...prev, level]
     );
   };
 
+  const togglePhraseLevel = (level: PhraseLevel) => {
+    setSelectedPhraseLevels((prev) =>
+      prev.includes(level)
+        ? prev.filter((l) => l !== level)
+        : [...prev, level]
+    );
+  };
+
+  const levels = quizType === "phrases" ? PHRASE_LEVELS : config.levels;
+  const selectedLevels =
+    quizType === "phrases" ? selectedPhraseLevels : selectedWordLevels;
   const hasLevels = selectedLevels.length > 0;
   const levelsQuery = selectedLevels.join(",");
+
   const quizHref = hasLevels
-    ? `/${lang}/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+    ? quizType === "phrases"
+      ? `/de/phrases/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+      : `/${lang}/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
     : "#";
   const wrongOnlyHref = hasLevels
-    ? `/${lang}/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+    ? quizType === "phrases"
+      ? `/de/phrases/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+      : `/${lang}/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
     : "#";
+
+  const activeWrongCount = quizType === "phrases" ? phraseWrongCount : wordWrongCount;
+  const activeCompletion = quizType === "phrases" ? phraseCompletion : wordCompletion;
+  const activeOverall = quizType === "phrases" ? phraseOverall : wordOverall;
+  const isLevelSelected = (level: Level | PhraseLevel) =>
+    quizType === "phrases"
+      ? selectedPhraseLevels.includes(level as PhraseLevel)
+      : selectedWordLevels.includes(level as Level);
 
   return (
     <div className="flex flex-1 flex-col items-center justify-center px-6 py-16">
@@ -59,17 +104,47 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
           <h1 className="text-3xl font-light tracking-tight text-foreground">
             {config.homeTitle}
           </h1>
-          <p className="text-sm text-muted-foreground">{config.framework}</p>
+          <p className="text-sm text-muted-foreground">
+            {quizType === "phrases" ? "German phrases & idioms" : config.framework}
+          </p>
+          {isGerman ? (
+            <div className="flex justify-center">
+              <div className="inline-flex items-center gap-1 rounded-full border border-border bg-card p-1">
+                <button
+                  type="button"
+                  onClick={() => setQuizType("vocab")}
+                  className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
+                    quizType === "vocab"
+                      ? "bg-foreground text-background"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  Words
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setQuizType("phrases")}
+                  className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
+                    quizType === "phrases"
+                      ? "bg-foreground text-background"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  Phrases
+                </button>
+              </div>
+            </div>
+          ) : null}
         </header>
 
         <section className="space-y-4">
           <div className="flex items-end justify-between">
             <p className="text-sm text-muted-foreground">Bank completion</p>
             <p className="text-sm tabular-nums text-foreground">
-              {overall.mastered}/{overall.total} · {overall.percent}%
+              {activeOverall.mastered}/{activeOverall.total} · {activeOverall.percent}%
             </p>
           </div>
-          <LevelCompletionList rows={completion} lang={lang} />
+          <LevelCompletionList rows={activeCompletion} lang={lang} />
           <p className="text-xs text-muted-foreground">
             Only correct answers count. Mistakes and review words do not.
           </p>
@@ -96,15 +171,21 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
         </section>
 
         <section className="space-y-4">
-          <p className="text-sm text-muted-foreground">{config.levelLabel}</p>
+          <p className="text-sm text-muted-foreground">
+            {quizType === "phrases" ? "CEFR levels" : config.levelLabel}
+          </p>
           <div className="flex flex-wrap gap-2">
             {levels.map((level) => (
               <button
                 key={level}
                 type="button"
-                onClick={() => toggleLevel(level)}
+                onClick={() =>
+                  quizType === "phrases"
+                    ? togglePhraseLevel(level as PhraseLevel)
+                    : toggleWordLevel(level as Level)
+                }
                 className={`rounded-full px-4 py-2 text-sm transition-colors ${
-                  selectedLevels.includes(level)
+                  isLevelSelected(level as Level | PhraseLevel)
                     ? "bg-foreground text-background"
                     : "bg-muted text-muted-foreground hover:bg-muted/80"
                 }`}
@@ -121,7 +202,7 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
               href={quizHref}
               className="h-14 w-full rounded-2xl text-base font-normal"
             >
-              Start quiz
+              {quizType === "phrases" ? "Start phrase quiz" : "Start quiz"}
             </LinkButton>
           ) : (
             <LinkButton
@@ -129,11 +210,11 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
               aria-disabled
               className="h-14 w-full rounded-2xl text-base font-normal pointer-events-none opacity-50"
             >
-              Start quiz
+              {quizType === "phrases" ? "Start phrase quiz" : "Start quiz"}
             </LinkButton>
           )}
 
-          {wrongCount > 0 && hasLevels ? (
+          {activeWrongCount > 0 && hasLevels ? (
             <LinkButton
               href={wrongOnlyHref}
               variant="outline"
@@ -141,7 +222,7 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
             >
               Review mistakes
               <Badge variant="secondary" className="ml-2 rounded-full">
-                {wrongCount}
+                {activeWrongCount}
               </Badge>
             </LinkButton>
           ) : (
@@ -156,11 +237,11 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
           )}
 
           <LinkButton
-            href={`/${lang}/stats`}
+            href={quizType === "phrases" ? "/de/phrases/stats" : `/${lang}/stats`}
             variant="ghost"
             className="h-12 w-full rounded-2xl text-base font-normal text-muted-foreground"
           >
-            View stats
+            {quizType === "phrases" ? "View phrase stats" : "View stats"}
           </LinkButton>
         </section>
       </div>
