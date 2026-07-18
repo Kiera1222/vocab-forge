@@ -1,4 +1,4 @@
-import { getPhrasesByLevels, PHRASE_LEVELS } from "@/data/phrases";
+import { getPhraseLevels, getPhrasesByLevels } from "@/data/phrases";
 import { getPhraseWrongAnswers } from "@/lib/phrases-storage";
 import type {
   PhraseItem,
@@ -6,7 +6,7 @@ import type {
   PhraseQuizConfig,
   PhraseQuizQuestion,
 } from "@/types/phrases";
-import type { QuizMode } from "@/types/vocabulary";
+import type { LanguageCode, QuizMode } from "@/types/vocabulary";
 import { QUIZ_COUNTS } from "@/lib/quiz";
 
 function shuffle<T>(array: T[]): T[] {
@@ -76,11 +76,14 @@ function buildQuestion(
 export function generatePhraseQuiz(
   config: PhraseQuizConfig
 ): PhraseQuizQuestion[] {
-  const { count, mode, levels } = config;
-  const pool = getPhrasesByLevels(levels);
+  const { count, mode, levels, lang } = config;
+  const pool = getPhrasesByLevels(
+    lang,
+    levels.length > 0 ? levels : getPhraseLevels(lang)
+  );
   if (pool.length === 0) return [];
 
-  const wrongIds = new Set(getPhraseWrongAnswers().map((e) => e.phraseId));
+  const wrongIds = new Set(getPhraseWrongAnswers(lang).map((e) => e.phraseId));
   const wrongItems = pool.filter((p) => wrongIds.has(p.id));
   const newItems = pool.filter((p) => !wrongIds.has(p.id));
 
@@ -106,7 +109,8 @@ export function generatePhraseQuiz(
 }
 
 export function parsePhraseQuizConfig(
-  searchParams: URLSearchParams
+  searchParams: URLSearchParams,
+  lang: LanguageCode
 ): PhraseQuizConfig {
   const countParam = parseInt(searchParams.get("count") ?? "10", 10);
   const count = QUIZ_COUNTS.includes(countParam as (typeof QUIZ_COUNTS)[number])
@@ -114,10 +118,10 @@ export function parsePhraseQuizConfig(
     : 10;
   const mode = (searchParams.get("mode") ?? "mixed") as QuizMode;
   const validMode: QuizMode = mode === "wrong-only" ? "wrong-only" : "mixed";
-  const valid = new Set<string>(PHRASE_LEVELS);
+  const valid = new Set<string>(getPhraseLevels(lang));
   const levelsParam = searchParams.get("levels");
   const levels: PhraseLevel[] = levelsParam
     ? (levelsParam.split(",").filter((l) => valid.has(l)) as PhraseLevel[])
     : [];
-  return { count, mode: validMode, levels };
+  return { lang, count, mode: validMode, levels };
 }

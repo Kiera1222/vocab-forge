@@ -10,7 +10,7 @@ export default function GermanPhrasesQuizPage() {
         </div>
       }
     >
-      <PhrasesQuizContent />
+      <PhrasesQuizContent lang="de" />
     </Suspense>
   );
 }

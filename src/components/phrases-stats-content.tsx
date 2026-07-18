@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { LevelCompletionList } from "@/components/level-completion";
-import { getPhraseById, PHRASE_LEVELS } from "@/data/phrases";
+import { getPhraseById, getPhraseLevels } from "@/data/phrases";
 import {
   clearPhraseStats,
   clearPhraseWrongAnswers,
@@ -15,19 +15,21 @@ import {
   getPhraseWrongAnswers,
 } from "@/lib/phrases-storage";
 import type { PhraseCompletion, PhraseWrongEntry } from "@/types/phrases";
+import type { LanguageCode } from "@/types/vocabulary";
 
-export function PhrasesStatsContent() {
-  const [stats, setStats] = useState(() => getPhraseStats());
+export function PhrasesStatsContent({ lang }: { lang: LanguageCode }) {
+  const phraseLevels = getPhraseLevels(lang);
+  const [stats, setStats] = useState(() => getPhraseStats(lang));
   const [wrongAnswers, setWrongAnswers] = useState<PhraseWrongEntry[]>([]);
   const [completion, setCompletion] = useState<PhraseCompletion[]>([]);
   const [overall, setOverall] = useState({ mastered: 0, total: 0, percent: 0 });
 
   useEffect(() => {
-    setStats(getPhraseStats());
-    setWrongAnswers(getPhraseWrongAnswers());
-    setCompletion(getPhraseCompletionByLevel());
-    setOverall(getPhraseOverallCompletion());
-  }, []);
+    setStats(getPhraseStats(lang));
+    setWrongAnswers(getPhraseWrongAnswers(lang));
+    setCompletion(getPhraseCompletionByLevel(lang));
+    setOverall(getPhraseOverallCompletion(lang));
+  }, [lang]);
 
   const accuracy =
     stats.totalAnswered > 0
@@ -39,7 +41,7 @@ export function PhrasesStatsContent() {
       <div className="mx-auto w-full max-w-md space-y-10">
         <header className="space-y-4">
           <Link
-            href="/de/phrases"
+            href={`/${lang}`}
             className="text-sm text-muted-foreground hover:text-foreground"
           >
             ← Back to phrases
@@ -54,7 +56,7 @@ export function PhrasesStatsContent() {
               {overall.mastered}/{overall.total} · {overall.percent}%
             </p>
           </div>
-          <LevelCompletionList rows={completion} lang="de" />
+          <LevelCompletionList rows={completion} lang={lang} />
         </section>
 
         <section className="grid grid-cols-2 gap-4">
@@ -69,7 +71,7 @@ export function PhrasesStatsContent() {
             Session accuracy by level
           </h2>
           <div className="space-y-3">
-            {PHRASE_LEVELS.map((level) => {
+            {phraseLevels.map((level) => {
               const row = stats.levelStats[level];
               const rate =
                 row.answered > 0
@@ -110,10 +112,10 @@ export function PhrasesStatsContent() {
                 variant="ghost"
                 className="h-8 text-xs"
                 onClick={() => {
-                  clearPhraseWrongAnswers();
+                  clearPhraseWrongAnswers(lang);
                   setWrongAnswers([]);
-                  setCompletion(getPhraseCompletionByLevel());
-                  setOverall(getPhraseOverallCompletion());
+                  setCompletion(getPhraseCompletionByLevel(lang));
+                  setOverall(getPhraseOverallCompletion(lang));
                 }}
               >
                 Clear
@@ -121,7 +123,7 @@ export function PhrasesStatsContent() {
             </div>
             <ul className="space-y-3">
               {wrongAnswers.slice(0, 40).map((entry) => {
-                const item = getPhraseById(entry.phraseId);
+                const item = getPhraseById(lang, entry.phraseId);
                 if (!item) return null;
                 return (
                   <li
@@ -143,10 +145,10 @@ export function PhrasesStatsContent() {
           variant="outline"
           className="h-12 w-full rounded-2xl"
           onClick={() => {
-            clearPhraseStats();
-            setStats(getPhraseStats());
-            setCompletion(getPhraseCompletionByLevel());
-            setOverall(getPhraseOverallCompletion());
+            clearPhraseStats(lang);
+            setStats(getPhraseStats(lang));
+            setCompletion(getPhraseCompletionByLevel(lang));
+            setOverall(getPhraseOverallCompletion(lang));
           }}
         >
           Reset phrase stats

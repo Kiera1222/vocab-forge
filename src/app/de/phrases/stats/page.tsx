@@ -1,5 +1,5 @@
 import { PhrasesStatsContent } from "@/components/phrases-stats-content";
 
 export default function GermanPhrasesStatsPage() {
-  return <PhrasesStatsContent />;
+  return <PhrasesStatsContent lang="de" />;
 }

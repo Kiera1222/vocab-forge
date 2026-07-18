@@ -23,6 +23,7 @@ import type {
   PhraseCompletion,
   PhraseQuizQuestion,
 } from "@/types/phrases";
+import type { LanguageCode } from "@/types/vocabulary";
 
 type AnswerState = "idle" | "answered";
 
@@ -40,11 +41,11 @@ function renderSentence(sentenceDe: string): ReactNode {
   ));
 }
 
-export function PhrasesQuizContent() {
+export function PhrasesQuizContent({ lang }: { lang: LanguageCode }) {
   const searchParams = useSearchParams();
   const config = useMemo(
-    () => parsePhraseQuizConfig(searchParams),
-    [searchParams]
+    () => parsePhraseQuizConfig(searchParams, lang),
+    [searchParams, lang]
   );
 
   const [questions, setQuestions] = useState<PhraseQuizQuestion[]>([]);
@@ -60,9 +61,9 @@ export function PhrasesQuizContent() {
 
   const refreshCompletion = useCallback(() => {
     const levels = config.levels.length > 0 ? config.levels : undefined;
-    setCompletion(getPhraseCompletionByLevel(levels));
-    setOverall(getPhraseOverallCompletion(levels));
-  }, [config.levels]);
+    setCompletion(getPhraseCompletionByLevel(lang, levels));
+    setOverall(getPhraseOverallCompletion(lang, levels));
+  }, [config.levels, lang]);
 
   useEffect(() => {
     setQuestions(generatePhraseQuiz(config));
@@ -88,16 +89,16 @@ export function PhrasesQuizContent() {
       setAnswerState("answered");
       setAnsweredCount((n) => n + 1);
       if (isCorrect) setCorrectCount((n) => n + 1);
-      recordPhraseAnswer(current.item.id, isCorrect);
-      updatePhraseStats(isCorrect, current.item.level);
+      recordPhraseAnswer(lang, current.item.id, isCorrect);
+      updatePhraseStats(lang, isCorrect, current.item.level);
       refreshCompletion();
     },
-    [answerState, current, refreshCompletion]
+    [answerState, current, refreshCompletion, lang]
   );
 
   const handleNext = useCallback(() => {
     if (currentIndex + 1 >= questions.length) {
-      incrementPhraseSessions();
+      incrementPhraseSessions(lang);
       setFinished(true);
       return;
     }
@@ -135,7 +136,7 @@ export function PhrasesQuizContent() {
               ? "No mistakes to review yet"
               : "No questions available"}
         </p>
-        <LinkButton href="/de/phrases" variant="outline" className="rounded-2xl">
+        <LinkButton href={`/${lang}`} variant="outline" className="rounded-2xl">
           Back to phrases
         </LinkButton>
       </div>
@@ -164,7 +165,7 @@ export function PhrasesQuizContent() {
               Try again
             </Button>
             <LinkButton
-              href="/de/phrases"
+              href={`/${lang}`}
               variant="outline"
               className="h-14 rounded-2xl text-base font-normal"
             >
@@ -182,7 +183,7 @@ export function PhrasesQuizContent() {
         <header className="space-y-4">
           <div className="flex items-center justify-between gap-3">
             <Link
-              href="/de/phrases"
+              href={`/${lang}`}
               className="text-sm text-muted-foreground hover:text-foreground"
             >
               ← Phrases
@@ -206,7 +207,7 @@ export function PhrasesQuizContent() {
             </div>
           </div>
           <Progress value={progress} className="h-1.5" />
-          <LevelCompletionList rows={completion} compact lang="de" />
+          <LevelCompletionList rows={completion} compact lang={lang} />
         </header>
 
         <main className="space-y-8">

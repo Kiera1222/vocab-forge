@@ -5,7 +5,7 @@ import Link from "next/link";
 import { LinkButton } from "@/components/link-button";
 import { Badge } from "@/components/ui/badge";
 import { LevelCompletionList } from "@/components/level-completion";
-import { PHRASE_LEVELS } from "@/data/phrases";
+import { getPhraseLevels } from "@/data/phrases";
 import { QUIZ_COUNTS } from "@/lib/quiz";
 import {
   getPhraseCompletionByLevel,
@@ -13,8 +13,10 @@ import {
   getPhraseWrongAnswers,
 } from "@/lib/phrases-storage";
 import type { PhraseCompletion, PhraseLevel } from "@/types/phrases";
+import type { LanguageCode } from "@/types/vocabulary";
 
-export function PhrasesHomeContent() {
+export function PhrasesHomeContent({ lang }: { lang: LanguageCode }) {
+  const phraseLevels = getPhraseLevels(lang);
   const [selectedCount, setSelectedCount] = useState(10);
   const [selectedLevels, setSelectedLevels] = useState<PhraseLevel[]>([]);
   const [wrongCount, setWrongCount] = useState(0);
@@ -22,10 +24,10 @@ export function PhrasesHomeContent() {
   const [overall, setOverall] = useState({ mastered: 0, total: 0, percent: 0 });
 
   useEffect(() => {
-    setWrongCount(getPhraseWrongAnswers().length);
-    setCompletion(getPhraseCompletionByLevel());
-    setOverall(getPhraseOverallCompletion());
-  }, []);
+    setWrongCount(getPhraseWrongAnswers(lang).length);
+    setCompletion(getPhraseCompletionByLevel(lang));
+    setOverall(getPhraseOverallCompletion(lang));
+  }, [lang]);
 
   const toggleLevel = (level: PhraseLevel) => {
     setSelectedLevels((prev) =>
@@ -36,10 +38,10 @@ export function PhrasesHomeContent() {
   const hasLevels = selectedLevels.length > 0;
   const levelsQuery = selectedLevels.join(",");
   const quizHref = hasLevels
-    ? `/de/phrases/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+    ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
     : "#";
   const wrongOnlyHref = hasLevels
-    ? `/de/phrases/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+    ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
     : "#";
 
   return (
@@ -47,12 +49,12 @@ export function PhrasesHomeContent() {
       <div className="w-full max-w-md space-y-10">
         <header className="space-y-3 text-center">
           <p className="text-sm text-muted-foreground">
-            <Link href="/de" className="hover:text-foreground">
-              ← German vocab
+            <Link href={`/${lang}`} className="hover:text-foreground">
+              ← Back
             </Link>
           </p>
           <h1 className="text-3xl font-light tracking-tight text-foreground">
-            German Phrases & Idioms
+            Phrases & Idioms
           </h1>
           <p className="text-sm text-muted-foreground">
             Fill-in-the-blank · CEFR A1–C2 · separate from word drills
@@ -66,7 +68,7 @@ export function PhrasesHomeContent() {
               {overall.mastered}/{overall.total} · {overall.percent}%
             </p>
           </div>
-          <LevelCompletionList rows={completion} lang="de" />
+          <LevelCompletionList rows={completion} lang={lang} />
         </section>
 
         <section className="space-y-4">
@@ -92,7 +94,7 @@ export function PhrasesHomeContent() {
         <section className="space-y-4">
           <p className="text-sm text-muted-foreground">CEFR levels</p>
           <div className="flex flex-wrap gap-2">
-            {PHRASE_LEVELS.map((level) => (
+            {phraseLevels.map((level) => (
               <button
                 key={level}
                 type="button"
@@ -150,7 +152,7 @@ export function PhrasesHomeContent() {
           )}
 
           <LinkButton
-            href="/de/phrases/stats"
+            href={`/${lang}/phrases/stats`}
             variant="ghost"
             className="h-12 w-full rounded-2xl text-base font-normal text-muted-foreground"
           >

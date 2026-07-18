@@ -4,15 +4,17 @@ import type {
   PhraseQuizStats,
   PhraseWrongEntry,
 } from "@/types/phrases";
-import { PHRASE_LEVELS, getPhrases } from "@/data/phrases";
+import type { LanguageCode } from "@/types/vocabulary";
+import { getPhraseLevels, getPhrases } from "@/data/phrases";
 
-const PREFIX = "de-phrases";
-
-const keys = {
-  wrong: `${PREFIX}-wrong-answers`,
-  stats: `${PREFIX}-stats`,
-  mastered: `${PREFIX}-mastered`,
-};
+function keys(lang: LanguageCode) {
+  const prefix = `${lang}-phrases`;
+  return {
+    wrong: `${prefix}-wrong-answers`,
+    stats: `${prefix}-stats`,
+    mastered: `${prefix}-mastered`,
+  };
+}
 
 function isBrowser(): boolean {
   return typeof window !== "undefined";
@@ -22,7 +24,7 @@ function emptyLevelStats(): Record<
   PhraseLevel,
   { answered: number; correct: number }
 > {
-  return PHRASE_LEVELS.reduce(
+  return (["A1", "A2", "B1", "B2", "C1", "C2", "N5", "N4", "N3", "N2", "N1", "1", "2", "3", "4", "5", "6"] as PhraseLevel[]).reduce(
     (acc, level) => {
       acc[level] = { answered: 0, correct: 0 };
       return acc;
@@ -40,40 +42,44 @@ function emptyStats(): PhraseQuizStats {
   };
 }
 
-export function getPhraseWrongAnswers(): PhraseWrongEntry[] {
+export function getPhraseWrongAnswers(lang: LanguageCode): PhraseWrongEntry[] {
   if (!isBrowser()) return [];
   try {
-    const raw = localStorage.getItem(keys.wrong);
+    const raw = localStorage.getItem(keys(lang).wrong);
     return raw ? (JSON.parse(raw) as PhraseWrongEntry[]) : [];
   } catch {
     return [];
   }
 }
 
-function saveWrong(entries: PhraseWrongEntry[]): void {
+function saveWrong(lang: LanguageCode, entries: PhraseWrongEntry[]): void {
   if (!isBrowser()) return;
-  localStorage.setItem(keys.wrong, JSON.stringify(entries));
+  localStorage.setItem(keys(lang).wrong, JSON.stringify(entries));
 }
 
-export function getPhraseMasteredIds(): Set<string> {
+export function getPhraseMasteredIds(lang: LanguageCode): Set<string> {
   if (!isBrowser()) return new Set();
   try {
-    const raw = localStorage.getItem(keys.mastered);
+    const raw = localStorage.getItem(keys(lang).mastered);
     return raw ? new Set(JSON.parse(raw) as string[]) : new Set();
   } catch {
     return new Set();
   }
 }
 
-function saveMastered(ids: Set<string>): void {
+function saveMastered(lang: LanguageCode, ids: Set<string>): void {
   if (!isBrowser()) return;
-  localStorage.setItem(keys.mastered, JSON.stringify([...ids]));
+  localStorage.setItem(keys(lang).mastered, JSON.stringify([...ids]));
 }
 
-export function recordPhraseAnswer(phraseId: string, isCorrect: boolean): void {
+export function recordPhraseAnswer(
+  lang: LanguageCode,
+  phraseId: string,
+  isCorrect: boolean
+): void {
   if (!isBrowser()) return;
-  const entries = getPhraseWrongAnswers();
-  const mastered = getPhraseMasteredIds();
+  const entries = getPhraseWrongAnswers(lang);
+  const mastered = getPhraseMasteredIds(lang);
   const idx = entries.findIndex((e) => e.phraseId === phraseId);
 
   if (isCorrect) {
@@ -102,18 +108,20 @@ export function recordPhraseAnswer(phraseId: string, isCorrect: boolean): void {
     }
   }
 
-  saveWrong(entries);
-  saveMastered(mastered);
+  saveWrong(lang, entries);
+  saveMastered(lang, mastered);
 }
 
 export function getPhraseCompletionByLevel(
-  levels: PhraseLevel[] = PHRASE_LEVELS
+  lang: LanguageCode,
+  levels: PhraseLevel[] = getPhraseLevels(lang)
 ): PhraseCompletion[] {
-  const bank = getPhrases();
-  const mastered = getPhraseMasteredIds();
-  const wrongIds = new Set(getPhraseWrongAnswers().map((e) => e.phraseId));
+  const actualLevels = levels.length > 0 ? levels : getPhraseLevels(lang);
+  const bank = getPhrases(lang);
+  const mastered = getPhraseMasteredIds(lang);
+  const wrongIds = new Set(getPhraseWrongAnswers(lang).map((e) => e.phraseId));
 
-  return levels.map((level) => {
+  return actualLevels.map((level) => {
     const total = bank.filter((p) => p.level === level).length;
     const masteredCount = bank.filter(
       (p) =>
@@ -129,9 +137,10 @@ export function getPhraseCompletionByLevel(
 }
 
 export function getPhraseOverallCompletion(
+  lang: LanguageCode,
   levels?: PhraseLevel[]
 ): { mastered: number; total: number; percent: number } {
-  const rows = getPhraseCompletionByLevel(levels);
+  const rows = getPhraseCompletionByLevel(lang, levels ?? getPhraseLevels(lang));
   const mastered = rows.reduce((s, r) => s + r.mastered, 0);
   const total = rows.reduce((s, r) => s + r.total, 0);
   return {
@@ -141,10 +150,10 @@ export function getPhraseOverallCompletion(
   };
 }
 
-export function getPhraseStats(): PhraseQuizStats {
+export function getPhraseStats(lang: LanguageCode): PhraseQuizStats {
   if (!isBrowser()) return emptyStats();
   try {
-    const raw = localStorage.getItem(keys.stats);
+    const raw = localStorage.getItem(keys(lang).stats);
     if (!raw) return emptyStats();
     const stats = JSON.parse(raw) as PhraseQuizStats;
     return {
@@ -158,32 +167,33 @@ export function getPhraseStats(): PhraseQuizStats {
 }
 
 export function updatePhraseStats(
+  lang: LanguageCode,
   isCorrect: boolean,
   level: PhraseLevel
 ): void {
   if (!isBrowser()) return;
-  const stats = getPhraseStats();
+  const stats = getPhraseStats(lang);
   stats.totalAnswered += 1;
   if (isCorrect) stats.totalCorrect += 1;
   stats.levelStats[level].answered += 1;
   if (isCorrect) stats.levelStats[level].correct += 1;
-  localStorage.setItem(keys.stats, JSON.stringify(stats));
+  localStorage.setItem(keys(lang).stats, JSON.stringify(stats));
 }
 
-export function incrementPhraseSessions(): void {
+export function incrementPhraseSessions(lang: LanguageCode): void {
   if (!isBrowser()) return;
-  const stats = getPhraseStats();
+  const stats = getPhraseStats(lang);
   stats.sessionsCompleted += 1;
-  localStorage.setItem(keys.stats, JSON.stringify(stats));
+  localStorage.setItem(keys(lang).stats, JSON.stringify(stats));
 }
 
-export function clearPhraseWrongAnswers(): void {
+export function clearPhraseWrongAnswers(lang: LanguageCode): void {
   if (!isBrowser()) return;
-  localStorage.removeItem(keys.wrong);
+  localStorage.removeItem(keys(lang).wrong);
 }
 
-export function clearPhraseStats(): void {
+export function clearPhraseStats(lang: LanguageCode): void {
   if (!isBrowser()) return;
-  localStorage.removeItem(keys.stats);
-  localStorage.removeItem(keys.mastered);
+  localStorage.removeItem(keys(lang).stats);
+  localStorage.removeItem(keys(lang).mastered);
 }

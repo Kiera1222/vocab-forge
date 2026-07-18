@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { LevelCompletionList } from "@/components/level-completion";
 import { getLanguage } from "@/lib/languages";
 import { formatLevelLabel } from "@/lib/levels";
-import { PHRASE_LEVELS } from "@/data/phrases";
+import { getPhraseLevels } from "@/data/phrases";
 import {
   getCompletionByLevel,
   getOverallCompletion,
@@ -24,7 +24,7 @@ import type { PhraseCompletion, PhraseLevel } from "@/types/phrases";
 
 export function HomeContent({ lang }: { lang: LanguageCode }) {
   const config = getLanguage(lang)!;
-  const isGerman = lang === "de";
+  const phraseLevels = getPhraseLevels(lang);
   const [quizType, setQuizType] = useState<"vocab" | "phrases">("vocab");
   const [selectedCount, setSelectedCount] = useState<number>(10);
   const [selectedWordLevels, setSelectedWordLevels] = useState<Level[]>([]);
@@ -44,11 +44,9 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
     setWordWrongCount(getWrongAnswers(lang).length);
     setWordCompletion(getCompletionByLevel(lang));
     setWordOverall(getOverallCompletion(lang));
-    if (isGerman) {
-      setPhraseWrongCount(getPhraseWrongAnswers().length);
-      setPhraseCompletion(getPhraseCompletionByLevel());
-      setPhraseOverall(getPhraseOverallCompletion());
-    }
+    setPhraseWrongCount(getPhraseWrongAnswers(lang).length);
+    setPhraseCompletion(getPhraseCompletionByLevel(lang));
+    setPhraseOverall(getPhraseOverallCompletion(lang));
   }, [lang]);
 
   const toggleWordLevel = (level: Level) => {
@@ -67,7 +65,7 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
     );
   };
 
-  const levels = quizType === "phrases" ? PHRASE_LEVELS : config.levels;
+  const levels = quizType === "phrases" ? phraseLevels : config.levels;
   const selectedLevels =
     quizType === "phrases" ? selectedPhraseLevels : selectedWordLevels;
   const hasLevels = selectedLevels.length > 0;
@@ -75,12 +73,12 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
 
   const quizHref = hasLevels
     ? quizType === "phrases"
-      ? `/de/phrases/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+      ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
       : `/${lang}/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
     : "#";
   const wrongOnlyHref = hasLevels
     ? quizType === "phrases"
-      ? `/de/phrases/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+      ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
       : `/${lang}/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
     : "#";
 
@@ -105,36 +103,34 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
             {config.homeTitle}
           </h1>
           <p className="text-sm text-muted-foreground">
-            {quizType === "phrases" ? "German phrases & idioms" : config.framework}
+            {quizType === "phrases" ? "Phrases & idioms fill-in quiz" : config.framework}
           </p>
-          {isGerman ? (
-            <div className="flex justify-center">
-              <div className="inline-flex items-center gap-1 rounded-full border border-border bg-card p-1">
-                <button
-                  type="button"
-                  onClick={() => setQuizType("vocab")}
-                  className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
-                    quizType === "vocab"
-                      ? "bg-foreground text-background"
-                      : "text-muted-foreground hover:text-foreground"
-                  }`}
-                >
-                  Words
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setQuizType("phrases")}
-                  className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
-                    quizType === "phrases"
-                      ? "bg-foreground text-background"
-                      : "text-muted-foreground hover:text-foreground"
-                  }`}
-                >
-                  Phrases
-                </button>
-              </div>
+          <div className="flex justify-center">
+            <div className="inline-flex items-center gap-1 rounded-full border border-border bg-card p-1">
+              <button
+                type="button"
+                onClick={() => setQuizType("vocab")}
+                className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
+                  quizType === "vocab"
+                    ? "bg-foreground text-background"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                Words
+              </button>
+              <button
+                type="button"
+                onClick={() => setQuizType("phrases")}
+                className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
+                  quizType === "phrases"
+                    ? "bg-foreground text-background"
+                    : "text-muted-foreground hover:text-foreground"
+                }`}
+              >
+                Phrases
+              </button>
             </div>
-          ) : null}
+          </div>
         </header>
 
         <section className="space-y-4">
@@ -172,7 +168,7 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
 
         <section className="space-y-4">
           <p className="text-sm text-muted-foreground">
-            {quizType === "phrases" ? "CEFR levels" : config.levelLabel}
+            {quizType === "phrases" ? config.levelLabel : config.levelLabel}
           </p>
           <div className="flex flex-wrap gap-2">
             {levels.map((level) => (
@@ -237,7 +233,7 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
           )}
 
           <LinkButton
-            href={quizType === "phrases" ? "/de/phrases/stats" : `/${lang}/stats`}
+            href={quizType === "phrases" ? `/${lang}/phrases/stats` : `/${lang}/stats`}
             variant="ghost"
             className="h-12 w-full rounded-2xl text-base font-normal text-muted-foreground"
           >

@@ -1,25 +1,48 @@
 import type { PhraseItem, PhraseLevel } from "@/types/phrases";
-import phrases from "@/data/de/phrases.json";
+import type { LanguageCode } from "@/types/vocabulary";
+import { getLevelsForLanguage } from "@/lib/levels";
+import dePhrases from "@/data/de/phrases.json";
+import frPhrases from "@/data/fr/phrases.json";
+import esPhrases from "@/data/es/phrases.json";
+import ptPhrases from "@/data/pt/phrases.json";
+import itPhrases from "@/data/it/phrases.json";
+import jaPhrases from "@/data/ja/phrases.json";
+import koPhrases from "@/data/ko/phrases.json";
+import arPhrases from "@/data/ar/phrases.json";
+import laPhrases from "@/data/la/phrases.json";
+import ruPhrases from "@/data/ru/phrases.json";
 
-export const PHRASE_LEVELS: PhraseLevel[] = [
-  "A1",
-  "A2",
-  "B1",
-  "B2",
-  "C1",
-  "C2",
-];
+const BANKS: Record<LanguageCode, PhraseItem[]> = {
+  de: dePhrases as PhraseItem[],
+  fr: frPhrases as PhraseItem[],
+  es: esPhrases as PhraseItem[],
+  pt: ptPhrases as PhraseItem[],
+  it: itPhrases as PhraseItem[],
+  ja: jaPhrases as PhraseItem[],
+  ko: koPhrases as PhraseItem[],
+  ar: arPhrases as PhraseItem[],
+  la: laPhrases as PhraseItem[],
+  ru: ruPhrases as PhraseItem[],
+};
 
-const BANK = phrases as PhraseItem[];
-
-export function getPhrases(): PhraseItem[] {
-  return BANK;
+export function getPhraseLevels(lang: LanguageCode): PhraseLevel[] {
+  return getLevelsForLanguage(lang);
 }
 
-export function getPhrasesByLevels(levels: PhraseLevel[]): PhraseItem[] {
-  return BANK.filter((p) => levels.includes(p.level));
+export function getPhrases(lang: LanguageCode): PhraseItem[] {
+  return BANKS[lang] ?? [];
 }
 
-export function getPhraseById(id: string): PhraseItem | undefined {
-  return BANK.find((p) => p.id === id);
+export function getPhrasesByLevels(
+  lang: LanguageCode,
+  levels: PhraseLevel[]
+): PhraseItem[] {
+  return getPhrases(lang).filter((p) => levels.includes(p.level));
+}
+
+export function getPhraseById(
+  lang: LanguageCode,
+  id: string
+): PhraseItem | undefined {
+  return getPhrases(lang).find((p) => p.id === id);
 }

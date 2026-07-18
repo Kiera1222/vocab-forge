@@ -1,6 +1,6 @@
-import type { CefrLevel, QuizMode } from "@/types/vocabulary";
+import type { LanguageCode, Level, QuizMode } from "@/types/vocabulary";
 
-export type PhraseLevel = CefrLevel;
+export type PhraseLevel = Level;
 
 export interface PhraseItem {
   id: string;
@@ -46,6 +46,7 @@ export interface PhraseQuizQuestion {
 }
 
 export interface PhraseQuizConfig {
+  lang: LanguageCode;
   count: number;
   mode: QuizMode;
   levels: PhraseLevel[];
