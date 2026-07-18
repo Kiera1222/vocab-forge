@@ -20,6 +20,14 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Data attribution
+
+The Japanese grammar bank is derived from
+[`jkindrix/japanese-language-data`](https://github.com/jkindrix/japanese-language-data),
+licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Its grammar entries are marked as draft and have not all received native-speaker
+review.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

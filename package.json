@@ -12,7 +12,8 @@
     "vocab:asian": "node scripts/build-asian-vocab.mjs",
     "vocab:ar-la": "node scripts/build-ar-la-vocab.mjs",
     "vocab:russian": "node scripts/build-russian-vocab.mjs",
-    "vocab:de-phrases": "node scripts/build-german-phrases.mjs"
+    "vocab:de-phrases": "node scripts/build-german-phrases.mjs",
+    "vocab:ja-grammar": "node scripts/build-japanese-grammar.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
