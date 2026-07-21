@@ -1,0 +1,798 @@
+[
+  {
+    "id": "pt-grammar-a1-01",
+    "level": "A1",
+    "pattern": "definite article: o",
+    "meaning": "masculine singular “the”",
+    "sentence": "___ livro está na mesa.",
+    "english": "The book is on the table.",
+    "answers": [
+      "O"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-02",
+    "level": "A1",
+    "pattern": "indefinite article: uma",
+    "meaning": "feminine singular “a/an”",
+    "sentence": "Ela compra ___ maçã.",
+    "english": "She buys an apple.",
+    "answers": [
+      "uma"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-03",
+    "level": "A1",
+    "pattern": "ser, present: sou",
+    "meaning": "first-person singular of “to be”",
+    "sentence": "Eu ___ estudante.",
+    "english": "I am a student.",
+    "answers": [
+      "sou"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-04",
+    "level": "A1",
+    "pattern": "estar, present: está",
+    "meaning": "third-person singular state or location",
+    "sentence": "A Ana ___ em casa.",
+    "english": "Ana is at home.",
+    "answers": [
+      "está"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-05",
+    "level": "A1",
+    "pattern": "ter, present: temos",
+    "meaning": "first-person plural of “to have”",
+    "sentence": "Nós ___ dois irmãos.",
+    "english": "We have two brothers.",
+    "answers": [
+      "temos"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-06",
+    "level": "A1",
+    "pattern": "ir, present: vão",
+    "meaning": "third-person plural of “to go”",
+    "sentence": "Eles ___ à escola de ônibus.",
+    "english": "They go to school by bus.",
+    "answers": [
+      "vão"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-07",
+    "level": "A1",
+    "pattern": "possessive: meu",
+    "meaning": "masculine singular “my”",
+    "sentence": "Este é o ___ caderno.",
+    "english": "This is my notebook.",
+    "answers": [
+      "meu"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-08",
+    "level": "A1",
+    "pattern": "negation: não",
+    "meaning": "places “not” before the verb",
+    "sentence": "Eu ___ bebo café à noite.",
+    "english": "I do not drink coffee at night.",
+    "answers": [
+      "não"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-09",
+    "level": "A1",
+    "pattern": "contraction em + a: na",
+    "meaning": "means “in/on the” with a feminine noun",
+    "sentence": "A chave está ___ bolsa.",
+    "english": "The key is in the bag.",
+    "answers": [
+      "na"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-10",
+    "level": "A1",
+    "pattern": "plural agreement: novas",
+    "meaning": "feminine plural adjective agreement",
+    "sentence": "As cadeiras são ___.",
+    "english": "The chairs are new.",
+    "answers": [
+      "novas"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-11",
+    "level": "A1",
+    "pattern": "gostar de",
+    "meaning": "“to like” requires de",
+    "sentence": "Nós gostamos ___ música.",
+    "english": "We like music.",
+    "answers": [
+      "de"
+    ]
+  },
+  {
+    "id": "pt-grammar-a1-12",
+    "level": "A1",
+    "pattern": "interrogative: onde",
+    "meaning": "asks about place",
+    "sentence": "___ você mora?",
+    "english": "Where do you live?",
+    "answers": [
+      "Onde"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-01",
+    "level": "A2",
+    "pattern": "pretérito perfeito: falei",
+    "meaning": "completed first-person past action",
+    "sentence": "Ontem eu ___ com a diretora.",
+    "english": "Yesterday I spoke with the principal.",
+    "answers": [
+      "falei"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-02",
+    "level": "A2",
+    "pattern": "pretérito perfeito irregular: fez",
+    "meaning": "completed past of fazer",
+    "sentence": "O Rui ___ o jantar cedo.",
+    "english": "Rui made dinner early.",
+    "answers": [
+      "fez"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-03",
+    "level": "A2",
+    "pattern": "pretérito imperfeito: morávamos",
+    "meaning": "habitual or background past",
+    "sentence": "Naquela época, nós ___ perto do mar.",
+    "english": "At that time, we lived near the sea.",
+    "answers": [
+      "morávamos"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-04",
+    "level": "A2",
+    "pattern": "near future: ir + infinitive",
+    "meaning": "present of ir plus an infinitive",
+    "sentence": "Amanhã eles ___ viajar.",
+    "english": "Tomorrow they are going to travel.",
+    "answers": [
+      "vão"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-05",
+    "level": "A2",
+    "pattern": "direct object pronoun: o",
+    "meaning": "replaces a masculine singular object",
+    "sentence": "Você viu o filme? Sim, eu ___ vi.",
+    "english": "Did you see the film? Yes, I saw it.",
+    "answers": [
+      "o"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-06",
+    "level": "A2",
+    "pattern": "reflexive verb: se chama",
+    "meaning": "third-person form of chamar-se",
+    "sentence": "A nova aluna ___ Beatriz.",
+    "english": "The new student is called Beatriz.",
+    "answers": [
+      "se chama"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-07",
+    "level": "A2",
+    "pattern": "comparative: mais...do que",
+    "meaning": "forms a superiority comparison",
+    "sentence": "Este caminho é ___ curto ___ o outro.",
+    "english": "This route is shorter than the other one.",
+    "answers": [
+      "mais",
+      "do que"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-08",
+    "level": "A2",
+    "pattern": "purpose: para",
+    "meaning": "introduces a purpose or destination",
+    "sentence": "Comprei farinha ___ fazer pão.",
+    "english": "I bought flour to make bread.",
+    "answers": [
+      "para"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-09",
+    "level": "A2",
+    "pattern": "duration: por",
+    "meaning": "marks a span of time",
+    "sentence": "Ficámos em Coimbra ___ três dias.",
+    "english": "We stayed in Coimbra for three days.",
+    "answers": [
+      "por"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-10",
+    "level": "A2",
+    "pattern": "present progressive: estar a",
+    "meaning": "European Portuguese ongoing action",
+    "sentence": "A Marta está ___ estudar agora.",
+    "english": "Marta is studying now.",
+    "answers": [
+      "a"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-11",
+    "level": "A2",
+    "pattern": "affirmative imperative: venha",
+    "meaning": "formal singular command of vir",
+    "sentence": "Por favor, ___ comigo.",
+    "english": "Please come with me.",
+    "answers": [
+      "venha"
+    ]
+  },
+  {
+    "id": "pt-grammar-a2-12",
+    "level": "A2",
+    "pattern": "contraction de + os: dos",
+    "meaning": "means “of/from the” before a plural noun",
+    "sentence": "Ela conhece os pais ___ vizinhos.",
+    "english": "She knows the neighbors’ parents.",
+    "answers": [
+      "dos"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-01",
+    "level": "B1",
+    "pattern": "present subjunctive after esperar",
+    "meaning": "expresses a hoped-for event",
+    "sentence": "Espero que vocês ___ cedo.",
+    "english": "I hope you arrive early.",
+    "answers": [
+      "cheguem"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-02",
+    "level": "B1",
+    "pattern": "present subjunctive after embora",
+    "meaning": "marks concession with uncertainty",
+    "sentence": "Embora ele ___ cansado, continua a trabalhar.",
+    "english": "Although he is tired, he keeps working.",
+    "answers": [
+      "esteja"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-03",
+    "level": "B1",
+    "pattern": "conditional: faria",
+    "meaning": "hypothetical first-person form of fazer",
+    "sentence": "Eu ___ isso se tivesse tempo.",
+    "english": "I would do that if I had time.",
+    "answers": [
+      "faria"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-04",
+    "level": "B1",
+    "pattern": "personal infinitive: fazermos",
+    "meaning": "infinitive agreeing with nós",
+    "sentence": "É importante ___ uma pausa.",
+    "english": "It is important for us to take a break.",
+    "answers": [
+      "fazermos"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-05",
+    "level": "B1",
+    "pattern": "relative pronoun: que",
+    "meaning": "links a noun to a defining clause",
+    "sentence": "O livro ___ comprei é excelente.",
+    "english": "The book that I bought is excellent.",
+    "answers": [
+      "que"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-06",
+    "level": "B1",
+    "pattern": "agentless passive with se",
+    "meaning": "se plus third-person plural verb",
+    "sentence": "___ apartamentos neste bairro.",
+    "english": "Apartments are rented in this neighborhood.",
+    "answers": [
+      "Alugam-se"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-07",
+    "level": "B1",
+    "pattern": "past perfect: tinha saído",
+    "meaning": "action completed before another past action",
+    "sentence": "Quando liguei, ela já ___.",
+    "english": "When I called, she had already left.",
+    "answers": [
+      "tinha saído"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-08",
+    "level": "B1",
+    "pattern": "despite: apesar de",
+    "meaning": "introduces a concessive noun phrase",
+    "sentence": "___ a chuva, fomos caminhar.",
+    "english": "Despite the rain, we went for a walk.",
+    "answers": [
+      "Apesar de"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-09",
+    "level": "B1",
+    "pattern": "indirect speech: disse que",
+    "meaning": "reports a statement",
+    "sentence": "O Pedro ___ não podia vir.",
+    "english": "Pedro said that he could not come.",
+    "answers": [
+      "disse que"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-10",
+    "level": "B1",
+    "pattern": "future: haverá",
+    "meaning": "future form of haver meaning existence",
+    "sentence": "Amanhã ___ uma reunião.",
+    "english": "There will be a meeting tomorrow.",
+    "answers": [
+      "haverá"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-11",
+    "level": "B1",
+    "pattern": "indefinite pronoun: ninguém",
+    "meaning": "negative pronoun meaning “nobody”",
+    "sentence": "___ respondeu à pergunta.",
+    "english": "Nobody answered the question.",
+    "answers": [
+      "Ninguém"
+    ]
+  },
+  {
+    "id": "pt-grammar-b1-12",
+    "level": "B1",
+    "pattern": "reciprocal pronoun: se",
+    "meaning": "marks mutual action",
+    "sentence": "Os amigos ajudaram-___ durante a mudança.",
+    "english": "The friends helped each other during the move.",
+    "answers": [
+      "se"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-01",
+    "level": "B2",
+    "pattern": "imperfect subjunctive: soubesse",
+    "meaning": "hypothetical condition in the present",
+    "sentence": "Se eu ___ a resposta, diria.",
+    "english": "If I knew the answer, I would say it.",
+    "answers": [
+      "soubesse"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-02",
+    "level": "B2",
+    "pattern": "future subjunctive: tiver",
+    "meaning": "future condition after se",
+    "sentence": "Se você ___ dúvidas, telefone-me.",
+    "english": "If you have questions, call me.",
+    "answers": [
+      "tiver"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-03",
+    "level": "B2",
+    "pattern": "present perfect subjunctive",
+    "meaning": "completed action viewed with doubt",
+    "sentence": "Duvido que eles ___ o relatório.",
+    "english": "I doubt that they have read the report.",
+    "answers": [
+      "tenham lido"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-04",
+    "level": "B2",
+    "pattern": "cujo: possessive relative",
+    "meaning": "agrees with the possessed noun",
+    "sentence": "Conheci a autora ___ romance ganhou o prémio.",
+    "english": "I met the author whose novel won the prize.",
+    "answers": [
+      "cujo"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-05",
+    "level": "B2",
+    "pattern": "onde: locative relative",
+    "meaning": "refers back to a place",
+    "sentence": "Visitámos a aldeia ___ nasceu o meu avô.",
+    "english": "We visited the village where my grandfather was born.",
+    "answers": [
+      "onde"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-06",
+    "level": "B2",
+    "pattern": "passive voice: foi aprovado",
+    "meaning": "ser plus past participle",
+    "sentence": "O projeto ___ pelo conselho.",
+    "english": "The project was approved by the council.",
+    "answers": [
+      "foi aprovado"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-07",
+    "level": "B2",
+    "pattern": "clitic placement after infinitive",
+    "meaning": "object pronoun attaches to an infinitive",
+    "sentence": "Pretendo explicar-___ tudo amanhã.",
+    "english": "I intend to explain everything to you tomorrow.",
+    "answers": [
+      "lhe"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-08",
+    "level": "B2",
+    "pattern": "concessive subjunctive: por mais que",
+    "meaning": "means “however much”",
+    "sentence": "___ ele tente, não consegue agradar a todos.",
+    "english": "However hard he tries, he cannot please everyone.",
+    "answers": [
+      "Por mais que"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-09",
+    "level": "B2",
+    "pattern": "compound conditional",
+    "meaning": "hypothetical completed result",
+    "sentence": "Sem o teu apoio, eu não ___ conseguido.",
+    "english": "Without your support, I would not have succeeded.",
+    "answers": [
+      "teria"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-10",
+    "level": "B2",
+    "pattern": "personal infinitive: resolverem",
+    "meaning": "infinitive agreeing with eles",
+    "sentence": "Depois de ___ o problema, avisaram-nos.",
+    "english": "After solving the problem, they informed us.",
+    "answers": [
+      "resolverem"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-11",
+    "level": "B2",
+    "pattern": "correlative conjunction: tanto...como",
+    "meaning": "joins two equally valid elements",
+    "sentence": "Ela domina ___ o francês ___ o italiano.",
+    "english": "She masters both French and Italian.",
+    "answers": [
+      "tanto",
+      "como"
+    ]
+  },
+  {
+    "id": "pt-grammar-b2-12",
+    "level": "B2",
+    "pattern": "future in the past: iria",
+    "meaning": "planned future viewed from the past",
+    "sentence": "Ele disse que ___ mudar de emprego.",
+    "english": "He said that he was going to change jobs.",
+    "answers": [
+      "iria"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-01",
+    "level": "C1",
+    "pattern": "pluperfect subjunctive",
+    "meaning": "unreal condition completed in the past",
+    "sentence": "Se me ___ antes, eu teria ajudado.",
+    "english": "If you had told me earlier, I would have helped.",
+    "answers": [
+      "tivesses avisado"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-02",
+    "level": "C1",
+    "pattern": "future perfect subjunctive",
+    "meaning": "completed action before a future point",
+    "sentence": "Quando vocês ___ o curso, poderão candidatar-se.",
+    "english": "When you have finished the course, you may apply.",
+    "answers": [
+      "tiverem concluído"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-03",
+    "level": "C1",
+    "pattern": "formal future clitic: dir-lhe-ei",
+    "meaning": "mesoclisis in formal future Portuguese",
+    "sentence": "Amanhã ___ a verdade.",
+    "english": "Tomorrow I will tell him the truth.",
+    "answers": [
+      "dir-lhe-ei"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-04",
+    "level": "C1",
+    "pattern": "negative clitic placement: não o",
+    "meaning": "negation triggers proclisis",
+    "sentence": "Apesar da insistência, ela ___ aceitou.",
+    "english": "Despite the insistence, she did not accept it.",
+    "answers": [
+      "não o"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-05",
+    "level": "C1",
+    "pattern": "concessive connector: ainda que",
+    "meaning": "takes the subjunctive for concession",
+    "sentence": "___ pareça improvável, a hipótese merece estudo.",
+    "english": "Even though it seems unlikely, the hypothesis deserves study.",
+    "answers": [
+      "Ainda que"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-06",
+    "level": "C1",
+    "pattern": "restrictive connector: a menos que",
+    "meaning": "means “unless” and takes subjunctive",
+    "sentence": "Não alteraremos o plano ___ surjam novos dados.",
+    "english": "We will not change the plan unless new data emerge.",
+    "answers": [
+      "a menos que"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-07",
+    "level": "C1",
+    "pattern": "consecutive clause: de tal modo que",
+    "meaning": "expresses a resulting degree",
+    "sentence": "Ele reformulou o texto ___ todos o compreenderam.",
+    "english": "He rephrased the text so that everyone understood it.",
+    "answers": [
+      "de tal modo que"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-08",
+    "level": "C1",
+    "pattern": "inflected infinitive after sem",
+    "meaning": "personal infinitive identifies its subject",
+    "sentence": "Saíram sem nós ___ oportunidade de responder.",
+    "english": "They left without giving us a chance to reply.",
+    "answers": [
+      "termos"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-09",
+    "level": "C1",
+    "pattern": "participle agreement in passive",
+    "meaning": "participle agrees with feminine plural subject",
+    "sentence": "As medidas foram ___ ontem.",
+    "english": "The measures were announced yesterday.",
+    "answers": [
+      "anunciadas"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-10",
+    "level": "C1",
+    "pattern": "formal relative: o qual",
+    "meaning": "prepositional relative avoiding ambiguity",
+    "sentence": "Este é o princípio sobre ___ assenta a teoria.",
+    "english": "This is the principle on which the theory rests.",
+    "answers": [
+      "o qual"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-11",
+    "level": "C1",
+    "pattern": "epistemic conditional",
+    "meaning": "conditional marks unconfirmed information",
+    "sentence": "Segundo a imprensa, o ministro ___ disposto a negociar.",
+    "english": "According to the press, the minister is reportedly willing to negotiate.",
+    "answers": [
+      "estaria"
+    ]
+  },
+  {
+    "id": "pt-grammar-c1-12",
+    "level": "C1",
+    "pattern": "cleft construction: foi...que",
+    "meaning": "focuses a constituent",
+    "sentence": "___ a Helena ___ propôs a solução.",
+    "english": "It was Helena who proposed the solution.",
+    "answers": [
+      "Foi",
+      "que"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-01",
+    "level": "C2",
+    "pattern": "literary pluperfect: dissera",
+    "meaning": "simple pluperfect for prior past action",
+    "sentence": "Ele repetiu o que já ___ na véspera.",
+    "english": "He repeated what he had already said the day before.",
+    "answers": [
+      "dissera"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-02",
+    "level": "C2",
+    "pattern": "formal concessive: posto que",
+    "meaning": "introduces a nuanced concession with subjunctive",
+    "sentence": "___ seja controversa, a tese é coerente.",
+    "english": "Although it is controversial, the thesis is coherent.",
+    "answers": [
+      "Posto que"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-03",
+    "level": "C2",
+    "pattern": "counterfactual inversion: tivesse eu",
+    "meaning": "inverted subjunctive without se",
+    "sentence": "___ conhecimento disso, teria agido de outro modo.",
+    "english": "Had I known that, I would have acted differently.",
+    "answers": [
+      "Tivesse eu"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-04",
+    "level": "C2",
+    "pattern": "expletive negation: antes que não",
+    "meaning": "literary não without negative force",
+    "sentence": "Partamos antes que ___ seja tarde.",
+    "english": "Let us leave before it is too late.",
+    "answers": [
+      "não"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-05",
+    "level": "C2",
+    "pattern": "future-perfect probability",
+    "meaning": "future perfect expresses conjecture about the past",
+    "sentence": "A esta hora, eles já ___ ao destino.",
+    "english": "By now, they will probably have reached their destination.",
+    "answers": [
+      "terão chegado"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-06",
+    "level": "C2",
+    "pattern": "clitic cluster: mo",
+    "meaning": "combines me with o",
+    "sentence": "Se encontrares o documento, entrega-___.",
+    "english": "If you find the document, give it to me.",
+    "answers": [
+      "mo"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-07",
+    "level": "C2",
+    "pattern": "formal causal connector: porquanto",
+    "meaning": "means “inasmuch as” or “because”",
+    "sentence": "A proposta foi rejeitada, ___ carecia de fundamento.",
+    "english": "The proposal was rejected, because it lacked foundation.",
+    "answers": [
+      "porquanto"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-08",
+    "level": "C2",
+    "pattern": "adversative restriction: não obstante",
+    "meaning": "formal “nevertheless”",
+    "sentence": "Os riscos eram evidentes; ___, prosseguiram.",
+    "english": "The risks were clear; nevertheless, they proceeded.",
+    "answers": [
+      "não obstante"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-09",
+    "level": "C2",
+    "pattern": "subjunctive in indefinite relative",
+    "meaning": "marks an unrestricted hypothetical referent",
+    "sentence": "___ qual for a decisão, cumpriremos a lei.",
+    "english": "Whatever the decision may be, we will obey the law.",
+    "answers": [
+      "Seja"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-10",
+    "level": "C2",
+    "pattern": "infinitive compound: ter sido",
+    "meaning": "marks anteriority in an infinitive clause",
+    "sentence": "Ele lamenta ___ mal interpretado.",
+    "english": "He regrets having been misunderstood.",
+    "answers": [
+      "ter sido"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-11",
+    "level": "C2",
+    "pattern": "emphatic concessive: nem que",
+    "meaning": "means “even if” with subjunctive",
+    "sentence": "Não desistirei, ___ tenha de recomeçar.",
+    "english": "I will not give up, even if I have to start over.",
+    "answers": [
+      "nem que"
+    ]
+  },
+  {
+    "id": "pt-grammar-c2-12",
+    "level": "C2",
+    "pattern": "formal proportional pair",
+    "meaning": "expresses parallel gradual change",
+    "sentence": "___ mais analisava os dados, ___ menos plausível parecia a hipótese.",
+    "english": "The more she analyzed the data, the less plausible the hypothesis seemed.",
+    "answers": [
+      "Quanto",
+      "tanto"
+    ]
+  }
+]

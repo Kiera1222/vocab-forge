@@ -1,0 +1,798 @@
+[
+  {
+    "id": "de-grammar-a1-01",
+    "level": "A1",
+    "pattern": "der/die/das + noun",
+    "meaning": "definite articles",
+    "sentence": "___ Mann liest, und ___ Frau schreibt.",
+    "english": "The man reads, and the woman writes.",
+    "answers": [
+      "Der",
+      "die"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-02",
+    "level": "A1",
+    "pattern": "ein/eine + noun",
+    "meaning": "indefinite articles",
+    "sentence": "Das ist ___ Buch und das ist ___ Lampe.",
+    "english": "That is a book, and that is a lamp.",
+    "answers": [
+      "ein",
+      "eine"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-03",
+    "level": "A1",
+    "pattern": "sein, present tense",
+    "meaning": "present forms of “to be”",
+    "sentence": "Ich ___ müde, aber du ___ wach.",
+    "english": "I am tired, but you are awake.",
+    "answers": [
+      "bin",
+      "bist"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-04",
+    "level": "A1",
+    "pattern": "haben, present tense",
+    "meaning": "present forms of “to have”",
+    "sentence": "Wir ___ Zeit, und er ___ auch Zeit.",
+    "english": "We have time, and he has time too.",
+    "answers": [
+      "haben",
+      "hat"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-05",
+    "level": "A1",
+    "pattern": "regular verb, present",
+    "meaning": "present-tense verb endings",
+    "sentence": "Ich ___ heute Deutsch.",
+    "english": "I am learning German today.",
+    "answers": [
+      "lerne"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-06",
+    "level": "A1",
+    "pattern": "stem-changing verb",
+    "meaning": "vowel change in the present tense",
+    "sentence": "Sie ___ jeden Morgen ein Buch.",
+    "english": "She reads a book every morning.",
+    "answers": [
+      "liest"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-07",
+    "level": "A1",
+    "pattern": "können + infinitive",
+    "meaning": "ability with a modal verb",
+    "sentence": "Ihr ___ hier warten.",
+    "english": "You can wait here.",
+    "answers": [
+      "könnt"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-08",
+    "level": "A1",
+    "pattern": "nicht negation",
+    "meaning": "negating a verb or adjective",
+    "sentence": "Das Wetter ist heute ___ schön.",
+    "english": "The weather is not nice today.",
+    "answers": [
+      "nicht"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-09",
+    "level": "A1",
+    "pattern": "accusative article",
+    "meaning": "masculine direct object",
+    "sentence": "Ich sehe ___ Hund.",
+    "english": "I see the dog.",
+    "answers": [
+      "den"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-10",
+    "level": "A1",
+    "pattern": "in + dative",
+    "meaning": "location with a two-way preposition",
+    "sentence": "Die Kinder sind ___ Garten.",
+    "english": "The children are in the garden.",
+    "answers": [
+      "im"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-11",
+    "level": "A1",
+    "pattern": "separable verb",
+    "meaning": "split prefix in a main clause",
+    "sentence": "Der Zug kommt um acht Uhr ___.",
+    "english": "The train arrives at eight o’clock.",
+    "answers": [
+      "an"
+    ]
+  },
+  {
+    "id": "de-grammar-a1-12",
+    "level": "A1",
+    "pattern": "verb-second word order",
+    "meaning": "finite verb after a fronted element",
+    "sentence": "Heute ___ wir zu Hause.",
+    "english": "Today we are staying at home.",
+    "answers": [
+      "bleiben"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-01",
+    "level": "A2",
+    "pattern": "Perfekt with haben",
+    "meaning": "spoken past with past participle",
+    "sentence": "Ich habe gestern lange ___.",
+    "english": "I worked for a long time yesterday.",
+    "answers": [
+      "gearbeitet"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-02",
+    "level": "A2",
+    "pattern": "Perfekt with sein",
+    "meaning": "past of a change of place",
+    "sentence": "Wir ___ nach Berlin gefahren.",
+    "english": "We went to Berlin.",
+    "answers": [
+      "sind"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-03",
+    "level": "A2",
+    "pattern": "dative personal pronoun",
+    "meaning": "indirect-object pronoun",
+    "sentence": "Kannst du ___ bitte helfen?",
+    "english": "Can you please help me?",
+    "answers": [
+      "mir"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-04",
+    "level": "A2",
+    "pattern": "weil clause",
+    "meaning": "verb-final causal clause",
+    "sentence": "Ich bleibe zu Hause, weil es stark ___.",
+    "english": "I am staying home because it is raining heavily.",
+    "answers": [
+      "regnet"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-05",
+    "level": "A2",
+    "pattern": "comparative adjective",
+    "meaning": "comparison with als",
+    "sentence": "Dieser Weg ist ___ als der andere.",
+    "english": "This route is shorter than the other one.",
+    "answers": [
+      "kürzer"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-06",
+    "level": "A2",
+    "pattern": "superlative adjective",
+    "meaning": "highest degree with am",
+    "sentence": "Im Juli ist es hier am ___.",
+    "english": "It is warmest here in July.",
+    "answers": [
+      "wärmsten"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-07",
+    "level": "A2",
+    "pattern": "reflexive verb",
+    "meaning": "reflexive pronoun in the accusative",
+    "sentence": "Er interessiert ___ für Musik.",
+    "english": "He is interested in music.",
+    "answers": [
+      "sich"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-08",
+    "level": "A2",
+    "pattern": "zu + dative",
+    "meaning": "destination toward a person or place",
+    "sentence": "Morgen gehe ich ___ Ärztin.",
+    "english": "Tomorrow I am going to the doctor.",
+    "answers": [
+      "zur"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-09",
+    "level": "A2",
+    "pattern": "für + accusative",
+    "meaning": "preposition governing accusative",
+    "sentence": "Das Geschenk ist ___ meinen Bruder.",
+    "english": "The present is for my brother.",
+    "answers": [
+      "für"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-10",
+    "level": "A2",
+    "pattern": "adjective ending after ein",
+    "meaning": "mixed adjective declension",
+    "sentence": "Sie trägt ein ___ Kleid.",
+    "english": "She is wearing a red dress.",
+    "answers": [
+      "rotes"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-11",
+    "level": "A2",
+    "pattern": "dass clause",
+    "meaning": "verb-final content clause",
+    "sentence": "Ich weiß, dass du heute ___.",
+    "english": "I know that you are coming today.",
+    "answers": [
+      "kommst"
+    ]
+  },
+  {
+    "id": "de-grammar-a2-12",
+    "level": "A2",
+    "pattern": "indirect question with ob",
+    "meaning": "yes/no indirect question",
+    "sentence": "Er fragt, ob der Laden offen ___.",
+    "english": "He asks whether the shop is open.",
+    "answers": [
+      "ist"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-01",
+    "level": "B1",
+    "pattern": "Präteritum of modal verbs",
+    "meaning": "simple past modal",
+    "sentence": "Als Kind ___ ich früh schlafen gehen.",
+    "english": "As a child, I had to go to bed early.",
+    "answers": [
+      "musste"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-02",
+    "level": "B1",
+    "pattern": "relative clause, nominative",
+    "meaning": "relative pronoun as subject",
+    "sentence": "Das ist die Frau, ___ nebenan wohnt.",
+    "english": "That is the woman who lives next door.",
+    "answers": [
+      "die"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-03",
+    "level": "B1",
+    "pattern": "relative clause, accusative",
+    "meaning": "relative pronoun as object",
+    "sentence": "Der Film, ___ wir sahen, war spannend.",
+    "english": "The film that we saw was exciting.",
+    "answers": [
+      "den"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-04",
+    "level": "B1",
+    "pattern": "passive present",
+    "meaning": "werden + past participle",
+    "sentence": "Die Straße ___ morgen gesperrt.",
+    "english": "The road will be closed tomorrow.",
+    "answers": [
+      "wird"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-05",
+    "level": "B1",
+    "pattern": "Konjunktiv II with würde",
+    "meaning": "polite hypothetical statement",
+    "sentence": "Ich ___ gern öfter reisen.",
+    "english": "I would like to travel more often.",
+    "answers": [
+      "würde"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-06",
+    "level": "B1",
+    "pattern": "wenn conditional clause",
+    "meaning": "condition with verb-final order",
+    "sentence": "Wenn ich Zeit habe, ___ ich dich an.",
+    "english": "If I have time, I will call you.",
+    "answers": [
+      "rufe"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-07",
+    "level": "B1",
+    "pattern": "obwohl clause",
+    "meaning": "concession with verb-final order",
+    "sentence": "Sie ging spazieren, obwohl es ___.",
+    "english": "She went for a walk although it was raining.",
+    "answers": [
+      "regnete"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-08",
+    "level": "B1",
+    "pattern": "genitive possession",
+    "meaning": "possession in the genitive case",
+    "sentence": "Das ist das Fahrrad ___ Nachbarn.",
+    "english": "That is the neighbor’s bicycle.",
+    "answers": [
+      "des"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-09",
+    "level": "B1",
+    "pattern": "da-compound",
+    "meaning": "pronominal adverb for a thing",
+    "sentence": "Ich freue mich ___, dass du kommst.",
+    "english": "I am pleased that you are coming.",
+    "answers": [
+      "darauf"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-10",
+    "level": "B1",
+    "pattern": "infinitive clause with zu",
+    "meaning": "purpose or plan with zu",
+    "sentence": "Er versucht, pünktlich ___.",
+    "english": "He is trying to arrive on time.",
+    "answers": [
+      "anzukommen"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-11",
+    "level": "B1",
+    "pattern": "past perfect",
+    "meaning": "hatte/war + past participle",
+    "sentence": "Nachdem sie gegessen ___, ging sie los.",
+    "english": "After she had eaten, she set off.",
+    "answers": [
+      "hatte"
+    ]
+  },
+  {
+    "id": "de-grammar-b1-12",
+    "level": "B1",
+    "pattern": "je … desto",
+    "meaning": "proportional comparison",
+    "sentence": "Je länger wir warten, ___ ungeduldiger werden wir.",
+    "english": "The longer we wait, the more impatient we become.",
+    "answers": [
+      "desto"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-01",
+    "level": "B2",
+    "pattern": "Konjunktiv II past",
+    "meaning": "unreal condition in the past",
+    "sentence": "Wenn ich das gewusst hätte, ___ ich früher gekommen.",
+    "english": "If I had known that, I would have come earlier.",
+    "answers": [
+      "wäre"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-02",
+    "level": "B2",
+    "pattern": "passive with modal verb",
+    "meaning": "modal + passive infinitive",
+    "sentence": "Die Regeln müssen genau beachtet ___.",
+    "english": "The rules must be observed carefully.",
+    "answers": [
+      "werden"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-03",
+    "level": "B2",
+    "pattern": "relative clause with preposition",
+    "meaning": "preposition before relative pronoun",
+    "sentence": "Das ist das Thema, über ___ wir gesprochen haben.",
+    "english": "That is the topic we talked about.",
+    "answers": [
+      "das"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-04",
+    "level": "B2",
+    "pattern": "indem clause",
+    "meaning": "means or method",
+    "sentence": "Sie verbessert ihr Deutsch, ___ sie täglich liest.",
+    "english": "She improves her German by reading every day.",
+    "answers": [
+      "indem"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-05",
+    "level": "B2",
+    "pattern": "sowohl … als auch",
+    "meaning": "additive paired connector",
+    "sentence": "Er spricht ___ Französisch als auch Italienisch.",
+    "english": "He speaks both French and Italian.",
+    "answers": [
+      "sowohl"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-06",
+    "level": "B2",
+    "pattern": "weder … noch",
+    "meaning": "negative paired connector",
+    "sentence": "Wir haben ___ Zeit noch Geld.",
+    "english": "We have neither time nor money.",
+    "answers": [
+      "weder"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-07",
+    "level": "B2",
+    "pattern": "adversative während",
+    "meaning": "contrast with a subordinate clause",
+    "sentence": "___ er gern plant, handelt sie spontan.",
+    "english": "Whereas he likes planning, she acts spontaneously.",
+    "answers": [
+      "Während"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-08",
+    "level": "B2",
+    "pattern": "future perfect",
+    "meaning": "completed action viewed from the future",
+    "sentence": "Bis morgen wird sie den Bericht beendet ___.",
+    "english": "By tomorrow she will have finished the report.",
+    "answers": [
+      "haben"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-09",
+    "level": "B2",
+    "pattern": "participle as adjective",
+    "meaning": "present participle attributive ending",
+    "sentence": "Die ___ Kinder warteten vor der Tür.",
+    "english": "The waiting children stood outside the door.",
+    "answers": [
+      "wartenden"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-10",
+    "level": "B2",
+    "pattern": "noun-adjective declension",
+    "meaning": "weak masculine noun and adjective",
+    "sentence": "Wir sprachen mit dem neuen ___.",
+    "english": "We spoke with the new colleague.",
+    "answers": [
+      "Kollegen"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-11",
+    "level": "B2",
+    "pattern": "ohne … zu",
+    "meaning": "negative accompanying infinitive",
+    "sentence": "Er ging, ohne sich zu ___.",
+    "english": "He left without saying goodbye.",
+    "answers": [
+      "verabschieden"
+    ]
+  },
+  {
+    "id": "de-grammar-b2-12",
+    "level": "B2",
+    "pattern": "lassen + infinitive",
+    "meaning": "causative construction",
+    "sentence": "Ich lasse mein Fahrrad morgen ___.",
+    "english": "I am having my bicycle repaired tomorrow.",
+    "answers": [
+      "reparieren"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-01",
+    "level": "C1",
+    "pattern": "Konjunktiv I",
+    "meaning": "reported speech",
+    "sentence": "Die Sprecherin sagte, sie ___ keine Details.",
+    "english": "The spokesperson said she knew no details.",
+    "answers": [
+      "kenne"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-02",
+    "level": "C1",
+    "pattern": "reported perfect",
+    "meaning": "Konjunktiv I perfect",
+    "sentence": "Er behauptet, er ___ die Nachricht nicht erhalten.",
+    "english": "He claims that he did not receive the message.",
+    "answers": [
+      "habe"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-03",
+    "level": "C1",
+    "pattern": "nominalization",
+    "meaning": "formal noun phrase instead of a clause",
+    "sentence": "Nach ___ des Vertrags begann das Projekt.",
+    "english": "After the contract was signed, the project began.",
+    "answers": [
+      "Unterzeichnung"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-04",
+    "level": "C1",
+    "pattern": "passive alternative with sich lassen",
+    "meaning": "expressing possibility",
+    "sentence": "Das Problem ___ sich leicht lösen.",
+    "english": "The problem can be solved easily.",
+    "answers": [
+      "lässt"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-05",
+    "level": "C1",
+    "pattern": "haben + zu + infinitive",
+    "meaning": "formal expression of obligation",
+    "sentence": "Alle Beteiligten haben die Frist ___.",
+    "english": "All participants must meet the deadline.",
+    "answers": [
+      "einzuhalten"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-06",
+    "level": "C1",
+    "pattern": "geschweige denn",
+    "meaning": "strong negative addition",
+    "sentence": "Er kann kaum gehen, ___ denn laufen.",
+    "english": "He can barely walk, let alone run.",
+    "answers": [
+      "geschweige"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-07",
+    "level": "C1",
+    "pattern": "insofern als",
+    "meaning": "qualified assertion",
+    "sentence": "Der Plan überzeugt insofern, ___ er Kosten senkt.",
+    "english": "The plan is convincing insofar as it reduces costs.",
+    "answers": [
+      "als"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-08",
+    "level": "C1",
+    "pattern": "sofern clause",
+    "meaning": "formal condition",
+    "sentence": "Die Daten dürfen genutzt werden, ___ alle zustimmen.",
+    "english": "The data may be used provided everyone agrees.",
+    "answers": [
+      "sofern"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-09",
+    "level": "C1",
+    "pattern": "ungeachtet + genitive",
+    "meaning": "formal concessive preposition",
+    "sentence": "___ der Kritik wurde der Entwurf angenommen.",
+    "english": "Despite the criticism, the draft was accepted.",
+    "answers": [
+      "Ungeachtet"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-10",
+    "level": "C1",
+    "pattern": "participial clause",
+    "meaning": "compressed simultaneous action",
+    "sentence": "Auf die Zahlen ___, erklärte sie den Trend.",
+    "english": "Pointing to the figures, she explained the trend.",
+    "answers": [
+      "verweisend"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-11",
+    "level": "C1",
+    "pattern": "genitive adjective ending",
+    "meaning": "strong declension in formal style",
+    "sentence": "Trotz ___ Widerstands wurde abgestimmt.",
+    "english": "Despite considerable resistance, a vote was held.",
+    "answers": [
+      "erheblichen"
+    ]
+  },
+  {
+    "id": "de-grammar-c1-12",
+    "level": "C1",
+    "pattern": "als hätte",
+    "meaning": "unreal comparative clause",
+    "sentence": "Er tut so, als ___ er nichts gehört.",
+    "english": "He acts as if he had heard nothing.",
+    "answers": [
+      "hätte"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-01",
+    "level": "C2",
+    "pattern": "modal infinitive perfect",
+    "meaning": "inference about a past event",
+    "sentence": "Sie muss den Hinweis übersehen ___.",
+    "english": "She must have overlooked the notice.",
+    "answers": [
+      "haben"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-02",
+    "level": "C2",
+    "pattern": "subjective sollen",
+    "meaning": "reported allegation",
+    "sentence": "Der Minister ___ davon gewusst haben.",
+    "english": "The minister is said to have known about it.",
+    "answers": [
+      "soll"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-03",
+    "level": "C2",
+    "pattern": "subjective wollen",
+    "meaning": "claim made by the subject",
+    "sentence": "Der Zeuge ___ nichts bemerkt haben.",
+    "english": "The witness claims not to have noticed anything.",
+    "answers": [
+      "will"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-04",
+    "level": "C2",
+    "pattern": "es sei denn",
+    "meaning": "exception to a condition",
+    "sentence": "Wir beginnen um neun, ___ sei denn, jemand widerspricht.",
+    "english": "We will start at nine unless someone objects.",
+    "answers": [
+      "es"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-05",
+    "level": "C2",
+    "pattern": "wie dem auch sei",
+    "meaning": "fixed concessive phrase",
+    "sentence": "___ dem auch sei, wir müssen entscheiden.",
+    "english": "Be that as it may, we must decide.",
+    "answers": [
+      "Wie"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-06",
+    "level": "C2",
+    "pattern": "Konjunktiv II literary form",
+    "meaning": "counterfactual without würde",
+    "sentence": "Ohne ihre Hilfe ___ das Vorhaben gescheitert.",
+    "english": "Without her help, the undertaking would have failed.",
+    "answers": [
+      "wäre"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-07",
+    "level": "C2",
+    "pattern": "notwendigerweise scope",
+    "meaning": "qualified logical negation",
+    "sentence": "Teuer bedeutet nicht ___ besser.",
+    "english": "Expensive does not necessarily mean better.",
+    "answers": [
+      "notwendigerweise"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-08",
+    "level": "C2",
+    "pattern": "noun phrase apposition",
+    "meaning": "case agreement in apposition",
+    "sentence": "Mit Frau Weber, unserer neuen ___, sprach ich zuerst.",
+    "english": "I spoke first with Ms. Weber, our new director.",
+    "answers": [
+      "Leiterin"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-09",
+    "level": "C2",
+    "pattern": "dessen/deren reference",
+    "meaning": "possessive relative pronoun",
+    "sentence": "Die Autorin, ___ Werk ausgezeichnet wurde, dankte der Jury.",
+    "english": "The author whose work received an award thanked the jury.",
+    "answers": [
+      "deren"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-10",
+    "level": "C2",
+    "pattern": "geschweige denn inversion",
+    "meaning": "elliptical emphatic addition",
+    "sentence": "Niemand widersprach, geschweige denn ___ jemand den Raum.",
+    "english": "No one objected, let alone did anyone leave the room.",
+    "answers": [
+      "verließ"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-11",
+    "level": "C2",
+    "pattern": "Konjunktiv II with sollen",
+    "meaning": "unfulfilled recommendation in the past",
+    "sentence": "Er hätte früher reagieren ___.",
+    "english": "He should have reacted earlier.",
+    "answers": [
+      "sollen"
+    ]
+  },
+  {
+    "id": "de-grammar-c2-12",
+    "level": "C2",
+    "pattern": "correlative kaum … da",
+    "meaning": "immediate sequence",
+    "sentence": "Kaum ___ die Sitzung begonnen, da fiel der Strom aus.",
+    "english": "The meeting had barely begun when the power failed.",
+    "answers": [
+      "hatte"
+    ]
+  }
+]

@@ -1,8 +1,8 @@
-import type { JlptLevel, QuizMode } from "@/types/vocabulary";
+import type { LanguageCode, Level, QuizMode } from "@/types/vocabulary";
 
 export interface GrammarItem {
   id: string;
-  level: JlptLevel;
+  level: Level;
   pattern: string;
   meaning: string;
   sentence: string;
@@ -21,11 +21,11 @@ export interface GrammarStats {
   totalAnswered: number;
   totalCorrect: number;
   sessionsCompleted: number;
-  levelStats: Record<JlptLevel, { answered: number; correct: number }>;
+  levelStats: Partial<Record<Level, { answered: number; correct: number }>>;
 }
 
 export interface GrammarCompletion {
-  level: JlptLevel;
+  level: Level;
   mastered: number;
   total: number;
   percent: number;
@@ -38,7 +38,8 @@ export interface GrammarQuestion {
 }
 
 export interface GrammarQuizConfig {
+  lang: LanguageCode;
   count: number;
   mode: QuizMode;
-  levels: JlptLevel[];
+  levels: Level[];
 }

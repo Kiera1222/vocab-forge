@@ -1,0 +1,796 @@
+[
+  {
+    "id": "ar-grammar-A1-01",
+    "level": "A1",
+    "pattern": "definite article ال",
+    "meaning": "Definite article prefixed to nouns.",
+    "sentence": "___كتاب على الطاولة.",
+    "english": "The book is on the table.",
+    "answers": [
+      "ال"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-02",
+    "level": "A1",
+    "pattern": "هذا",
+    "meaning": "This (masculine).",
+    "sentence": "___ منزل كبير.",
+    "english": "This is a big house.",
+    "answers": [
+      "هذا"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-03",
+    "level": "A1",
+    "pattern": "في",
+    "meaning": "In / at.",
+    "sentence": "أنا ___ المدرسة.",
+    "english": "I am at school.",
+    "answers": [
+      "في"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-04",
+    "level": "A1",
+    "pattern": "عندي",
+    "meaning": "I have.",
+    "sentence": "___ قلم.",
+    "english": "I have a pen.",
+    "answers": [
+      "عندي"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-05",
+    "level": "A1",
+    "pattern": "هل",
+    "meaning": "Yes/no question particle.",
+    "sentence": "___ تتكلم العربية؟",
+    "english": "Do you speak Arabic?",
+    "answers": [
+      "هل"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-06",
+    "level": "A1",
+    "pattern": "لا negation",
+    "meaning": "Not with imperfect.",
+    "sentence": "أنا ___ أفهم.",
+    "english": "I do not understand.",
+    "answers": [
+      "لا"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-07",
+    "level": "A1",
+    "pattern": "أين",
+    "meaning": "Where.",
+    "sentence": "___ تسكن؟",
+    "english": "Where do you live?",
+    "answers": [
+      "أين"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-08",
+    "level": "A1",
+    "pattern": "و",
+    "meaning": "And.",
+    "sentence": "أحمد ___سارة هنا.",
+    "english": "Ahmad and Sara are here.",
+    "answers": [
+      "و"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-09",
+    "level": "A1",
+    "pattern": "إلى",
+    "meaning": "To.",
+    "sentence": "أذهب ___ البيت.",
+    "english": "I go to the house.",
+    "answers": [
+      "إلى"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-10",
+    "level": "A1",
+    "pattern": "أريد",
+    "meaning": "I want.",
+    "sentence": "___ قهوة.",
+    "english": "I want coffee.",
+    "answers": [
+      "أريد"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-11",
+    "level": "A1",
+    "pattern": "feminine adjective",
+    "meaning": "Adjective agreement.",
+    "sentence": "البنت ___.",
+    "english": "The girl is tired.",
+    "answers": [
+      "متعبة"
+    ]
+  },
+  {
+    "id": "ar-grammar-A1-12",
+    "level": "A1",
+    "pattern": "من",
+    "meaning": "From / of.",
+    "sentence": "هذا القلم ___ صديقي.",
+    "english": "This pen is from my friend.",
+    "answers": [
+      "من"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-01",
+    "level": "A2",
+    "pattern": "الماضي",
+    "meaning": "Simple past.",
+    "sentence": "هو ___ أمس.",
+    "english": "He worked yesterday.",
+    "answers": [
+      "عمل"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-02",
+    "level": "A2",
+    "pattern": "المضارع",
+    "meaning": "Present / imperfect.",
+    "sentence": "نحن ___ كل يوم.",
+    "english": "We study every day.",
+    "answers": [
+      "ندرس"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-03",
+    "level": "A2",
+    "pattern": "لأنّ",
+    "meaning": "Because.",
+    "sentence": "أبقى في البيت ___ أنا مريض.",
+    "english": "I stay home because I am sick.",
+    "answers": [
+      "لأنّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-04",
+    "level": "A2",
+    "pattern": "كان",
+    "meaning": "Was.",
+    "sentence": "هو ___ طالباً.",
+    "english": "He was a student.",
+    "answers": [
+      "كان"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-05",
+    "level": "A2",
+    "pattern": "يجب أن",
+    "meaning": "Must.",
+    "sentence": "___ تصل مبكراً.",
+    "english": "You must arrive early.",
+    "answers": [
+      "يجب أن"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-06",
+    "level": "A2",
+    "pattern": "ليس",
+    "meaning": "Is not.",
+    "sentence": "هذا ___ صعباً.",
+    "english": "This is not difficult.",
+    "answers": [
+      "ليس"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-07",
+    "level": "A2",
+    "pattern": "أفعل من comparative",
+    "meaning": "Forms a comparative expression followed by من.",
+    "sentence": "هذا الكتاب ___ ذاك.",
+    "english": "This book is more interesting than that one.",
+    "answers": [
+      "أكثر إثارة من"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-08",
+    "level": "A2",
+    "pattern": "منذ",
+    "meaning": "Since / for.",
+    "sentence": "أسكن هنا ___ سنة.",
+    "english": "I have lived here for a year.",
+    "answers": [
+      "منذ"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-09",
+    "level": "A2",
+    "pattern": "الذي",
+    "meaning": "Relative who/which.",
+    "sentence": "الرجل ___ ساعدني لطيف.",
+    "english": "The man who helped me is kind.",
+    "answers": [
+      "الذي"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-10",
+    "level": "A2",
+    "pattern": "لم",
+    "meaning": "Did not.",
+    "sentence": "هو ___ يذهب أمس.",
+    "english": "He did not go yesterday.",
+    "answers": [
+      "لم"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-11",
+    "level": "A2",
+    "pattern": "سـ future",
+    "meaning": "Future prefix.",
+    "sentence": "___أسافر غداً.",
+    "english": "I will travel tomorrow.",
+    "answers": [
+      "س"
+    ]
+  },
+  {
+    "id": "ar-grammar-A2-12",
+    "level": "A2",
+    "pattern": "مع",
+    "meaning": "With.",
+    "sentence": "أتكلم ___ صديقي.",
+    "english": "I am talking with my friend.",
+    "answers": [
+      "مع"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-01",
+    "level": "B1",
+    "pattern": "أنّ",
+    "meaning": "That-clause.",
+    "sentence": "أعلم ___ الطقس جميل.",
+    "english": "I know that the weather is nice.",
+    "answers": [
+      "أنّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-02",
+    "level": "B1",
+    "pattern": "لكي",
+    "meaning": "In order to.",
+    "sentence": "أدرس ___ أنجح.",
+    "english": "I study in order to succeed.",
+    "answers": [
+      "لكي"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-03",
+    "level": "B1",
+    "pattern": "إذا",
+    "meaning": "If (real).",
+    "sentence": "___ جاء، فأخبرني.",
+    "english": "If he comes, tell me.",
+    "answers": [
+      "إذا"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-04",
+    "level": "B1",
+    "pattern": "قد",
+    "meaning": "May have / already.",
+    "sentence": "هو ___ وصل.",
+    "english": "He may have arrived.",
+    "answers": [
+      "قد"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-05",
+    "level": "B1",
+    "pattern": "ما زال",
+    "meaning": "Still.",
+    "sentence": "هو ___ يعمل.",
+    "english": "He is still working.",
+    "answers": [
+      "ما زال"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-06",
+    "level": "B1",
+    "pattern": "بالرغم من",
+    "meaning": "Despite.",
+    "sentence": "خرج ___ المطر.",
+    "english": "He went out despite the rain.",
+    "answers": [
+      "بالرغم من"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-07",
+    "level": "B1",
+    "pattern": "لن",
+    "meaning": "Will not.",
+    "sentence": "أنا ___ أتأخر.",
+    "english": "I will not be late.",
+    "answers": [
+      "لن"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-08",
+    "level": "B1",
+    "pattern": "كلما",
+    "meaning": "Whenever / the more.",
+    "sentence": "___ درستُ، فهمتُ أكثر.",
+    "english": "The more I studied, the more I understood.",
+    "answers": [
+      "كلما"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-09",
+    "level": "B1",
+    "pattern": "ينبغي أن",
+    "meaning": "Ought to.",
+    "sentence": "___ تساعده.",
+    "english": "You ought to help him.",
+    "answers": [
+      "ينبغي أن"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-10",
+    "level": "B1",
+    "pattern": "ولا",
+    "meaning": "Nor (in لا...ولا).",
+    "sentence": "لا أشرب شاياً ___ قهوة.",
+    "english": "I drink neither tea nor coffee.",
+    "answers": [
+      "ولا"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-11",
+    "level": "B1",
+    "pattern": "بعد أن",
+    "meaning": "After.",
+    "sentence": "خرجتُ ___ انتهيتُ.",
+    "english": "I went out after I finished.",
+    "answers": [
+      "بعد أن"
+    ]
+  },
+  {
+    "id": "ar-grammar-B1-12",
+    "level": "B1",
+    "pattern": "عندما",
+    "meaning": "When.",
+    "sentence": "___ وصلتُ، كانوا قد غادروا.",
+    "english": "When I arrived, they had already left.",
+    "answers": [
+      "عندما"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-01",
+    "level": "B2",
+    "pattern": "لو",
+    "meaning": "If (counterfactual).",
+    "sentence": "___ كان لدي وقت، لجئت.",
+    "english": "If I had time, I would come.",
+    "answers": [
+      "لو"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-02",
+    "level": "B2",
+    "pattern": "مع أنّ",
+    "meaning": "Although.",
+    "sentence": "جاء ___ كان مريضاً.",
+    "english": "He came although he was ill.",
+    "answers": [
+      "مع أنّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-03",
+    "level": "B2",
+    "pattern": "passive prefix تُـ",
+    "meaning": "Present passive.",
+    "sentence": "___كتب الرسالة.",
+    "english": "The letter is being written.",
+    "answers": [
+      "تُ"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-04",
+    "level": "B2",
+    "pattern": "من غير أن",
+    "meaning": "Without doing.",
+    "sentence": "غادر ___ يودّع.",
+    "english": "He left without saying goodbye.",
+    "answers": [
+      "من غير أن"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-05",
+    "level": "B2",
+    "pattern": "سواء...أم",
+    "meaning": "Whether ... or.",
+    "sentence": "___ أمطرت ___ أشرقت الشمس، نذهب.",
+    "english": "Whether it rains or the sun shines, we go.",
+    "answers": [
+      "سواء",
+      "أم"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-06",
+    "level": "B2",
+    "pattern": "حيث",
+    "meaning": "Where.",
+    "sentence": "هذا المكان ___ نلتقي.",
+    "english": "This is the place where we meet.",
+    "answers": [
+      "حيث"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-07",
+    "level": "B2",
+    "pattern": "مهما",
+    "meaning": "No matter what/how.",
+    "sentence": "___ حاول، لن ينجح بلا عمل.",
+    "english": "No matter how hard he tries, he will not succeed without work.",
+    "answers": [
+      "مهما"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-08",
+    "level": "B2",
+    "pattern": "كأنّ",
+    "meaning": "As if.",
+    "sentence": "يتحدث ___ يعرف كل شيء.",
+    "english": "He talks as if he knows everything.",
+    "answers": [
+      "كأنّه"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-09",
+    "level": "B2",
+    "pattern": "حتى",
+    "meaning": "Until / so that.",
+    "sentence": "انتظر ___ يعود.",
+    "english": "Wait until he returns.",
+    "answers": [
+      "حتى"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-10",
+    "level": "B2",
+    "pattern": "ليس فقط...بل",
+    "meaning": "Not only ... but.",
+    "sentence": "هو ___ ذكي، ___ مجتهد أيضاً.",
+    "english": "He is not only smart but also hardworking.",
+    "answers": [
+      "ليس فقط",
+      "بل"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-11",
+    "level": "B2",
+    "pattern": "ما free relative",
+    "meaning": "What.",
+    "sentence": "___ تحتاجه هو الراحة.",
+    "english": "What you need is rest.",
+    "answers": [
+      "ما"
+    ]
+  },
+  {
+    "id": "ar-grammar-B2-12",
+    "level": "B2",
+    "pattern": "على أن",
+    "meaning": "Provided that.",
+    "sentence": "أوافق، ___ تصل في الوقت.",
+    "english": "I agree, provided that you arrive on time.",
+    "answers": [
+      "على أن"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-01",
+    "level": "C1",
+    "pattern": "لولا",
+    "meaning": "If it were not for.",
+    "sentence": "___ مساعدتك، لما نجحت.",
+    "english": "If it were not for your help, I would not have succeeded.",
+    "answers": [
+      "لولا"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-02",
+    "level": "C1",
+    "pattern": "إذ",
+    "meaning": "Since / as.",
+    "sentence": "توقفنا، ___ كان الطريق مغلقاً.",
+    "english": "We stopped, since the road was closed.",
+    "answers": [
+      "إذ"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-03",
+    "level": "C1",
+    "pattern": "غير أنّ",
+    "meaning": "However.",
+    "sentence": "الخطة جيدة، ___ التنفيذ صعب.",
+    "english": "The plan is good; however, implementation is hard.",
+    "answers": [
+      "غير أنّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-04",
+    "level": "C1",
+    "pattern": "أياً كان",
+    "meaning": "Whatever it may be.",
+    "sentence": "___ السبب، أخبرني.",
+    "english": "Whatever the reason may be, tell me.",
+    "answers": [
+      "أياً كان"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-05",
+    "level": "C1",
+    "pattern": "طالما",
+    "meaning": "As long as.",
+    "sentence": "سأبقى ___ تحتاجني.",
+    "english": "I will stay as long as you need me.",
+    "answers": [
+      "طالما"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-06",
+    "level": "C1",
+    "pattern": "حال with و",
+    "meaning": "Circumstantial clause.",
+    "sentence": "دخل ___هو يبتسم.",
+    "english": "He entered while smiling.",
+    "answers": [
+      "و"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-07",
+    "level": "C1",
+    "pattern": "قلّما",
+    "meaning": "Seldom.",
+    "sentence": "___ يتأخر.",
+    "english": "He is seldom late.",
+    "answers": [
+      "قلّما"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-08",
+    "level": "C1",
+    "pattern": "بموجب",
+    "meaning": "In accordance with.",
+    "sentence": "نعمل ___ القانون.",
+    "english": "We act in accordance with the law.",
+    "answers": [
+      "بموجب"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-09",
+    "level": "C1",
+    "pattern": "لا سيما",
+    "meaning": "Especially.",
+    "sentence": "أحب اللغات، ___ العربية.",
+    "english": "I like languages, especially Arabic.",
+    "answers": [
+      "لا سيما"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-10",
+    "level": "C1",
+    "pattern": "عسى أن",
+    "meaning": "Hopefully / may.",
+    "sentence": "___ ينجح.",
+    "english": "Hopefully he will succeed.",
+    "answers": [
+      "عسى أن"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-11",
+    "level": "C1",
+    "pattern": "فيما إذا",
+    "meaning": "As to whether.",
+    "sentence": "اسأله ___ يستطيع المجيء.",
+    "english": "Ask him whether he can come.",
+    "answers": [
+      "فيما إذا"
+    ]
+  },
+  {
+    "id": "ar-grammar-C1-12",
+    "level": "C1",
+    "pattern": "بالأحرى",
+    "meaning": "Rather.",
+    "sentence": "هو، ___, متردد.",
+    "english": "He is, rather, hesitant.",
+    "answers": [
+      "بالأحرى"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-01",
+    "level": "C2",
+    "pattern": "إذما",
+    "meaning": "If / whenever (formal).",
+    "sentence": "___ حضرتَ، فأخبرني.",
+    "english": "If you come, tell me.",
+    "answers": [
+      "إذما"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-02",
+    "level": "C2",
+    "pattern": "حاشا أن",
+    "meaning": "Far be it that.",
+    "sentence": "___ أكذب.",
+    "english": "Far be it that I should lie.",
+    "answers": [
+      "حاشا أن"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-03",
+    "level": "C2",
+    "pattern": "مهما يكن من أمر",
+    "meaning": "Be that as it may.",
+    "sentence": "___، يجب أن نقرر.",
+    "english": "Be that as it may, we must decide.",
+    "answers": [
+      "مهما يكن من أمر"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-04",
+    "level": "C2",
+    "pattern": "كلا",
+    "meaning": "Both (formal).",
+    "sentence": "___ الطالبين ناجح.",
+    "english": "Both students are successful.",
+    "answers": [
+      "كلا"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-05",
+    "level": "C2",
+    "pattern": "على الرغم من أنّ",
+    "meaning": "In spite of the fact that.",
+    "sentence": "نجح ___ كان مريضاً.",
+    "english": "He succeeded in spite of the fact that he was ill.",
+    "answers": [
+      "على الرغم من أنّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-06",
+    "level": "C2",
+    "pattern": "من ثمّ",
+    "meaning": "Therefore.",
+    "sentence": "أخطأ، ___ عوقب.",
+    "english": "He erred; therefore he was punished.",
+    "answers": [
+      "من ثمّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-07",
+    "level": "C2",
+    "pattern": "لا جرم أنّ",
+    "meaning": "Undoubtedly.",
+    "sentence": "___ الحق معه.",
+    "english": "Undoubtedly he is right.",
+    "answers": [
+      "لا جرم أنّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-08",
+    "level": "C2",
+    "pattern": "أنّى",
+    "meaning": "Wherever (literary).",
+    "sentence": "___ ذهب، وجد صداقة.",
+    "english": "Wherever he went, he found friendship.",
+    "answers": [
+      "أنّى"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-09",
+    "level": "C2",
+    "pattern": "وإذ",
+    "meaning": "And when.",
+    "sentence": "___ نجح، شكر معلميه.",
+    "english": "And when he succeeded, he thanked his teachers.",
+    "answers": [
+      "وإذ"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-10",
+    "level": "C2",
+    "pattern": "هذا وإنّ",
+    "meaning": "That said.",
+    "sentence": "الخطة واضحة؛ ___ التنفيذ يحتاج وقتاً.",
+    "english": "The plan is clear; that said, implementation needs time.",
+    "answers": [
+      "هذا وإنّ"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-11",
+    "level": "C2",
+    "pattern": "فضلاً عن",
+    "meaning": "In addition to.",
+    "sentence": "يتقن النحو ___ الصرف.",
+    "english": "He masters syntax in addition to morphology.",
+    "answers": [
+      "فضلاً عن"
+    ]
+  },
+  {
+    "id": "ar-grammar-C2-12",
+    "level": "C2",
+    "pattern": "بيد أنّ",
+    "meaning": "Yet / however.",
+    "sentence": "الأمر واضح، ___ التنفيذ معقّد.",
+    "english": "The matter is clear, yet implementation is complex.",
+    "answers": [
+      "بيد أنّ"
+    ]
+  }
+]

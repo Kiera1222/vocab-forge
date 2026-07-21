@@ -1,0 +1,801 @@
+[
+  {
+    "id": "fr-grammar-a1-01",
+    "level": "A1",
+    "pattern": "articles définis",
+    "meaning": "definite articles",
+    "sentence": "___ garçon lit et ___ fille écrit.",
+    "english": "The boy reads and the girl writes.",
+    "answers": [
+      "Le",
+      "la"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-02",
+    "level": "A1",
+    "pattern": "articles indéfinis",
+    "meaning": "indefinite articles",
+    "sentence": "C’est ___ livre et c’est ___ table.",
+    "english": "It is a book and it is a table.",
+    "answers": [
+      "un",
+      "une"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-03",
+    "level": "A1",
+    "pattern": "être au présent",
+    "meaning": "present forms of “to be”",
+    "sentence": "Je ___ prêt et nous ___ calmes.",
+    "english": "I am ready and we are calm.",
+    "answers": [
+      "suis",
+      "sommes"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-04",
+    "level": "A1",
+    "pattern": "avoir au présent",
+    "meaning": "present forms of “to have”",
+    "sentence": "Tu ___ faim et ils ___ soif.",
+    "english": "You are hungry and they are thirsty.",
+    "answers": [
+      "as",
+      "ont"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-05",
+    "level": "A1",
+    "pattern": "-er au présent",
+    "meaning": "regular present-tense ending",
+    "sentence": "Nous ___ français chaque jour.",
+    "english": "We speak French every day.",
+    "answers": [
+      "parlons"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-06",
+    "level": "A1",
+    "pattern": "aller au présent",
+    "meaning": "irregular present tense",
+    "sentence": "Elle ___ au marché le samedi.",
+    "english": "She goes to the market on Saturdays.",
+    "answers": [
+      "va"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-07",
+    "level": "A1",
+    "pattern": "ne … pas",
+    "meaning": "basic verbal negation",
+    "sentence": "Je ___ comprends ___ cette phrase.",
+    "english": "I do not understand this sentence.",
+    "answers": [
+      "ne",
+      "pas"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-08",
+    "level": "A1",
+    "pattern": "adjectif féminin",
+    "meaning": "gender agreement of an adjective",
+    "sentence": "La maison est ___.",
+    "english": "The house is small.",
+    "answers": [
+      "petite"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-09",
+    "level": "A1",
+    "pattern": "adjectif pluriel",
+    "meaning": "number agreement of an adjective",
+    "sentence": "Les jardins sont ___.",
+    "english": "The gardens are green.",
+    "answers": [
+      "verts"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-10",
+    "level": "A1",
+    "pattern": "à + le",
+    "meaning": "contracted preposition and article",
+    "sentence": "Il va ___ cinéma ce soir.",
+    "english": "He is going to the cinema tonight.",
+    "answers": [
+      "au"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-11",
+    "level": "A1",
+    "pattern": "de + les",
+    "meaning": "contracted preposition and article",
+    "sentence": "Nous revenons ___ magasins.",
+    "english": "We are coming back from the shops.",
+    "answers": [
+      "des"
+    ]
+  },
+  {
+    "id": "fr-grammar-a1-12",
+    "level": "A1",
+    "pattern": "question avec est-ce que",
+    "meaning": "neutral yes/no question",
+    "sentence": "___ tu aimes le café ?",
+    "english": "Do you like coffee?",
+    "answers": [
+      "Est-ce que"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-01",
+    "level": "A2",
+    "pattern": "passé composé avec avoir",
+    "meaning": "completed past action",
+    "sentence": "J’___ terminé mon travail.",
+    "english": "I finished my work.",
+    "answers": [
+      "ai"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-02",
+    "level": "A2",
+    "pattern": "passé composé avec être",
+    "meaning": "movement verb in the past",
+    "sentence": "Elles sont ___ tôt.",
+    "english": "They left early.",
+    "answers": [
+      "parties"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-03",
+    "level": "A2",
+    "pattern": "futur proche",
+    "meaning": "aller + infinitive",
+    "sentence": "Nous ___ visiter le musée demain.",
+    "english": "We are going to visit the museum tomorrow.",
+    "answers": [
+      "allons"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-04",
+    "level": "A2",
+    "pattern": "pronom objet direct",
+    "meaning": "direct-object pronoun before verb",
+    "sentence": "Cette lettre, je ___ lis maintenant.",
+    "english": "I am reading this letter now.",
+    "answers": [
+      "la"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-05",
+    "level": "A2",
+    "pattern": "pronom objet indirect",
+    "meaning": "indirect-object pronoun before verb",
+    "sentence": "Je ___ téléphone chaque dimanche.",
+    "english": "I call him every Sunday.",
+    "answers": [
+      "lui"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-06",
+    "level": "A2",
+    "pattern": "article partitif",
+    "meaning": "unspecified quantity",
+    "sentence": "Elle boit ___ eau après le sport.",
+    "english": "She drinks water after exercising.",
+    "answers": [
+      "de l’"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-07",
+    "level": "A2",
+    "pattern": "comparatif",
+    "meaning": "comparison with plus … que",
+    "sentence": "Ce train est ___ rapide que le bus.",
+    "english": "This train is faster than the bus.",
+    "answers": [
+      "plus"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-08",
+    "level": "A2",
+    "pattern": "superlatif",
+    "meaning": "highest degree",
+    "sentence": "C’est la rue la ___ calme du quartier.",
+    "english": "It is the quietest street in the neighborhood.",
+    "answers": [
+      "plus"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-09",
+    "level": "A2",
+    "pattern": "depuis + présent",
+    "meaning": "ongoing duration",
+    "sentence": "J’habite ici ___ trois ans.",
+    "english": "I have lived here for three years.",
+    "answers": [
+      "depuis"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-10",
+    "level": "A2",
+    "pattern": "qui relatif",
+    "meaning": "relative subject pronoun",
+    "sentence": "Voici le voisin ___ travaille avec moi.",
+    "english": "Here is the neighbor who works with me.",
+    "answers": [
+      "qui"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-11",
+    "level": "A2",
+    "pattern": "que relatif",
+    "meaning": "relative object pronoun",
+    "sentence": "Le film ___ nous regardons est drôle.",
+    "english": "The film we are watching is funny.",
+    "answers": [
+      "que"
+    ]
+  },
+  {
+    "id": "fr-grammar-a2-12",
+    "level": "A2",
+    "pattern": "impératif affirmatif",
+    "meaning": "positive command form",
+    "sentence": "___ la porte, s’il vous plaît.",
+    "english": "Close the door, please.",
+    "answers": [
+      "Fermez"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-01",
+    "level": "B1",
+    "pattern": "imparfait",
+    "meaning": "habitual or background past",
+    "sentence": "Quand j’étais enfant, je ___ souvent ici.",
+    "english": "When I was a child, I often played here.",
+    "answers": [
+      "jouais"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-02",
+    "level": "B1",
+    "pattern": "plus-que-parfait",
+    "meaning": "action before another past action",
+    "sentence": "Elle avait déjà ___ quand je suis arrivé.",
+    "english": "She had already left when I arrived.",
+    "answers": [
+      "parti"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-03",
+    "level": "B1",
+    "pattern": "futur simple",
+    "meaning": "future event",
+    "sentence": "Nous ___ la réponse demain.",
+    "english": "We will know the answer tomorrow.",
+    "answers": [
+      "saurons"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-04",
+    "level": "B1",
+    "pattern": "conditionnel présent",
+    "meaning": "polite or hypothetical statement",
+    "sentence": "Je ___ vous poser une question.",
+    "english": "I would like to ask you a question.",
+    "answers": [
+      "voudrais"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-05",
+    "level": "B1",
+    "pattern": "si + imparfait",
+    "meaning": "present unreal condition",
+    "sentence": "Si j’avais le temps, je ___ davantage.",
+    "english": "If I had time, I would read more.",
+    "answers": [
+      "lirais"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-06",
+    "level": "B1",
+    "pattern": "subjonctif de nécessité",
+    "meaning": "subjunctive after necessity",
+    "sentence": "Il faut que tu ___ prudent.",
+    "english": "You must be careful.",
+    "answers": [
+      "sois"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-07",
+    "level": "B1",
+    "pattern": "bien que + subjonctif",
+    "meaning": "concession",
+    "sentence": "Bien qu’il ___ tard, ils continuent.",
+    "english": "Although it is late, they continue.",
+    "answers": [
+      "soit"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-08",
+    "level": "B1",
+    "pattern": "dont relatif",
+    "meaning": "relative pronoun replacing de",
+    "sentence": "C’est le livre ___ je t’ai parlé.",
+    "english": "It is the book I told you about.",
+    "answers": [
+      "dont"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-09",
+    "level": "B1",
+    "pattern": "y pronom",
+    "meaning": "pronoun replacing a place or à + thing",
+    "sentence": "Tu vas à Lyon ? Oui, j’___ vais demain.",
+    "english": "Are you going to Lyon? Yes, I am going there tomorrow.",
+    "answers": [
+      "y"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-10",
+    "level": "B1",
+    "pattern": "en pronom",
+    "meaning": "pronoun replacing de + noun",
+    "sentence": "Elle parle de ce projet et elle ___ parle souvent.",
+    "english": "She talks about this project and often talks about it.",
+    "answers": [
+      "en"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-11",
+    "level": "B1",
+    "pattern": "gérondif",
+    "meaning": "simultaneous action or manner",
+    "sentence": "Il apprend ___ écoutant la radio.",
+    "english": "He learns by listening to the radio.",
+    "answers": [
+      "en"
+    ]
+  },
+  {
+    "id": "fr-grammar-b1-12",
+    "level": "B1",
+    "pattern": "discours indirect au présent",
+    "meaning": "reported question or statement",
+    "sentence": "Elle demande si nous ___ prêts.",
+    "english": "She asks whether we are ready.",
+    "answers": [
+      "sommes"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-01",
+    "level": "B2",
+    "pattern": "conditionnel passé",
+    "meaning": "past counterfactual result",
+    "sentence": "Avec plus de temps, nous ___ mieux réussi.",
+    "english": "With more time, we would have succeeded better.",
+    "answers": [
+      "aurions"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-02",
+    "level": "B2",
+    "pattern": "si + plus-que-parfait",
+    "meaning": "past unreal condition",
+    "sentence": "Si tu m’avais prévenu, je ___ venu.",
+    "english": "If you had warned me, I would have come.",
+    "answers": [
+      "serais"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-03",
+    "level": "B2",
+    "pattern": "subjonctif passé",
+    "meaning": "completed action in a subjunctive clause",
+    "sentence": "Je regrette qu’il ___ parti si tôt.",
+    "english": "I regret that he left so early.",
+    "answers": [
+      "soit"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-04",
+    "level": "B2",
+    "pattern": "voix passive",
+    "meaning": "être + past participle",
+    "sentence": "Le rapport ___ publié demain.",
+    "english": "The report will be published tomorrow.",
+    "answers": [
+      "sera"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-05",
+    "level": "B2",
+    "pattern": "faire + infinitif",
+    "meaning": "causative construction",
+    "sentence": "Nous faisons ___ la voiture demain.",
+    "english": "We are having the car repaired tomorrow.",
+    "answers": [
+      "réparer"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-06",
+    "level": "B2",
+    "pattern": "lequel avec préposition",
+    "meaning": "compound relative pronoun",
+    "sentence": "Voici la raison pour ___ il a refusé.",
+    "english": "Here is the reason for which he refused.",
+    "answers": [
+      "laquelle"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-07",
+    "level": "B2",
+    "pattern": "quoique + subjonctif",
+    "meaning": "formal concession",
+    "sentence": "___ la tâche soit difficile, nous avancerons.",
+    "english": "Although the task is difficult, we will proceed.",
+    "answers": [
+      "Quoique"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-08",
+    "level": "B2",
+    "pattern": "à condition que",
+    "meaning": "condition requiring subjunctive",
+    "sentence": "Vous pouvez partir à condition que vous ___ demain.",
+    "english": "You may leave provided that you return tomorrow.",
+    "answers": [
+      "reveniez"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-09",
+    "level": "B2",
+    "pattern": "mise en relief",
+    "meaning": "cleft structure",
+    "sentence": "C’est Marie ___ a proposé cette solution.",
+    "english": "It was Marie who proposed this solution.",
+    "answers": [
+      "qui"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-10",
+    "level": "B2",
+    "pattern": "ne … que",
+    "meaning": "restrictive construction",
+    "sentence": "Il ___ lit ___ des essais.",
+    "english": "He reads only essays.",
+    "answers": [
+      "ne",
+      "que"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-11",
+    "level": "B2",
+    "pattern": "participe présent",
+    "meaning": "compressed simultaneous description",
+    "sentence": "Les personnes ___ un billet peuvent entrer.",
+    "english": "People holding a ticket may enter.",
+    "answers": [
+      "ayant"
+    ]
+  },
+  {
+    "id": "fr-grammar-b2-12",
+    "level": "B2",
+    "pattern": "après que + indicatif",
+    "meaning": "completed prior event",
+    "sentence": "Après qu’il ___ terminé, nous sommes partis.",
+    "english": "After he had finished, we left.",
+    "answers": [
+      "avait"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-01",
+    "level": "C1",
+    "pattern": "subjonctif après concession",
+    "meaning": "subjunctive in a concessive clause",
+    "sentence": "Aussi utile que ce ___, cela coûte cher.",
+    "english": "However useful it may be, it is expensive.",
+    "answers": [
+      "soit"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-02",
+    "level": "C1",
+    "pattern": "inversion littéraire avec à peine",
+    "meaning": "inverted immediate sequence",
+    "sentence": "À peine ___-il arrivé que la réunion commença.",
+    "english": "He had barely arrived when the meeting began.",
+    "answers": [
+      "fut"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-03",
+    "level": "C1",
+    "pattern": "nominalisation",
+    "meaning": "formal noun-based expression",
+    "sentence": "La ___ du projet a surpris l’équipe.",
+    "english": "The project’s cancellation surprised the team.",
+    "answers": [
+      "suppression"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-04",
+    "level": "C1",
+    "pattern": "participe composé",
+    "meaning": "anterior action in a participial phrase",
+    "sentence": "___ terminé son analyse, elle partit.",
+    "english": "Having finished her analysis, she left.",
+    "answers": [
+      "Ayant"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-05",
+    "level": "C1",
+    "pattern": "faute de",
+    "meaning": "cause through absence",
+    "sentence": "___ de preuves, l’affaire fut classée.",
+    "english": "For lack of evidence, the case was closed.",
+    "answers": [
+      "Faute"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-06",
+    "level": "C1",
+    "pattern": "pour peu que",
+    "meaning": "minimal sufficient condition",
+    "sentence": "Pour peu qu’on ___ attention, on comprend la nuance.",
+    "english": "With just a little attention, one understands the nuance.",
+    "answers": [
+      "fasse"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-07",
+    "level": "C1",
+    "pattern": "encore que",
+    "meaning": "qualified concession",
+    "sentence": "La solution est solide, encore qu’elle ___ coûteuse.",
+    "english": "The solution is sound, though it may be costly.",
+    "answers": [
+      "soit"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-08",
+    "level": "C1",
+    "pattern": "à supposer que",
+    "meaning": "hypothetical premise",
+    "sentence": "À supposer qu’il ___, que ferions-nous ?",
+    "english": "Supposing he refuses, what would we do?",
+    "answers": [
+      "refuse"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-09",
+    "level": "C1",
+    "pattern": "sans que + subjonctif",
+    "meaning": "absence of an accompanying action",
+    "sentence": "Elle partit sans que personne ne la ___.",
+    "english": "She left without anyone seeing her.",
+    "answers": [
+      "voie"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-10",
+    "level": "C1",
+    "pattern": "ne explétif",
+    "meaning": "formal non-negative ne",
+    "sentence": "Je crains qu’il ne ___ trop tard.",
+    "english": "I fear that he may arrive too late.",
+    "answers": [
+      "vienne"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-11",
+    "level": "C1",
+    "pattern": "pronom relatif composé",
+    "meaning": "formal relative link",
+    "sentence": "Les principes sur ___ repose l’accord sont clairs.",
+    "english": "The principles on which the agreement rests are clear.",
+    "answers": [
+      "lesquels"
+    ]
+  },
+  {
+    "id": "fr-grammar-c1-12",
+    "level": "C1",
+    "pattern": "discours indirect au passé",
+    "meaning": "tense shift in reported speech",
+    "sentence": "Il a affirmé qu’il ___ le dossier le lendemain.",
+    "english": "He stated that he would submit the file the next day.",
+    "answers": [
+      "remettrait"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-01",
+    "level": "C2",
+    "pattern": "subjonctif imparfait littéraire",
+    "meaning": "literary past subjunctive",
+    "sentence": "Il fallait qu’il ___ avant l’aube.",
+    "english": "He had to leave before dawn.",
+    "answers": [
+      "partît"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-02",
+    "level": "C2",
+    "pattern": "subjonctif plus-que-parfait",
+    "meaning": "literary anterior subjunctive",
+    "sentence": "Elle doutait qu’il ___ compris.",
+    "english": "She doubted that he had understood.",
+    "answers": [
+      "eût"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-03",
+    "level": "C2",
+    "pattern": "conditionnel journalistique",
+    "meaning": "unconfirmed reported information",
+    "sentence": "Le suspect ___ quitté le pays.",
+    "english": "The suspect has reportedly left the country.",
+    "answers": [
+      "aurait"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-04",
+    "level": "C2",
+    "pattern": "inversion après peut-être",
+    "meaning": "formal subject-verb inversion",
+    "sentence": "Peut-être ___-nous sous-estimé le risque.",
+    "english": "Perhaps we underestimated the risk.",
+    "answers": [
+      "avons"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-05",
+    "level": "C2",
+    "pattern": "tout … que",
+    "meaning": "concession with adjective",
+    "sentence": "Tout compétent qu’il ___, il peut se tromper.",
+    "english": "Competent though he is, he can be mistaken.",
+    "answers": [
+      "soit"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-06",
+    "level": "C2",
+    "pattern": "loin que",
+    "meaning": "rejected proposition with subjunctive",
+    "sentence": "Loin que le débat ___ clos, il commence à peine.",
+    "english": "Far from being over, the debate is only beginning.",
+    "answers": [
+      "soit"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-07",
+    "level": "C2",
+    "pattern": "dussé-je",
+    "meaning": "literary concessive inversion",
+    "sentence": "___-je attendre, je resterai.",
+    "english": "Even if I must wait, I will stay.",
+    "answers": [
+      "Dussé"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-08",
+    "level": "C2",
+    "pattern": "ellipse du ne",
+    "meaning": "formal omission in coordinated negation",
+    "sentence": "Il ne proteste ni ne ___.",
+    "english": "He neither protests nor complains.",
+    "answers": [
+      "se plaint"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-09",
+    "level": "C2",
+    "pattern": "quelque … que",
+    "meaning": "indefinite concession",
+    "sentence": "___ soient leurs raisons, ils devront répondre.",
+    "english": "Whatever their reasons may be, they will have to answer.",
+    "answers": [
+      "Quelles que"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-10",
+    "level": "C2",
+    "pattern": "ce en quoi",
+    "meaning": "sentential relative link",
+    "sentence": "Il a tenu parole, ___ quoi je lui suis reconnaissant.",
+    "english": "He kept his word, for which I am grateful to him.",
+    "answers": [
+      "ce en"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-11",
+    "level": "C2",
+    "pattern": "n’eût été",
+    "meaning": "literary counterfactual phrase",
+    "sentence": "___ été son aide, nous aurions échoué.",
+    "english": "Had it not been for his help, we would have failed.",
+    "answers": [
+      "N’eût"
+    ]
+  },
+  {
+    "id": "fr-grammar-c2-12",
+    "level": "C2",
+    "pattern": "double pronom objet",
+    "meaning": "order of two object pronouns",
+    "sentence": "Ces documents, elle ___ ___ remettra demain.",
+    "english": "She will give these documents to him tomorrow.",
+    "answers": [
+      "les",
+      "lui"
+    ]
+  }
+]

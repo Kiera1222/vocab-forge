@@ -1,0 +1,799 @@
+[
+  {
+    "id": "es-grammar-a1-01",
+    "level": "A1",
+    "pattern": "artículos definidos",
+    "meaning": "definite articles",
+    "sentence": "___ niño lee y ___ niña escribe.",
+    "english": "The boy reads and the girl writes.",
+    "answers": [
+      "El",
+      "la"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-02",
+    "level": "A1",
+    "pattern": "artículos indefinidos",
+    "meaning": "indefinite articles",
+    "sentence": "Hay ___ libro y ___ mesa aquí.",
+    "english": "There is a book and a table here.",
+    "answers": [
+      "un",
+      "una"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-03",
+    "level": "A1",
+    "pattern": "ser, presente",
+    "meaning": "present forms of “to be”",
+    "sentence": "Yo ___ estudiante y ellos ___ profesores.",
+    "english": "I am a student and they are teachers.",
+    "answers": [
+      "soy",
+      "son"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-04",
+    "level": "A1",
+    "pattern": "estar, presente",
+    "meaning": "temporary state or location",
+    "sentence": "Tú ___ cansado y nosotros ___ en casa.",
+    "english": "You are tired and we are at home.",
+    "answers": [
+      "estás",
+      "estamos"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-05",
+    "level": "A1",
+    "pattern": "-ar, presente",
+    "meaning": "regular present-tense ending",
+    "sentence": "Ella ___ español cada día.",
+    "english": "She studies Spanish every day.",
+    "answers": [
+      "estudia"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-06",
+    "level": "A1",
+    "pattern": "tener, presente",
+    "meaning": "irregular present tense",
+    "sentence": "Nosotros ___ dos bicicletas.",
+    "english": "We have two bicycles.",
+    "answers": [
+      "tenemos"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-07",
+    "level": "A1",
+    "pattern": "ir a + infinitivo",
+    "meaning": "near future",
+    "sentence": "Mañana voy a ___ temprano.",
+    "english": "Tomorrow I am going to get up early.",
+    "answers": [
+      "levantarme"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-08",
+    "level": "A1",
+    "pattern": "negación con no",
+    "meaning": "basic verbal negation",
+    "sentence": "Ellos ___ comen carne.",
+    "english": "They do not eat meat.",
+    "answers": [
+      "no"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-09",
+    "level": "A1",
+    "pattern": "adjetivo femenino",
+    "meaning": "gender agreement",
+    "sentence": "La puerta es ___.",
+    "english": "The door is white.",
+    "answers": [
+      "blanca"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-10",
+    "level": "A1",
+    "pattern": "adjetivo plural",
+    "meaning": "number agreement",
+    "sentence": "Los coches son ___.",
+    "english": "The cars are fast.",
+    "answers": [
+      "rápidos"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-11",
+    "level": "A1",
+    "pattern": "contracción al",
+    "meaning": "a + el",
+    "sentence": "Vamos ___ parque después de clase.",
+    "english": "We are going to the park after class.",
+    "answers": [
+      "al"
+    ]
+  },
+  {
+    "id": "es-grammar-a1-12",
+    "level": "A1",
+    "pattern": "hay",
+    "meaning": "expressing existence",
+    "sentence": "___ tres sillas en la cocina.",
+    "english": "There are three chairs in the kitchen.",
+    "answers": [
+      "Hay"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-01",
+    "level": "A2",
+    "pattern": "pretérito perfecto",
+    "meaning": "recent or relevant past",
+    "sentence": "Hoy he ___ mucho.",
+    "english": "I have worked a lot today.",
+    "answers": [
+      "trabajado"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-02",
+    "level": "A2",
+    "pattern": "pretérito indefinido regular",
+    "meaning": "completed past event",
+    "sentence": "Ayer ___ el museo.",
+    "english": "Yesterday we visited the museum.",
+    "answers": [
+      "visitamos"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-03",
+    "level": "A2",
+    "pattern": "pretérito indefinido irregular",
+    "meaning": "irregular completed past",
+    "sentence": "Ella ___ la verdad anoche.",
+    "english": "She told the truth last night.",
+    "answers": [
+      "dijo"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-04",
+    "level": "A2",
+    "pattern": "pronombre de objeto directo",
+    "meaning": "direct-object pronoun",
+    "sentence": "La carta, yo ___ escribo ahora.",
+    "english": "I am writing the letter now.",
+    "answers": [
+      "la"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-05",
+    "level": "A2",
+    "pattern": "pronombre de objeto indirecto",
+    "meaning": "indirect-object pronoun",
+    "sentence": "A Marta ___ doy las llaves.",
+    "english": "I give Marta the keys.",
+    "answers": [
+      "le"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-06",
+    "level": "A2",
+    "pattern": "estar + gerundio",
+    "meaning": "action in progress",
+    "sentence": "Ahora estamos ___ la cena.",
+    "english": "We are preparing dinner now.",
+    "answers": [
+      "preparando"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-07",
+    "level": "A2",
+    "pattern": "comparativo",
+    "meaning": "comparison with más … que",
+    "sentence": "Este camino es ___ corto que aquel.",
+    "english": "This route is shorter than that one.",
+    "answers": [
+      "más"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-08",
+    "level": "A2",
+    "pattern": "superlativo relativo",
+    "meaning": "highest degree in a group",
+    "sentence": "Es la calle ___ tranquila del barrio.",
+    "english": "It is the quietest street in the neighborhood.",
+    "answers": [
+      "más"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-09",
+    "level": "A2",
+    "pattern": "durante + período",
+    "meaning": "duration of a completed action",
+    "sentence": "Estudié ___ dos horas.",
+    "english": "I studied for two hours.",
+    "answers": [
+      "durante"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-10",
+    "level": "A2",
+    "pattern": "desde hace",
+    "meaning": "ongoing duration",
+    "sentence": "Vivo aquí ___ cinco años.",
+    "english": "I have lived here for five years.",
+    "answers": [
+      "desde hace"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-11",
+    "level": "A2",
+    "pattern": "que relativo",
+    "meaning": "relative pronoun",
+    "sentence": "El libro ___ leo es interesante.",
+    "english": "The book I am reading is interesting.",
+    "answers": [
+      "que"
+    ]
+  },
+  {
+    "id": "es-grammar-a2-12",
+    "level": "A2",
+    "pattern": "imperativo afirmativo",
+    "meaning": "positive informal command",
+    "sentence": "___ la ventana, por favor.",
+    "english": "Open the window, please.",
+    "answers": [
+      "Abre"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-01",
+    "level": "B1",
+    "pattern": "pretérito imperfecto",
+    "meaning": "habitual past action",
+    "sentence": "De niño, ___ aquí cada verano.",
+    "english": "As a child, I used to come here every summer.",
+    "answers": [
+      "venía"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-02",
+    "level": "B1",
+    "pattern": "pluscuamperfecto",
+    "meaning": "action before another past action",
+    "sentence": "Ya había ___ cuando llamaste.",
+    "english": "I had already left when you called.",
+    "answers": [
+      "salido"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-03",
+    "level": "B1",
+    "pattern": "futuro simple",
+    "meaning": "future prediction",
+    "sentence": "Mañana ___ la respuesta.",
+    "english": "Tomorrow we will know the answer.",
+    "answers": [
+      "sabremos"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-04",
+    "level": "B1",
+    "pattern": "condicional simple",
+    "meaning": "polite or hypothetical statement",
+    "sentence": "Me ___ viajar más.",
+    "english": "I would like to travel more.",
+    "answers": [
+      "gustaría"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-05",
+    "level": "B1",
+    "pattern": "si + imperfecto de subjuntivo",
+    "meaning": "present unreal condition",
+    "sentence": "Si tuviera tiempo, ___ más.",
+    "english": "If I had time, I would read more.",
+    "answers": [
+      "leería"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-06",
+    "level": "B1",
+    "pattern": "subjuntivo de deseo",
+    "meaning": "present subjunctive after a wish",
+    "sentence": "Espero que ___ pronto.",
+    "english": "I hope you come soon.",
+    "answers": [
+      "vengas"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-07",
+    "level": "B1",
+    "pattern": "subjuntivo de necesidad",
+    "meaning": "present subjunctive after necessity",
+    "sentence": "Es necesario que todos ___.",
+    "english": "Everyone must participate.",
+    "answers": [
+      "participen"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-08",
+    "level": "B1",
+    "pattern": "aunque + indicativo",
+    "meaning": "concession about a known fact",
+    "sentence": "Aunque ___ cansado, terminó el trabajo.",
+    "english": "Although he was tired, he finished the work.",
+    "answers": [
+      "estaba"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-09",
+    "level": "B1",
+    "pattern": "pronombre se + lo",
+    "meaning": "order of indirect and direct objects",
+    "sentence": "El informe, ___ ___ envié ayer.",
+    "english": "I sent the report to her yesterday.",
+    "answers": [
+      "se",
+      "lo"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-10",
+    "level": "B1",
+    "pattern": "por vs. para",
+    "meaning": "purpose with para",
+    "sentence": "Estudio español ___ trabajar en Madrid.",
+    "english": "I study Spanish in order to work in Madrid.",
+    "answers": [
+      "para"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-11",
+    "level": "B1",
+    "pattern": "gerundio modal",
+    "meaning": "manner expressed with a gerund",
+    "sentence": "Aprendió mucho ___ con sus vecinos.",
+    "english": "She learned a lot by talking with her neighbors.",
+    "answers": [
+      "hablando"
+    ]
+  },
+  {
+    "id": "es-grammar-b1-12",
+    "level": "B1",
+    "pattern": "estilo indirecto presente",
+    "meaning": "reported statement",
+    "sentence": "Dice que no ___ tiempo.",
+    "english": "He says that he does not have time.",
+    "answers": [
+      "tiene"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-01",
+    "level": "B2",
+    "pattern": "condicional compuesto",
+    "meaning": "past counterfactual result",
+    "sentence": "Con más ayuda, habríamos ___ antes.",
+    "english": "With more help, we would have finished earlier.",
+    "answers": [
+      "terminado"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-02",
+    "level": "B2",
+    "pattern": "si + pluscuamperfecto de subjuntivo",
+    "meaning": "past unreal condition",
+    "sentence": "Si me hubieras avisado, ___ ido.",
+    "english": "If you had warned me, I would have gone.",
+    "answers": [
+      "habría"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-03",
+    "level": "B2",
+    "pattern": "pretérito perfecto de subjuntivo",
+    "meaning": "completed event under doubt or emotion",
+    "sentence": "Me alegra que hayas ___.",
+    "english": "I am glad that you came.",
+    "answers": [
+      "venido"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-04",
+    "level": "B2",
+    "pattern": "voz pasiva",
+    "meaning": "ser + participle",
+    "sentence": "La propuesta ___ aprobada ayer.",
+    "english": "The proposal was approved yesterday.",
+    "answers": [
+      "fue"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-05",
+    "level": "B2",
+    "pattern": "pasiva refleja",
+    "meaning": "se + third-person verb",
+    "sentence": "Aquí se ___ apartamentos.",
+    "english": "Apartments are rented here.",
+    "answers": [
+      "alquilan"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-06",
+    "level": "B2",
+    "pattern": "cuyo relativo",
+    "meaning": "possessive relative adjective",
+    "sentence": "Conocí a una autora ___ novela ganó el premio.",
+    "english": "I met an author whose novel won the prize.",
+    "answers": [
+      "cuya"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-07",
+    "level": "B2",
+    "pattern": "a menos que",
+    "meaning": "exception requiring subjunctive",
+    "sentence": "Iremos a menos que ___.",
+    "english": "We will go unless it rains.",
+    "answers": [
+      "llueva"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-08",
+    "level": "B2",
+    "pattern": "con tal de que",
+    "meaning": "condition requiring subjunctive",
+    "sentence": "Te ayudo con tal de que me ___ la verdad.",
+    "english": "I will help you provided you tell me the truth.",
+    "answers": [
+      "digas"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-09",
+    "level": "B2",
+    "pattern": "por mucho que",
+    "meaning": "concession requiring subjunctive",
+    "sentence": "Por mucho que lo ___, no cambiará de opinión.",
+    "english": "No matter how much you explain it, he will not change his mind.",
+    "answers": [
+      "expliques"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-10",
+    "level": "B2",
+    "pattern": "llevar + gerundio",
+    "meaning": "duration of an ongoing activity",
+    "sentence": "Llevo dos horas ___ este informe.",
+    "english": "I have been writing this report for two hours.",
+    "answers": [
+      "redactando"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-11",
+    "level": "B2",
+    "pattern": "al + infinitivo",
+    "meaning": "time clause with infinitive",
+    "sentence": "___ al llegar, avísame.",
+    "english": "When you arrive, let me know.",
+    "answers": [
+      "Al"
+    ]
+  },
+  {
+    "id": "es-grammar-b2-12",
+    "level": "B2",
+    "pattern": "estilo indirecto pasado",
+    "meaning": "backshift in reported speech",
+    "sentence": "Dijo que ___ al día siguiente.",
+    "english": "She said that she would return the next day.",
+    "answers": [
+      "volvería"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-01",
+    "level": "C1",
+    "pattern": "futuro perfecto",
+    "meaning": "completed action viewed from future",
+    "sentence": "Para junio habrán ___ el puente.",
+    "english": "By June they will have built the bridge.",
+    "answers": [
+      "construido"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-02",
+    "level": "C1",
+    "pattern": "futuro de probabilidad",
+    "meaning": "inference about the present",
+    "sentence": "No contesta; ___ ocupado.",
+    "english": "He is not answering; he must be busy.",
+    "answers": [
+      "estará"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-03",
+    "level": "C1",
+    "pattern": "condicional de conjetura",
+    "meaning": "inference about the past",
+    "sentence": "En aquel momento ___ unos veinte años.",
+    "english": "At that time he was probably about twenty.",
+    "answers": [
+      "tendría"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-04",
+    "level": "C1",
+    "pattern": "como si + imperfecto de subjuntivo",
+    "meaning": "unreal comparison",
+    "sentence": "Habla como si lo ___ todo.",
+    "english": "He talks as if he knew everything.",
+    "answers": [
+      "supiera"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-05",
+    "level": "C1",
+    "pattern": "participio absoluto",
+    "meaning": "compressed anterior circumstance",
+    "sentence": "___ la reunión, todos se marcharon.",
+    "english": "Once the meeting was over, everyone left.",
+    "answers": [
+      "Terminada"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-06",
+    "level": "C1",
+    "pattern": "de ahí que",
+    "meaning": "consequence requiring subjunctive",
+    "sentence": "Faltan datos, de ahí que no ___ concluir.",
+    "english": "Data are missing, hence we cannot draw a conclusion.",
+    "answers": [
+      "podamos"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-07",
+    "level": "C1",
+    "pattern": "siempre que + subjuntivo",
+    "meaning": "condition",
+    "sentence": "Se aceptará siempre que ___ los requisitos.",
+    "english": "It will be accepted provided it meets the requirements.",
+    "answers": [
+      "cumpla"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-08",
+    "level": "C1",
+    "pattern": "pese a que",
+    "meaning": "concession",
+    "sentence": "Pese a que ___ tarde, continuaron.",
+    "english": "Although it was late, they continued.",
+    "answers": [
+      "era"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-09",
+    "level": "C1",
+    "pattern": "no es que",
+    "meaning": "rejected explanation with subjunctive",
+    "sentence": "No es que no ___ ayudarte; no puedo.",
+    "english": "It is not that I do not want to help you; I cannot.",
+    "answers": [
+      "quiera"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-10",
+    "level": "C1",
+    "pattern": "infinitivo compuesto",
+    "meaning": "anterior action with infinitive",
+    "sentence": "Después de haber ___ el texto, respondió.",
+    "english": "After reading the text, she replied.",
+    "answers": [
+      "leído"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-11",
+    "level": "C1",
+    "pattern": "relativo el cual",
+    "meaning": "formal relative pronoun",
+    "sentence": "El acuerdo, sobre ___ debatimos, sigue vigente.",
+    "english": "The agreement, which we debated, remains in force.",
+    "answers": [
+      "el cual"
+    ]
+  },
+  {
+    "id": "es-grammar-c1-12",
+    "level": "C1",
+    "pattern": "nominalización",
+    "meaning": "formal noun phrase",
+    "sentence": "La ___ de la norma generó dudas.",
+    "english": "The repeal of the rule raised doubts.",
+    "answers": [
+      "derogación"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-01",
+    "level": "C2",
+    "pattern": "futuro de subjuntivo",
+    "meaning": "legal or archaic future condition",
+    "sentence": "Quien ___ responsable responderá ante la ley.",
+    "english": "Whoever is responsible shall answer before the law.",
+    "answers": [
+      "fuere"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-02",
+    "level": "C2",
+    "pattern": "futuro perfecto de subjuntivo",
+    "meaning": "legal anterior future condition",
+    "sentence": "Si no se ___ resuelto, se aplazará la vista.",
+    "english": "If it has not been resolved, the hearing will be postponed.",
+    "answers": [
+      "hubiere"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-03",
+    "level": "C2",
+    "pattern": "imperfecto de subjuntivo en -se",
+    "meaning": "alternative literary subjunctive",
+    "sentence": "Aunque ___ difícil, lo intentaría.",
+    "english": "Even if it were difficult, I would try.",
+    "answers": [
+      "fuese"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-04",
+    "level": "C2",
+    "pattern": "pluscuamperfecto de subjuntivo",
+    "meaning": "past counterfactual premise",
+    "sentence": "Ojalá lo ___ sabido antes.",
+    "english": "If only I had known earlier.",
+    "answers": [
+      "hubiera"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-05",
+    "level": "C2",
+    "pattern": "inversión concesiva",
+    "meaning": "formal concessive structure",
+    "sentence": "___ quien fuere, deberá identificarse.",
+    "english": "Whoever it may be, they must identify themselves.",
+    "answers": [
+      "Sea"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-06",
+    "level": "C2",
+    "pattern": "ni que + subjuntivo",
+    "meaning": "emphatic rejection of a comparison",
+    "sentence": "¡Ni que ___ la primera vez!",
+    "english": "You would think it were the first time!",
+    "answers": [
+      "fuera"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-07",
+    "level": "C2",
+    "pattern": "que yo sepa",
+    "meaning": "epistemic limiting phrase",
+    "sentence": "___ yo sepa, nadie se ha opuesto.",
+    "english": "As far as I know, no one has objected.",
+    "answers": [
+      "Que"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-08",
+    "level": "C2",
+    "pattern": "no fuera a ser que",
+    "meaning": "precaution against an unwanted result",
+    "sentence": "Llevó paraguas, no fuera a ser que ___.",
+    "english": "She took an umbrella in case it rained.",
+    "answers": [
+      "lloviera"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-09",
+    "level": "C2",
+    "pattern": "haber de + infinitivo",
+    "meaning": "formal obligation or future",
+    "sentence": "Los candidatos han de ___ la solicitud hoy.",
+    "english": "The applicants must submit the application today.",
+    "answers": [
+      "presentar"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-10",
+    "level": "C2",
+    "pattern": "llegar a + infinitivo",
+    "meaning": "culminative verbal periphrasis",
+    "sentence": "Nunca llegó a ___ la causa.",
+    "english": "He never managed to understand the cause.",
+    "answers": [
+      "comprender"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-11",
+    "level": "C2",
+    "pattern": "dativo ético",
+    "meaning": "affected-person clitic",
+    "sentence": "No te me ___ ahora.",
+    "english": "Do not go away on me now.",
+    "answers": [
+      "vayas"
+    ]
+  },
+  {
+    "id": "es-grammar-c2-12",
+    "level": "C2",
+    "pattern": "doble pronombre relativo",
+    "meaning": "complex prepositional relative",
+    "sentence": "La investigadora, gracias a ___ se aclaró el caso, declaró ayer.",
+    "english": "The researcher, thanks to whom the case was clarified, testified yesterday.",
+    "answers": [
+      "quien"
+    ]
+  }
+]

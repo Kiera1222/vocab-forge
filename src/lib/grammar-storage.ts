@@ -1,67 +1,75 @@
-import { GRAMMAR_LEVELS, getGrammar } from "@/data/grammar";
+import { getGrammar, getGrammarLevels } from "@/data/grammar";
 import type {
   GrammarCompletion,
   GrammarStats,
   GrammarWrongEntry,
 } from "@/types/grammar";
-import type { JlptLevel } from "@/types/vocabulary";
+import type { LanguageCode, Level } from "@/types/vocabulary";
 
-const keys = {
-  wrong: "ja-grammar-wrong-answers",
-  stats: "ja-grammar-stats",
-  mastered: "ja-grammar-mastered",
-};
+function keys(lang: LanguageCode) {
+  const prefix = `${lang}-grammar`;
+  return {
+    wrong: `${prefix}-wrong-answers`,
+    stats: `${prefix}-stats`,
+    mastered: `${prefix}-mastered`,
+  };
+}
 
 function isBrowser() {
   return typeof window !== "undefined";
 }
 
-function emptyLevelStats(): Record<
-  JlptLevel,
-  { answered: number; correct: number }
-> {
-  return GRAMMAR_LEVELS.reduce(
-    (acc, level) => {
-      acc[level] = { answered: 0, correct: 0 };
-      return acc;
-    },
-    {} as Record<JlptLevel, { answered: number; correct: number }>
+function emptyLevelStats(
+  lang: LanguageCode
+): Partial<Record<Level, { answered: number; correct: number }>> {
+  return Object.fromEntries(
+    getGrammarLevels(lang).map((level) => [
+      level,
+      { answered: 0, correct: 0 },
+    ])
   );
 }
 
-function emptyStats(): GrammarStats {
+function emptyStats(lang: LanguageCode): GrammarStats {
   return {
     totalAnswered: 0,
     totalCorrect: 0,
     sessionsCompleted: 0,
-    levelStats: emptyLevelStats(),
+    levelStats: emptyLevelStats(lang),
   };
 }
 
-export function getGrammarWrongAnswers(): GrammarWrongEntry[] {
+export function getGrammarWrongAnswers(
+  lang: LanguageCode
+): GrammarWrongEntry[] {
   if (!isBrowser()) return [];
   try {
-    const raw = localStorage.getItem(keys.wrong);
+    const raw = localStorage.getItem(keys(lang).wrong);
     return raw ? (JSON.parse(raw) as GrammarWrongEntry[]) : [];
   } catch {
     return [];
   }
 }
 
-function getMastered(): Set<string> {
+function getMastered(lang: LanguageCode): Set<string> {
   if (!isBrowser()) return new Set();
   try {
-    const raw = localStorage.getItem(keys.mastered);
+    const raw = localStorage.getItem(keys(lang).mastered);
     return raw ? new Set(JSON.parse(raw) as string[]) : new Set();
   } catch {
     return new Set();
   }
 }
 
-export function recordGrammarAnswer(id: string, isCorrect: boolean) {
+export function recordGrammarAnswer(
+  lang: LanguageCode,
+  id: string,
+  isCorrect: boolean
+) {
   if (!isBrowser()) return;
-  const wrong = getGrammarWrongAnswers();
-  const mastered = getMastered();
+  const storageKeys = keys(lang);
+  const wrong = getGrammarWrongAnswers(lang);
+  const mastered = getMastered(lang);
   const index = wrong.findIndex((entry) => entry.grammarId === id);
 
   if (isCorrect) {
@@ -90,35 +98,38 @@ export function recordGrammarAnswer(id: string, isCorrect: boolean) {
     }
   }
 
-  localStorage.setItem(keys.wrong, JSON.stringify(wrong));
-  localStorage.setItem(keys.mastered, JSON.stringify([...mastered]));
+  localStorage.setItem(storageKeys.wrong, JSON.stringify(wrong));
+  localStorage.setItem(storageKeys.mastered, JSON.stringify([...mastered]));
 }
 
 export function getGrammarCompletion(
-  levels: JlptLevel[] = GRAMMAR_LEVELS
+  lang: LanguageCode,
+  levels: Level[] = getGrammarLevels(lang)
 ): GrammarCompletion[] {
-  const bank = getGrammar();
-  const mastered = getMastered();
-  const wrong = new Set(getGrammarWrongAnswers().map((entry) => entry.grammarId));
+  const bank = getGrammar(lang);
+  const mastered = getMastered(lang);
+  const wrong = new Set(
+    getGrammarWrongAnswers(lang).map((entry) => entry.grammarId)
+  );
   return levels.map((level) => {
-    const total = bank.filter((item) => item.level === level).length;
-    const masteredCount = bank.filter(
-      (item) =>
-        item.level === level &&
-        mastered.has(item.id) &&
-        !wrong.has(item.id)
+    const levelItems = bank.filter((item) => item.level === level);
+    const masteredCount = levelItems.filter(
+      (item) => mastered.has(item.id) && !wrong.has(item.id)
     ).length;
     return {
       level,
       mastered: masteredCount,
-      total,
-      percent: total > 0 ? Math.round((masteredCount / total) * 100) : 0,
+      total: levelItems.length,
+      percent:
+        levelItems.length > 0
+          ? Math.round((masteredCount / levelItems.length) * 100)
+          : 0,
     };
   });
 }
 
-export function getGrammarOverall(levels?: JlptLevel[]) {
-  const rows = getGrammarCompletion(levels);
+export function getGrammarOverall(lang: LanguageCode, levels?: Level[]) {
+  const rows = getGrammarCompletion(lang, levels);
   const mastered = rows.reduce((sum, row) => sum + row.mastered, 0);
   const total = rows.reduce((sum, row) => sum + row.total, 0);
   return {
@@ -128,46 +139,55 @@ export function getGrammarOverall(levels?: JlptLevel[]) {
   };
 }
 
-export function getGrammarStats(): GrammarStats {
-  if (!isBrowser()) return emptyStats();
+export function getGrammarStats(lang: LanguageCode): GrammarStats {
+  if (!isBrowser()) return emptyStats(lang);
   try {
-    const raw = localStorage.getItem(keys.stats);
-    if (!raw) return emptyStats();
+    const raw = localStorage.getItem(keys(lang).stats);
+    if (!raw) return emptyStats(lang);
     const stats = JSON.parse(raw) as GrammarStats;
     return {
-      ...emptyStats(),
+      ...emptyStats(lang),
       ...stats,
-      levelStats: { ...emptyLevelStats(), ...stats.levelStats },
+      levelStats: { ...emptyLevelStats(lang), ...stats.levelStats },
     };
   } catch {
-    return emptyStats();
+    return emptyStats(lang);
   }
 }
 
-export function updateGrammarStats(isCorrect: boolean, level: JlptLevel) {
+export function updateGrammarStats(
+  lang: LanguageCode,
+  isCorrect: boolean,
+  level: Level
+) {
   if (!isBrowser()) return;
-  const stats = getGrammarStats();
+  const stats = getGrammarStats(lang);
+  const levelStats = stats.levelStats[level] ?? {
+    answered: 0,
+    correct: 0,
+  };
   stats.totalAnswered += 1;
   if (isCorrect) stats.totalCorrect += 1;
-  stats.levelStats[level].answered += 1;
-  if (isCorrect) stats.levelStats[level].correct += 1;
-  localStorage.setItem(keys.stats, JSON.stringify(stats));
+  levelStats.answered += 1;
+  if (isCorrect) levelStats.correct += 1;
+  stats.levelStats[level] = levelStats;
+  localStorage.setItem(keys(lang).stats, JSON.stringify(stats));
 }
 
-export function incrementGrammarSessions() {
+export function incrementGrammarSessions(lang: LanguageCode) {
   if (!isBrowser()) return;
-  const stats = getGrammarStats();
+  const stats = getGrammarStats(lang);
   stats.sessionsCompleted += 1;
-  localStorage.setItem(keys.stats, JSON.stringify(stats));
+  localStorage.setItem(keys(lang).stats, JSON.stringify(stats));
 }
 
-export function clearGrammarWrongAnswers() {
+export function clearGrammarWrongAnswers(lang: LanguageCode) {
   if (!isBrowser()) return;
-  localStorage.removeItem(keys.wrong);
+  localStorage.removeItem(keys(lang).wrong);
 }
 
-export function clearGrammarStats() {
+export function clearGrammarStats(lang: LanguageCode) {
   if (!isBrowser()) return;
-  localStorage.removeItem(keys.stats);
-  localStorage.removeItem(keys.mastered);
+  localStorage.removeItem(keys(lang).stats);
+  localStorage.removeItem(keys(lang).mastered);
 }

@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import { LinkButton } from "@/components/link-button";
 import { Progress } from "@/components/ui/progress";
 import { LevelCompletionList } from "@/components/level-completion";
+import { getLanguage } from "@/lib/languages";
 import {
   generateGrammarQuiz,
   parseGrammarQuizConfig,
@@ -29,6 +30,7 @@ import type {
   GrammarCompletion,
   GrammarQuestion,
 } from "@/types/grammar";
+import type { LanguageCode } from "@/types/vocabulary";
 
 function renderSentence(sentence: string): ReactNode {
   const parts = sentence.split("___");
@@ -44,11 +46,12 @@ function renderSentence(sentence: string): ReactNode {
   ));
 }
 
-export function GrammarQuizContent() {
+export function GrammarQuizContent({ lang }: { lang: LanguageCode }) {
   const searchParams = useSearchParams();
+  const language = getLanguage(lang)!;
   const config = useMemo(
-    () => parseGrammarQuizConfig(searchParams),
-    [searchParams]
+    () => parseGrammarQuizConfig(searchParams, lang),
+    [lang, searchParams]
   );
   const [questions, setQuestions] = useState<GrammarQuestion[]>([]);
   const [index, setIndex] = useState(0);
@@ -67,9 +70,9 @@ export function GrammarQuizContent() {
 
   const refresh = useCallback(() => {
     const levels = config.levels.length ? config.levels : undefined;
-    setCompletion(getGrammarCompletion(levels));
-    setOverall(getGrammarOverall(levels));
-  }, [config.levels]);
+    setCompletion(getGrammarCompletion(lang, levels));
+    setOverall(getGrammarOverall(lang, levels));
+  }, [config.levels, lang]);
 
   useEffect(() => {
     setQuestions(generateGrammarQuiz(config));
@@ -93,23 +96,23 @@ export function GrammarQuizContent() {
       setAnswered(true);
       setAnsweredCount((count) => count + 1);
       if (isCorrect) setCorrectCount((count) => count + 1);
-      recordGrammarAnswer(current.item.id, isCorrect);
-      updateGrammarStats(isCorrect, current.item.level);
+      recordGrammarAnswer(lang, current.item.id, isCorrect);
+      updateGrammarStats(lang, isCorrect, current.item.level);
       refresh();
     },
-    [answered, current, refresh]
+    [answered, current, lang, refresh]
   );
 
   const next = useCallback(() => {
     if (index + 1 >= questions.length) {
-      incrementGrammarSessions();
+      incrementGrammarSessions(lang);
       setFinished(true);
       return;
     }
     setIndex((value) => value + 1);
     setSelected(null);
     setAnswered(false);
-  }, [index, questions.length]);
+  }, [index, lang, questions.length]);
 
   const retry = useCallback(() => {
     setQuestions(generateGrammarQuiz(config));
@@ -135,13 +138,13 @@ export function GrammarQuizContent() {
       <div className="flex flex-1 flex-col items-center justify-center gap-6 px-6">
         <p className="text-muted-foreground">
           {config.levels.length === 0
-            ? "Please select at least one JLPT level"
+            ? `Please select at least one ${language.levelLabel}`
             : config.mode === "wrong-only"
               ? "No grammar mistakes to review yet"
               : "No grammar questions available"}
         </p>
-        <LinkButton href="/ja" variant="outline" className="rounded-2xl">
-          Back to Japanese
+        <LinkButton href={`/${lang}`} variant="outline" className="rounded-2xl">
+          Back to {language.name}
         </LinkButton>
       </div>
     );
@@ -156,7 +159,7 @@ export function GrammarQuizContent() {
           <p className="text-muted-foreground">
             {correctCount} / {answeredCount} correct
           </p>
-          <LevelCompletionList rows={completion} lang="ja" />
+          <LevelCompletionList rows={completion} lang={lang} />
           <div className="flex flex-col gap-3">
             <Button
               onClick={retry}
@@ -165,11 +168,11 @@ export function GrammarQuizContent() {
               Try again
             </Button>
             <LinkButton
-              href="/ja"
+              href={`/${lang}`}
               variant="outline"
               className="h-14 rounded-2xl text-base font-normal"
             >
-              Back to Japanese
+              Back to {language.name}
             </LinkButton>
           </div>
         </div>
@@ -183,10 +186,10 @@ export function GrammarQuizContent() {
         <header className="space-y-4">
           <div className="flex items-center justify-between gap-3">
             <Link
-              href="/ja"
+              href={`/${lang}`}
               className="text-sm text-muted-foreground hover:text-foreground"
             >
-              ← Japanese
+              ← {language.name}
             </Link>
             <Badge variant="outline" className="rounded-full font-normal">
               {index + 1} / {questions.length}
@@ -197,13 +200,14 @@ export function GrammarQuizContent() {
             </div>
           </div>
           <Progress value={progress} className="h-1.5" />
-          <LevelCompletionList rows={completion} compact lang="ja" />
+          <LevelCompletionList rows={completion} compact lang={lang} />
         </header>
 
         <main className="space-y-8">
           <div className="space-y-4 text-center">
             <p
-              lang="ja"
+              lang={lang}
+              dir={lang === "ar" ? "rtl" : undefined}
               className="text-2xl font-light leading-relaxed tracking-tight sm:text-3xl"
             >
               {renderSentence(current.item.sentence)}
@@ -238,6 +242,8 @@ export function GrammarQuizContent() {
                   disabled={answered}
                   onClick={() => selectAnswer(optionIndex)}
                   className={classes}
+                  lang={lang}
+                  dir={lang === "ar" ? "rtl" : undefined}
                 >
                   {option}
                 </button>

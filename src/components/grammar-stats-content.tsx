@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { LevelCompletionList } from "@/components/level-completion";
+import { getLanguage } from "@/lib/languages";
 import {
   clearGrammarStats,
   clearGrammarWrongAnswers,
@@ -13,9 +14,11 @@ import {
   getGrammarWrongAnswers,
 } from "@/lib/grammar-storage";
 import type { GrammarCompletion } from "@/types/grammar";
+import type { LanguageCode } from "@/types/vocabulary";
 
-export function GrammarStatsContent() {
-  const [stats, setStats] = useState(() => getGrammarStats());
+export function GrammarStatsContent({ lang }: { lang: LanguageCode }) {
+  const language = getLanguage(lang)!;
+  const [stats, setStats] = useState(() => getGrammarStats(lang));
   const [wrongCount, setWrongCount] = useState(0);
   const [completion, setCompletion] = useState<GrammarCompletion[]>([]);
   const [overall, setOverall] = useState({
@@ -25,10 +28,10 @@ export function GrammarStatsContent() {
   });
 
   const refresh = () => {
-    setStats(getGrammarStats());
-    setWrongCount(getGrammarWrongAnswers().length);
-    setCompletion(getGrammarCompletion());
-    setOverall(getGrammarOverall());
+    setStats(getGrammarStats(lang));
+    setWrongCount(getGrammarWrongAnswers(lang).length);
+    setCompletion(getGrammarCompletion(lang));
+    setOverall(getGrammarOverall(lang));
   };
 
   useEffect(refresh, []);
@@ -43,10 +46,10 @@ export function GrammarStatsContent() {
       <div className="mx-auto w-full max-w-md space-y-10">
         <header className="space-y-4">
           <Link
-            href="/ja"
+            href={`/${lang}`}
             className="text-sm text-muted-foreground hover:text-foreground"
           >
-            ← Back to Japanese
+            ← Back to {language.name}
           </Link>
           <h1 className="text-2xl font-light">Grammar stats</h1>
         </header>
@@ -58,7 +61,7 @@ export function GrammarStatsContent() {
               {overall.mastered}/{overall.total} · {overall.percent}%
             </p>
           </div>
-          <LevelCompletionList rows={completion} lang="ja" />
+          <LevelCompletionList rows={completion} lang={lang} />
         </section>
 
         <section className="grid grid-cols-2 gap-4">
@@ -73,7 +76,7 @@ export function GrammarStatsContent() {
             variant="outline"
             className="flex-1 rounded-2xl"
             onClick={() => {
-              clearGrammarWrongAnswers();
+              clearGrammarWrongAnswers(lang);
               refresh();
             }}
           >
@@ -83,7 +86,7 @@ export function GrammarStatsContent() {
             variant="outline"
             className="flex-1 rounded-2xl"
             onClick={() => {
-              clearGrammarStats();
+              clearGrammarStats(lang);
               refresh();
             }}
           >

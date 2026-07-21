@@ -1,0 +1,797 @@
+[
+  {
+    "id": "it-grammar-a1-01",
+    "level": "A1",
+    "pattern": "definite article: il",
+    "meaning": "masculine singular “the” before most consonants",
+    "sentence": "___ gatto dorme sul divano.",
+    "english": "The cat is sleeping on the sofa.",
+    "answers": [
+      "Il"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-02",
+    "level": "A1",
+    "pattern": "indefinite article: una",
+    "meaning": "feminine singular “a/an”",
+    "sentence": "Marta compra ___ rivista.",
+    "english": "Marta buys a magazine.",
+    "answers": [
+      "una"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-03",
+    "level": "A1",
+    "pattern": "essere, present: sono",
+    "meaning": "first-person singular of “to be”",
+    "sentence": "Io ___ di Torino.",
+    "english": "I am from Turin.",
+    "answers": [
+      "sono"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-04",
+    "level": "A1",
+    "pattern": "avere, present: ha",
+    "meaning": "third-person singular of “to have”",
+    "sentence": "Luca ___ una bicicletta rossa.",
+    "english": "Luca has a red bicycle.",
+    "answers": [
+      "ha"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-05",
+    "level": "A1",
+    "pattern": "regular -are verb: parliamo",
+    "meaning": "first-person plural present",
+    "sentence": "Noi ___ italiano a casa.",
+    "english": "We speak Italian at home.",
+    "answers": [
+      "parliamo"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-06",
+    "level": "A1",
+    "pattern": "andare, present: vanno",
+    "meaning": "third-person plural of “to go”",
+    "sentence": "I bambini ___ a scuola a piedi.",
+    "english": "The children go to school on foot.",
+    "answers": [
+      "vanno"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-07",
+    "level": "A1",
+    "pattern": "possessive: mia",
+    "meaning": "feminine singular “my”",
+    "sentence": "Questa è ___ sorella.",
+    "english": "This is my sister.",
+    "answers": [
+      "mia"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-08",
+    "level": "A1",
+    "pattern": "negation: non",
+    "meaning": "places “not” before the verb",
+    "sentence": "Giulia ___ mangia carne.",
+    "english": "Giulia does not eat meat.",
+    "answers": [
+      "non"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-09",
+    "level": "A1",
+    "pattern": "articulated preposition: nel",
+    "meaning": "in + il, meaning “in the”",
+    "sentence": "Il latte è ___ frigorifero.",
+    "english": "The milk is in the refrigerator.",
+    "answers": [
+      "nel"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-10",
+    "level": "A1",
+    "pattern": "plural adjective agreement: piccoli",
+    "meaning": "masculine plural adjective ending",
+    "sentence": "I tavoli sono ___.",
+    "english": "The tables are small.",
+    "answers": [
+      "piccoli"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-11",
+    "level": "A1",
+    "pattern": "piacere: mi piace",
+    "meaning": "expresses “I like” with a singular subject",
+    "sentence": "___ questa canzone.",
+    "english": "I like this song.",
+    "answers": [
+      "Mi piace"
+    ]
+  },
+  {
+    "id": "it-grammar-a1-12",
+    "level": "A1",
+    "pattern": "interrogative: quando",
+    "meaning": "asks about time",
+    "sentence": "___ parte il treno?",
+    "english": "When does the train leave?",
+    "answers": [
+      "Quando"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-01",
+    "level": "A2",
+    "pattern": "passato prossimo with avere",
+    "meaning": "completed past action",
+    "sentence": "Ieri ___ un museo.",
+    "english": "Yesterday I visited a museum.",
+    "answers": [
+      "ho visitato"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-02",
+    "level": "A2",
+    "pattern": "passato prossimo with essere",
+    "meaning": "movement verb with participle agreement",
+    "sentence": "Anna ___ tardi.",
+    "english": "Anna arrived late.",
+    "answers": [
+      "è arrivata"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-03",
+    "level": "A2",
+    "pattern": "imperfetto: abitavamo",
+    "meaning": "habitual or background past",
+    "sentence": "Da piccoli, ___ in campagna.",
+    "english": "When we were children, we lived in the countryside.",
+    "answers": [
+      "abitavamo"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-04",
+    "level": "A2",
+    "pattern": "direct object pronoun: lo",
+    "meaning": "replaces a masculine singular object",
+    "sentence": "Il pane? ___ compro io.",
+    "english": "The bread? I will buy it.",
+    "answers": [
+      "Lo"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-05",
+    "level": "A2",
+    "pattern": "indirect object pronoun: gli",
+    "meaning": "means “to him”",
+    "sentence": "Marco è malato: ___ telefono stasera.",
+    "english": "Marco is ill: I will call him tonight.",
+    "answers": [
+      "gli"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-06",
+    "level": "A2",
+    "pattern": "reflexive present: si alza",
+    "meaning": "third-person singular reflexive action",
+    "sentence": "Paolo ___ alle sette.",
+    "english": "Paolo gets up at seven.",
+    "answers": [
+      "si alza"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-07",
+    "level": "A2",
+    "pattern": "comparative: più...di",
+    "meaning": "compares two nouns for superiority",
+    "sentence": "Roma è ___ grande ___ Bologna.",
+    "english": "Rome is larger than Bologna.",
+    "answers": [
+      "più",
+      "di"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-08",
+    "level": "A2",
+    "pattern": "future: partirò",
+    "meaning": "first-person simple future",
+    "sentence": "Domani ___ molto presto.",
+    "english": "Tomorrow I will leave very early.",
+    "answers": [
+      "partirò"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-09",
+    "level": "A2",
+    "pattern": "present progressive: stare + gerund",
+    "meaning": "describes an action in progress",
+    "sentence": "Noi stiamo ___ la cena.",
+    "english": "We are preparing dinner.",
+    "answers": [
+      "preparando"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-10",
+    "level": "A2",
+    "pattern": "formal imperative: entri",
+    "meaning": "polite singular command",
+    "sentence": "Prego, ___ pure.",
+    "english": "Please, come in.",
+    "answers": [
+      "entri"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-11",
+    "level": "A2",
+    "pattern": "partitive article: del",
+    "meaning": "an unspecified amount of a masculine mass noun",
+    "sentence": "Vorrei ___ formaggio.",
+    "english": "I would like some cheese.",
+    "answers": [
+      "del"
+    ]
+  },
+  {
+    "id": "it-grammar-a2-12",
+    "level": "A2",
+    "pattern": "time preposition: da",
+    "meaning": "marks an action continuing since a point",
+    "sentence": "Studio qui ___ settembre.",
+    "english": "I have studied here since September.",
+    "answers": [
+      "da"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-01",
+    "level": "B1",
+    "pattern": "present subjunctive after penso che",
+    "meaning": "expresses a subjective judgment",
+    "sentence": "Penso che Sara ___ ragione.",
+    "english": "I think Sara is right.",
+    "answers": [
+      "abbia"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-02",
+    "level": "B1",
+    "pattern": "present subjunctive: sia",
+    "meaning": "follows an impersonal evaluation",
+    "sentence": "È possibile che il negozio ___ chiuso.",
+    "english": "The shop may be closed.",
+    "answers": [
+      "sia"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-03",
+    "level": "B1",
+    "pattern": "conditional present: vorrei",
+    "meaning": "makes a polite request",
+    "sentence": "___ parlare con la responsabile.",
+    "english": "I would like to speak with the manager.",
+    "answers": [
+      "Vorrei"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-04",
+    "level": "B1",
+    "pattern": "past conditional: avrei comprato",
+    "meaning": "unreal completed result",
+    "sentence": "Con più soldi, ___ quel quadro.",
+    "english": "With more money, I would have bought that painting.",
+    "answers": [
+      "avrei comprato"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-05",
+    "level": "B1",
+    "pattern": "relative pronoun: cui",
+    "meaning": "follows a preposition in a relative clause",
+    "sentence": "La collega con ___ lavoro è molto precisa.",
+    "english": "The colleague I work with is very precise.",
+    "answers": [
+      "cui"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-06",
+    "level": "B1",
+    "pattern": "impersonal si",
+    "meaning": "expresses a general subject",
+    "sentence": "In questa biblioteca ___ in silenzio.",
+    "english": "In this library, people speak quietly.",
+    "answers": [
+      "si parla"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-07",
+    "level": "B1",
+    "pattern": "passive voice: è stato aperto",
+    "meaning": "essere plus past participle",
+    "sentence": "Il ponte ___ nel 1998.",
+    "english": "The bridge was opened in 1998.",
+    "answers": [
+      "è stato aperto"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-08",
+    "level": "B1",
+    "pattern": "trapassato prossimo",
+    "meaning": "action completed before another past event",
+    "sentence": "Quando arrivai, il film ___.",
+    "english": "When I arrived, the film had already begun.",
+    "answers": [
+      "era già cominciato"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-09",
+    "level": "B1",
+    "pattern": "gerund of manner",
+    "meaning": "shows how a simultaneous action occurs",
+    "sentence": "Ha imparato molto ___ i colleghi.",
+    "english": "She learned a lot by observing her colleagues.",
+    "answers": [
+      "osservando"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-10",
+    "level": "B1",
+    "pattern": "ne as quantity pronoun",
+    "meaning": "replaces di plus a noun after a quantity",
+    "sentence": "Quanti biscotti vuoi? ___ prendo due.",
+    "english": "How many biscuits do you want? I will take two.",
+    "answers": [
+      "Ne"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-11",
+    "level": "B1",
+    "pattern": "indirect speech: ha detto che",
+    "meaning": "introduces a reported statement",
+    "sentence": "Laura ___ sarebbe arrivata dopo.",
+    "english": "Laura said that she would arrive later.",
+    "answers": [
+      "ha detto che"
+    ]
+  },
+  {
+    "id": "it-grammar-b1-12",
+    "level": "B1",
+    "pattern": "concession: nonostante",
+    "meaning": "means “despite” before a noun",
+    "sentence": "___ la stanchezza, abbiamo continuato.",
+    "english": "Despite the tiredness, we continued.",
+    "answers": [
+      "Nonostante"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-01",
+    "level": "B2",
+    "pattern": "imperfect subjunctive: sapessi",
+    "meaning": "present counterfactual condition",
+    "sentence": "Se ___ la risposta, te la direi.",
+    "english": "If I knew the answer, I would tell you.",
+    "answers": [
+      "sapessi"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-02",
+    "level": "B2",
+    "pattern": "pluperfect subjunctive",
+    "meaning": "past counterfactual condition",
+    "sentence": "Se mi ___, sarei venuto.",
+    "english": "If you had invited me, I would have come.",
+    "answers": [
+      "avessi invitato"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-03",
+    "level": "B2",
+    "pattern": "past subjunctive: abbia capito",
+    "meaning": "completed event under doubt",
+    "sentence": "Dubito che lui ___ il problema.",
+    "english": "I doubt that he understood the problem.",
+    "answers": [
+      "abbia capito"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-04",
+    "level": "B2",
+    "pattern": "combined pronouns: glielo",
+    "meaning": "means “it to him”",
+    "sentence": "Se vedo Carlo, ___ spiego.",
+    "english": "If I see Carlo, I will explain it to him.",
+    "answers": [
+      "glielo"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-05",
+    "level": "B2",
+    "pattern": "relative possessive: il cui",
+    "meaning": "means “whose” before a masculine noun",
+    "sentence": "Ho incontrato una regista ___ film ha vinto.",
+    "english": "I met a director whose film won.",
+    "answers": [
+      "il cui"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-06",
+    "level": "B2",
+    "pattern": "passive si",
+    "meaning": "third-person plural agrees with the passive subject",
+    "sentence": "Qui ___ prodotti locali.",
+    "english": "Local products are sold here.",
+    "answers": [
+      "si vendono"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-07",
+    "level": "B2",
+    "pattern": "future perfect",
+    "meaning": "action completed before a future point",
+    "sentence": "Quando ___ il lavoro, uscirò.",
+    "english": "When I have finished the work, I will go out.",
+    "answers": [
+      "avrò finito"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-08",
+    "level": "B2",
+    "pattern": "concessive subjunctive: benché",
+    "meaning": "means “although” and takes subjunctive",
+    "sentence": "___ fosse tardi, restammo ancora.",
+    "english": "Although it was late, we stayed longer.",
+    "answers": [
+      "Benché"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-09",
+    "level": "B2",
+    "pattern": "in order that: affinché",
+    "meaning": "purpose conjunction taking subjunctive",
+    "sentence": "Ti scrivo ___ tu sappia tutto.",
+    "english": "I am writing so that you know everything.",
+    "answers": [
+      "affinché"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-10",
+    "level": "B2",
+    "pattern": "far fare causative",
+    "meaning": "fare plus infinitive delegates an action",
+    "sentence": "Domani farò ___ la caldaia.",
+    "english": "Tomorrow I will have the boiler checked.",
+    "answers": [
+      "controllare"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-11",
+    "level": "B2",
+    "pattern": "gerund perfect",
+    "meaning": "marks an action completed before the main one",
+    "sentence": "___ il rapporto, lo inviò.",
+    "english": "Having reviewed the report, she sent it.",
+    "answers": [
+      "Avendo rivisto"
+    ]
+  },
+  {
+    "id": "it-grammar-b2-12",
+    "level": "B2",
+    "pattern": "hypothetical future condition",
+    "meaning": "future result after a present indicative condition",
+    "sentence": "Se domani ___, rimarremo a casa.",
+    "english": "If it rains tomorrow, we will stay home.",
+    "answers": [
+      "pioverà"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-01",
+    "level": "C1",
+    "pattern": "literary past historic: giunse",
+    "meaning": "narrative completed action in formal writing",
+    "sentence": "Dopo mesi di viaggio, la spedizione ___ alla costa.",
+    "english": "After months of travel, the expedition reached the coast.",
+    "answers": [
+      "giunse"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-02",
+    "level": "C1",
+    "pattern": "sequence of tenses: fosse",
+    "meaning": "imperfect subjunctive after a past opinion",
+    "sentence": "Credevo che la questione ___ risolta.",
+    "english": "I thought the matter was settled.",
+    "answers": [
+      "fosse"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-03",
+    "level": "C1",
+    "pattern": "future in the past",
+    "meaning": "past conditional reports a later event",
+    "sentence": "Disse che ___ entro sera.",
+    "english": "She said she would return by evening.",
+    "answers": [
+      "sarebbe tornata"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-04",
+    "level": "C1",
+    "pattern": "formal concession: sebbene",
+    "meaning": "introduces concession with subjunctive",
+    "sentence": "___ i dati siano parziali, indicano una tendenza.",
+    "english": "Although the data are partial, they indicate a trend.",
+    "answers": [
+      "Sebbene"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-05",
+    "level": "C1",
+    "pattern": "restrictive conjunction: purché",
+    "meaning": "means “provided that” with subjunctive",
+    "sentence": "Accetterò, ___ siano rispettate le condizioni.",
+    "english": "I will accept, provided that the conditions are respected.",
+    "answers": [
+      "purché"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-06",
+    "level": "C1",
+    "pattern": "negative trigger: senza che",
+    "meaning": "requires a subjunctive subordinate clause",
+    "sentence": "Se ne andò ___ nessuno se ne accorgesse.",
+    "english": "He left without anyone noticing.",
+    "answers": [
+      "senza che"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-07",
+    "level": "C1",
+    "pattern": "ci as locative complement",
+    "meaning": "replaces a + a place or matter",
+    "sentence": "A questa possibilità non ___ avevo pensato.",
+    "english": "I had not thought of this possibility.",
+    "answers": [
+      "ci"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-08",
+    "level": "C1",
+    "pattern": "ne with verbal complement",
+    "meaning": "replaces di ciò",
+    "sentence": "La proposta è complessa, ma ___ discuteremo domani.",
+    "english": "The proposal is complex, but we will discuss it tomorrow.",
+    "answers": [
+      "ne"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-09",
+    "level": "C1",
+    "pattern": "left dislocation with clitic",
+    "meaning": "resumes a fronted direct object",
+    "sentence": "Quel saggio, non ___ ho ancora letto.",
+    "english": "That essay, I have not read it yet.",
+    "answers": [
+      "lo"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-10",
+    "level": "C1",
+    "pattern": "cleft sentence: è...che",
+    "meaning": "focuses an adverbial constituent",
+    "sentence": "___ ieri ___ abbiamo ricevuto la conferma.",
+    "english": "It was yesterday that we received confirmation.",
+    "answers": [
+      "È",
+      "che"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-11",
+    "level": "C1",
+    "pattern": "absolute past participle",
+    "meaning": "compact clause marking prior completion",
+    "sentence": "___ la seduta, i delegati uscirono.",
+    "english": "Once the meeting had ended, the delegates left.",
+    "answers": [
+      "Terminata"
+    ]
+  },
+  {
+    "id": "it-grammar-c1-12",
+    "level": "C1",
+    "pattern": "epistemic future",
+    "meaning": "future tense expresses a present conjecture",
+    "sentence": "Non risponde: ___ occupato.",
+    "english": "He is not answering; he is probably busy.",
+    "answers": [
+      "sarà"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-01",
+    "level": "C2",
+    "pattern": "trapassato remoto",
+    "meaning": "formal anterior past before a past historic action",
+    "sentence": "Appena ___ il discorso, lasciò il palco.",
+    "english": "As soon as he had finished the speech, he left the stage.",
+    "answers": [
+      "ebbe concluso"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-02",
+    "level": "C2",
+    "pattern": "past anterior with essere",
+    "meaning": "literary prior event with subject agreement",
+    "sentence": "Quando ___ tutti, iniziò il dibattito.",
+    "english": "When everyone had arrived, the debate began.",
+    "answers": [
+      "furono arrivati"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-03",
+    "level": "C2",
+    "pattern": "concessive inversion: per quanto",
+    "meaning": "means “however” with subjunctive",
+    "sentence": "___ convincente possa sembrare, l’argomento è fallace.",
+    "english": "However convincing it may seem, the argument is flawed.",
+    "answers": [
+      "Per quanto"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-04",
+    "level": "C2",
+    "pattern": "exceptive condition: a meno che non",
+    "meaning": "means “unless”; non is expletive",
+    "sentence": "Procederemo, ___ emergano obiezioni fondate.",
+    "english": "We will proceed unless well-founded objections emerge.",
+    "answers": [
+      "a meno che non"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-05",
+    "level": "C2",
+    "pattern": "formal causal: giacché",
+    "meaning": "introduces an accepted cause",
+    "sentence": "La seduta fu rinviata, ___ mancava il numero legale.",
+    "english": "The meeting was postponed, since there was no quorum.",
+    "answers": [
+      "giacché"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-06",
+    "level": "C2",
+    "pattern": "adversative connector: nondimeno",
+    "meaning": "formal “nevertheless”",
+    "sentence": "Le prove erano scarse; ___, l’ipotesi resistette.",
+    "english": "The evidence was scarce; nevertheless, the hypothesis endured.",
+    "answers": [
+      "nondimeno"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-07",
+    "level": "C2",
+    "pattern": "double clitic with ne: gliene",
+    "meaning": "means “some/of it to him or her”",
+    "sentence": "Se chiede spiegazioni, ___ darò.",
+    "english": "If she asks for explanations, I will give her some.",
+    "answers": [
+      "gliene"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-08",
+    "level": "C2",
+    "pattern": "ethical dative: mi",
+    "meaning": "marks the speaker’s personal involvement",
+    "sentence": "Non ___ combinare altri guai!",
+    "english": "Do not go causing any more trouble on me!",
+    "answers": [
+      "mi"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-09",
+    "level": "C2",
+    "pattern": "infinitive perfect passive",
+    "meaning": "marks a prior passive event",
+    "sentence": "L’autore nega di ___ avvertito.",
+    "english": "The author denies having been warned.",
+    "answers": [
+      "essere stato"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-10",
+    "level": "C2",
+    "pattern": "formal correlative: tanto...quanto",
+    "meaning": "expresses equal applicability",
+    "sentence": "La misura è ___ urgente ___ controversa.",
+    "english": "The measure is as urgent as it is controversial.",
+    "answers": [
+      "tanto",
+      "quanto"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-11",
+    "level": "C2",
+    "pattern": "subjunctive in free relative",
+    "meaning": "marks an indefinite possible referent",
+    "sentence": "___ chiunque voglia intervenire.",
+    "english": "Let whoever wishes to speak do so.",
+    "answers": [
+      "Intervenga"
+    ]
+  },
+  {
+    "id": "it-grammar-c2-12",
+    "level": "C2",
+    "pattern": "counterfactual without se",
+    "meaning": "inverted literary hypothesis",
+    "sentence": "___ accettato l’offerta, ora vivrebbe altrove.",
+    "english": "Had he accepted the offer, he would now live elsewhere.",
+    "answers": [
+      "Avesse"
+    ]
+  }
+]

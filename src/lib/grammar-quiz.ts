@@ -1,4 +1,4 @@
-import { GRAMMAR_LEVELS, getGrammarByLevels } from "@/data/grammar";
+import { getGrammarByLevels, getGrammarLevels } from "@/data/grammar";
 import { QUIZ_COUNTS } from "@/lib/quiz";
 import { getGrammarWrongAnswers } from "@/lib/grammar-storage";
 import type {
@@ -6,7 +6,7 @@ import type {
   GrammarQuestion,
   GrammarQuizConfig,
 } from "@/types/grammar";
-import type { JlptLevel, QuizMode } from "@/types/vocabulary";
+import type { LanguageCode, Level, QuizMode } from "@/types/vocabulary";
 
 function shuffle<T>(array: T[]): T[] {
   const result = [...array];
@@ -47,10 +47,12 @@ function buildQuestion(item: GrammarItem, pool: GrammarItem[]): GrammarQuestion 
 export function generateGrammarQuiz(
   config: GrammarQuizConfig
 ): GrammarQuestion[] {
-  const levels = config.levels.length ? config.levels : GRAMMAR_LEVELS;
-  const pool = getGrammarByLevels(levels);
+  const levels = config.levels.length
+    ? config.levels
+    : getGrammarLevels(config.lang);
+  const pool = getGrammarByLevels(config.lang, levels);
   const wrongIds = new Set(
-    getGrammarWrongAnswers().map((entry) => entry.grammarId)
+    getGrammarWrongAnswers(config.lang).map((entry) => entry.grammarId)
   );
   const wrong = pool.filter((item) => wrongIds.has(item.id));
   const fresh = pool.filter((item) => !wrongIds.has(item.id));
@@ -69,7 +71,8 @@ export function generateGrammarQuiz(
 }
 
 export function parseGrammarQuizConfig(
-  params: URLSearchParams
+  params: URLSearchParams,
+  lang: LanguageCode
 ): GrammarQuizConfig {
   const rawCount = Number.parseInt(params.get("count") ?? "10", 10);
   const count = QUIZ_COUNTS.includes(rawCount as (typeof QUIZ_COUNTS)[number])
@@ -77,9 +80,9 @@ export function parseGrammarQuizConfig(
     : 10;
   const mode: QuizMode =
     params.get("mode") === "wrong-only" ? "wrong-only" : "mixed";
-  const valid = new Set<string>(GRAMMAR_LEVELS);
+  const valid = new Set<string>(getGrammarLevels(lang));
   const levels = (params.get("levels") ?? "")
     .split(",")
-    .filter((level) => valid.has(level)) as JlptLevel[];
-  return { count, mode, levels };
+    .filter((level) => valid.has(level)) as Level[];
+  return { lang, count, mode, levels };
 }
