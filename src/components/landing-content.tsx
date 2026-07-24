@@ -111,6 +111,27 @@ export function LandingContent() {
               </Link>
             );
           })}
+
+          <a
+            href="https://key-board-iota.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group flex aspect-square flex-col justify-between border-[3px] border-border bg-card/80 p-4 transition-colors hover:border-foreground/40 sm:p-5"
+          >
+            <div className="space-y-1">
+              <p className="text-lg tracking-tight text-foreground sm:text-xl">
+                Your Typing Trainer
+              </p>
+              <p className="pt-1 text-xs leading-snug text-muted-foreground">
+                The hardest characters typing practice
+              </p>
+            </div>
+            <div className="space-y-2">
+              <span className="text-xs text-muted-foreground group-hover:text-foreground">
+                Open ↗
+              </span>
+            </div>
+          </a>
         </section>
       </main>
     </div>
