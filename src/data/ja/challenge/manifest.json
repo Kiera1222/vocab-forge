@@ -1,0 +1,29 @@
+{
+  "source": "https://jabiko.app",
+  "challenge": "https://jabiko.app/challenge",
+  "repository": "https://github.com/nurockplayer/Jabiko",
+  "importedAt": "2026-07-22T08:39:10.696Z",
+  "counts": {
+    "starter": 95,
+    "kana": 520,
+    "basic": 10242,
+    "cloze": 20,
+    "pattern": 254,
+    "vocab": 851,
+    "exam": 2032,
+    "exam-grammar": 939,
+    "exam-vocab": 352,
+    "exam-kanji": 258,
+    "exam-synonym": 159,
+    "exam-usage": 139,
+    "exam-context": 112,
+    "exam-order": 36,
+    "exam-orthography": 29,
+    "exam-formation": 8
+  },
+  "notes": [
+    "All Jabiko practice pools: starter, kana, basic, cloze, pattern, vocab, exam (full + by section).",
+    "Reference-only content (grammar database, kanji lookup, articles) is not included.",
+    "Session modes (daily, review, bookmarks) are not static banks."
+  ]
+}

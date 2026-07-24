@@ -1,0 +1,154 @@
+[
+  {
+    "id": "exam-formation:n2-goker-ondanka",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "warming (of the climate)",
+    "sentence": "近年、地球の温暖___がますます深刻になっている。",
+    "english": "In recent years, global warming has become increasingly serious.",
+    "answers": [
+      "化"
+    ],
+    "options": [
+      "化",
+      "性",
+      "的",
+      "感"
+    ],
+    "explanation": "「温暖＋化」＝温暖化，接尾詞「化」表示「變成某狀態」。「温暖性／温暖的／温暖感」都不構成這個固定詞。"
+  },
+  {
+    "id": "exam-formation:n2-goker-juuyousei",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "importance; degree of importance",
+    "sentence": "この資料の重要___を、もう一度説明します。",
+    "english": "Let me explain once more the importance of this document.",
+    "answers": [
+      "性"
+    ],
+    "options": [
+      "性",
+      "化",
+      "的",
+      "感"
+    ],
+    "explanation": "「重要＋性」＝重要性，接尾詞「性」把詞變成名詞「…的程度／性質」。「重要化／重要的／重要感」接在後面不成這個詞。"
+  },
+  {
+    "id": "exam-formation:n2-goker-sekkyokuteki",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "active; proactive",
+    "sentence": "彼はいつも会議で積極___に発言する。",
+    "english": "He always speaks up actively in meetings.",
+    "answers": [
+      "的"
+    ],
+    "options": [
+      "的",
+      "性",
+      "化",
+      "感"
+    ],
+    "explanation": "「積極＋的」＋に＝積極的に（積極地），接尾詞「的」構成形容動詞，後接「に」當副詞。空格後是「に」，故選「的」。「性／化／感」接「に」不通。"
+  },
+  {
+    "id": "exam-formation:n2-goker-manzokukan",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "a feeling of satisfaction",
+    "sentence": "難しい仕事をやり終えて、大きな満足___を得た。",
+    "english": "After finishing the difficult task, I felt a great sense of satisfaction.",
+    "answers": [
+      "感"
+    ],
+    "options": [
+      "感",
+      "性",
+      "化",
+      "的"
+    ],
+    "explanation": "「満足＋感」＝満足感，接尾詞「感」表「…的感覺」。「満足性／満足化／満足的」接在後面不成這個固定詞。"
+  },
+  {
+    "id": "exam-formation:n2-goker-fukanou",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "impossible",
+    "sentence": "今から準備しても、完成は___可能だろう。",
+    "english": "If we only start preparing now, finishing it is probably impossible.",
+    "answers": [
+      "不"
+    ],
+    "options": [
+      "不",
+      "無",
+      "未",
+      "非"
+    ],
+    "explanation": "「不＋可能」＝不可能，接頭詞「不」表否定。「無可能／未可能／非可能」皆非標準詞。"
+  },
+  {
+    "id": "exam-formation:n2-goker-muimi",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "meaningless; pointless",
+    "sentence": "そんなに急いでも、間に合わないなら___意味だ。",
+    "english": "No matter how much you rush, if you can't make it, it's all for nothing.",
+    "answers": [
+      "無"
+    ],
+    "options": [
+      "無",
+      "不",
+      "未",
+      "非"
+    ],
+    "explanation": "「無＋意味」＝無意味（沒意義、白費），接頭詞「無」表「沒有…」。「不意味／未意味／非意味」皆非標準詞。"
+  },
+  {
+    "id": "exam-formation:n2-goker-kaigichuu",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "in a meeting; meeting in progress",
+    "sentence": "部長はただいま会議___ですので、後ほどおかけ直しください。",
+    "english": "The manager is in a meeting right now, so please call back later.",
+    "answers": [
+      "中"
+    ],
+    "options": [
+      "中",
+      "内",
+      "間",
+      "時"
+    ],
+    "explanation": "「会議＋中」＝会議中，接尾詞「中」表「正在…」。「会議内／会議間／会議時」在此語境不通。"
+  },
+  {
+    "id": "exam-formation:n2-goker-sairiyou",
+    "category": "exam-formation",
+    "level": "N2",
+    "pattern": "語形成",
+    "meaning": "to reuse",
+    "sentence": "ごみを減らすため、使えるものは___利用しよう。",
+    "english": "To cut down on trash, let's reuse whatever can still be used.",
+    "answers": [
+      "再"
+    ],
+    "options": [
+      "再",
+      "未",
+      "不",
+      "無"
+    ],
+    "explanation": "「再＋利用」＝再利用，接頭詞「再」表「再一次」。「未利用」是「尚未利用」語意不同且不接「しよう」；「不利用／無利用」非自然詞。"
+  }
+]

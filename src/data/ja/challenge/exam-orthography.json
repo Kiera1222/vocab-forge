@@ -1,0 +1,553 @@
+[
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-001",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "influence; impact",
+    "sentence": "新製品は売り上げに大きな「えいきょう」を与えた。",
+    "english": "The new product had a big impact on sales.",
+    "answers": [
+      "影響"
+    ],
+    "options": [
+      "影響",
+      "映響",
+      "影郷",
+      "映郷"
+    ],
+    "explanation": "正解「影響」（影＝投射、響＝迴響）。「映響」把影誤成同音(えい)的映（映照）；「影郷」把響誤成同音(きょう)的郷（故鄉）；「映郷」兩字皆誤。四者皆讀えいきょう但只有「影響」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-002",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "to recruit; to invite applications",
+    "sentence": "会社が新しいアルバイトを「ぼしゅう」している。",
+    "english": "The company is recruiting new part-time staff.",
+    "answers": [
+      "募集"
+    ],
+    "options": [
+      "募集",
+      "墓集",
+      "募週",
+      "暮集"
+    ],
+    "explanation": "正解「募集」（募＝徵募、集＝聚集）。「墓集」把募誤成同音(ぼ)的墓（墳墓）；「募週」把集誤成同音(しゅう)的週（週次）；「暮集」把募誤成同音(ぼ)的暮（日暮）。四者皆讀ぼしゅう但只有「募集」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-003",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "to provide; to supply",
+    "sentence": "この店は無料でWi-Fiを「ていきょう」している。",
+    "english": "This shop provides free Wi-Fi.",
+    "answers": [
+      "提供"
+    ],
+    "options": [
+      "提供",
+      "堤供",
+      "提共",
+      "程供"
+    ],
+    "explanation": "正解「提供」（提＝拿出、供＝給予）。「堤供」把提誤成形近且同音(てい)的堤（堤防）；「提共」把供誤成同音(きょう)的共（共同）；「程供」把提誤成同音(てい)的程（程度）。四者皆讀ていきょう但只有「提供」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-004",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "to examine; to consider",
+    "sentence": "その提案については、もう一度「けんとう」します。",
+    "english": "Regarding that proposal, we'll consider it once more.",
+    "answers": [
+      "検討"
+    ],
+    "options": [
+      "検討",
+      "険討",
+      "検投",
+      "件討"
+    ],
+    "explanation": "正解「検討」（検＝查驗、討＝討究）。「険討」把検誤成形近且同音(けん)的険（危險）；「検投」把討誤成同音(とう)的投（投擲）；「件討」把検誤成同音(けん)的件（案件）。四者皆讀けんとう但只有「検討」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-005",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "detailed; details",
+    "sentence": "イベントの「しょうさい」はホームページをご覧ください。",
+    "english": "For details about the event, please see the official website.",
+    "answers": [
+      "詳細"
+    ],
+    "options": [
+      "詳細",
+      "証細",
+      "詳采",
+      "詳済"
+    ],
+    "explanation": "正解「詳細」（詳＝詳盡、細＝細微）。「証細」把詳誤成同音(しょう)的証（證明）；「詳采」把細誤成同音(さい)的采（風采）；「詳済」把細誤成同音(さい)的済（救濟）。四者皆讀しょうさい但只有「詳細」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-006",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "to be in charge of; to be responsible for",
+    "sentence": "この件は私が「たんとう」しております。",
+    "english": "I am the one in charge of this matter.",
+    "answers": [
+      "担当"
+    ],
+    "options": [
+      "担当",
+      "単当",
+      "担党",
+      "胆当"
+    ],
+    "explanation": "正解「担当」（担＝承擔、当＝擔任）。「単当」把担誤成同音(たん)的単（單一）；「担党」把当誤成同音(とう)的党（政黨）；「胆当」把担誤成形近且同音(たん)的胆（膽量）。四者皆讀たんとう但只有「担当」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-007",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "savings; bank deposit",
+    "sentence": "毎月、給料の一部を「よきん」している。",
+    "english": "Every month I set aside part of my salary as savings.",
+    "answers": [
+      "預金"
+    ],
+    "options": [
+      "預金",
+      "与金",
+      "預菌",
+      "余金"
+    ],
+    "explanation": "正解「預金」（預＝寄存、金＝金錢）。「与金」把預誤成同音(よ)的与（給予）；「預菌」把金誤成同音(きん)的菌（細菌）；「余金」把預誤成同音(よ)的余（剩餘）。四者皆讀よきん但只有「預金」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-008",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "to request; to commission",
+    "sentence": "デザインの仕事を専門家に「いらい」した。",
+    "english": "They commissioned the design work to an expert.",
+    "answers": [
+      "依頼"
+    ],
+    "options": [
+      "依頼",
+      "衣頼",
+      "依来",
+      "委頼"
+    ],
+    "explanation": "正解「依頼」（依＝依靠、頼＝託付）。「衣頼」把依誤成同音(い)的衣（衣服）；「依来」把頼誤成同音(らい)的来（前來）；「委頼」把依誤成同音(い)的委（委員）。四者皆讀いらい但只有「依頼」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-009",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "to grasp; to get a clear picture of",
+    "sentence": "まず現状を正確に「はあく」することが大切だ。",
+    "english": "First, it's important to grasp the current situation accurately.",
+    "answers": [
+      "把握"
+    ],
+    "options": [
+      "把握",
+      "波握",
+      "把悪",
+      "破握"
+    ],
+    "explanation": "正解「把握」（把＝抓、握＝握住）。「波握」把把誤成同音(は)的波（波浪）；「把悪」把握誤成同音(あく)的悪（惡）；「破握」把把誤成形近且同音(は)的破（破壞）。四者皆讀はあく但只有「把握」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-010",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "accumulation; to build up",
+    "sentence": "長年の経験が「ちくせき」されている。",
+    "english": "Many years of experience have accumulated.",
+    "answers": [
+      "蓄積"
+    ],
+    "options": [
+      "蓄積",
+      "築積",
+      "蓄席",
+      "畜積"
+    ],
+    "explanation": "正解「蓄積」（蓄＝儲蓄、積＝堆積）。「築積」把蓄誤成同音(ちく)的築（建築）；「蓄席」把積誤成同音(せき)的席（座席）；「畜積」把蓄誤成形近且同音(ちく)的畜（家畜）。四者皆讀ちくせき但只有「蓄積」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-011",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "to invite; to entertain (guests)",
+    "sentence": "友人を結婚式に「しょうたい」した。",
+    "english": "They invited a friend to the wedding.",
+    "answers": [
+      "招待"
+    ],
+    "options": [
+      "招待",
+      "紹待",
+      "招対",
+      "証待"
+    ],
+    "explanation": "正解「招待」（招＝招呼、待＝款待）。「紹待」把招誤成形近且同音(しょう)的紹（介紹）；「招対」把待誤成同音(たい)的対（對面）；「証待」把招誤成同音(しょう)的証（證明）。四者皆讀しょうたい但只有「招待」正確。"
+  },
+  {
+    "id": "exam-orthography:n2-kanji-hyoki-012",
+    "category": "exam-orthography",
+    "level": "N2",
+    "pattern": "表記",
+    "meaning": "economy",
+    "sentence": "ニュースで日本の「けいざい」について話していた。",
+    "english": "The news was talking about Japan's economy.",
+    "answers": [
+      "経済"
+    ],
+    "options": [
+      "経済",
+      "経剤",
+      "経財",
+      "経材"
+    ],
+    "explanation": "正解「経済」（経＝經營、済＝接濟，此詞中「済」讀ざい）。「経剤」把済誤成同音(ざい)的剤（藥劑）；「経財」把済誤成同音(ざい)的財（財產）；「経材」把済誤成同音(ざい)的材（材料）。四者皆讀けいざい但只有「経済」正確。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-001",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "violation; breaking a rule",
+    "sentence": "スピードの「いはん」で警察に止められた。",
+    "english": "He was pulled over by the police for speeding.",
+    "answers": [
+      "違反"
+    ],
+    "options": [
+      "違反",
+      "偉反",
+      "異反",
+      "違判"
+    ],
+    "explanation": "正解「違反」（違＝背離、反＝相反）。「偉反」把違誤成同音(い)的偉（偉大）；「異反」把違誤成同音(い)的異（不同）；「違判」把反誤成同音(はん)的判（判斷）。三者皆讀いはん但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-002",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to submit; to hand in",
+    "sentence": "レポートを来週までに「ていしゅつ」してください。",
+    "english": "Please submit the report by next week.",
+    "answers": [
+      "提出"
+    ],
+    "options": [
+      "提出",
+      "堤出",
+      "程出",
+      "抵出"
+    ],
+    "explanation": "正解「提出」（提＝拿出、出＝交出）。「堤出」把提誤成形近且同音(てい)的堤（堤防）；「程出」把提誤成同音(てい)的程（程度）；「抵出」把提誤成同音(てい)的抵（抵抗）。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-003",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "experience",
+    "sentence": "海外で働いた「けいけん」がとても役に立った。",
+    "english": "My experience working abroad was very helpful.",
+    "answers": [
+      "経験"
+    ],
+    "options": [
+      "経験",
+      "経検",
+      "径験",
+      "軽験"
+    ],
+    "explanation": "正解「経験」（経＝經歷、験＝體驗）。「経検」把験誤成同音(けん)的検（檢查）；「径験」把経誤成形近且同音(けい)的径（小徑）；「軽験」把経誤成同音(けい)的軽（輕）。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-004",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to approve; to agree",
+    "sentence": "私はその意見に「さんせい」です。",
+    "english": "I agree with that opinion.",
+    "answers": [
+      "賛成"
+    ],
+    "options": [
+      "賛成",
+      "賛盛",
+      "賛性",
+      "参成"
+    ],
+    "explanation": "正解「賛成」（賛＝贊同、成＝成立）。「賛盛」把成誤成同音(せい)的盛（興盛）；「賛性」把成誤成同音(せい)的性（性質）；「参成」把賛誤成同音(さん)的参（参加）。三者皆讀さんせい但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-005",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to guide; to show the way; to lead",
+    "sentence": "駅員さんが出口まで「あんない」してくれた。",
+    "english": "The station attendant took me to the exit.",
+    "answers": [
+      "案内"
+    ],
+    "options": [
+      "案内",
+      "安内",
+      "按内",
+      "暗内"
+    ],
+    "explanation": "正解「案内」（案＝引導、内＝裡面）。「安内」把案誤成同音(あん)的安（安全）；「按内」把案誤成形近且同音(あん)的按（按壓）；「暗内」把案誤成同音(あん)的暗（黑暗）。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-006",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to solve; to resolve satisfactorily",
+    "sentence": "話し合いで問題が無事に「かいけつ」した。",
+    "english": "Through discussion, the problem was resolved smoothly.",
+    "answers": [
+      "解決"
+    ],
+    "options": [
+      "解決",
+      "回決",
+      "改決",
+      "解結"
+    ],
+    "explanation": "正解「解決」（解＝化解、決＝定下）。「回決」把解誤成同音(かい)的回（回轉）；「改決」把解誤成同音(かい)的改（更改）；「解結」把決誤成同音(けつ)的結（結束）。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-007",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "effort; hard work",
+    "sentence": "彼は合格のために毎日「どりょく」している。",
+    "english": "He works hard every day to pass the exam.",
+    "answers": [
+      "努力"
+    ],
+    "options": [
+      "努力",
+      "怒力",
+      "弩力",
+      "度力"
+    ],
+    "explanation": "正解「努力」（努＝盡力、力＝力量）。「怒力」把努誤成形近且同音(ど)的怒（憤怒）；「弩力」把努誤成形近且同音(ど)的弩（弩弓）；「度力」把努誤成同音(ど)的度（程度）。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-008",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to compare; comparison",
+    "sentence": "二つの店の値段を「ひかく」して決めた。",
+    "english": "I decided after comparing the prices at the two shops.",
+    "answers": [
+      "比較"
+    ],
+    "options": [
+      "比較",
+      "批較",
+      "比格",
+      "比確"
+    ],
+    "explanation": "正解「比較」（比＝相比、較＝較量）。「批較」把比誤成同音(ひ)的批（批評）；「比格」把較誤成同音(かく)的格（格子）；「比確」把較誤成同音(かく)的確（確認）。三者皆讀ひかく但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-kanji-hyoki-009",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to visit; to call on",
+    "sentence": "お世話になった先生のお宅を「ほうもん」した。",
+    "english": "I visited the home of the teacher who has always looked after me.",
+    "answers": [
+      "訪問"
+    ],
+    "options": [
+      "訪問",
+      "訪門",
+      "防問",
+      "訪紋"
+    ],
+    "explanation": "正解「訪問」（訪＝探訪、問＝探問）。「訪門」把問誤成形近且同音(もん)的門（門）；「防問」把訪誤成同音(ほう)的防（防止）；「訪紋」把問誤成同音(もん)的紋（花紋）。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-kankei",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "relationship",
+    "sentence": "二人の「かんけい」は仕事だけのつきあいだ。",
+    "english": "The relationship between the two of them is purely a working one.",
+    "answers": [
+      "関係"
+    ],
+    "options": [
+      "関係",
+      "観係",
+      "関系",
+      "間係"
+    ],
+    "explanation": "正解「関係」（関＝關連、係＝牽連）。「観係」把関誤成同音(かん)的観（觀看）；「関系」把係誤成形近的系；「間係」把関誤成同音(かん)的間（中間）。三者皆讀かんけい但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-kitai",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to expect; to count on",
+    "sentence": "新人選手の活躍を大いに「きたい」している。",
+    "english": "I'm really counting on the rookie player to shine.",
+    "answers": [
+      "期待"
+    ],
+    "options": [
+      "期待",
+      "期対",
+      "機待",
+      "季待"
+    ],
+    "explanation": "正解「期待」（期＝盼望的時機、待＝等待）。「期対」把待誤成同音(たい)的対（相對）；「機待」把期誤成同音(き)的機（機器）；「季待」把期誤成同音(き)的季（季節）。三者皆讀きたい但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-shoutai",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to invite",
+    "sentence": "友人の結婚式に「しょうたい」された。",
+    "english": "I was invited to a friend's wedding.",
+    "answers": [
+      "招待"
+    ],
+    "options": [
+      "招待",
+      "招対",
+      "紹待",
+      "招体"
+    ],
+    "explanation": "正解「招待」（招＝招呼、待＝接待）。「招対」把待誤成同音(たい)的対（相對）；「紹待」把招誤成同音(しょう)的紹（介紹）；「招体」把待誤成同音(たい)的体（身體）。三者皆讀しょうたい但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-keizai",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "economy",
+    "sentence": "この国の「けいざい」はゆっくり回復してきた。",
+    "english": "This country's economy is slowly recovering.",
+    "answers": [
+      "経済"
+    ],
+    "options": [
+      "経済",
+      "経財",
+      "径済",
+      "経剤"
+    ],
+    "explanation": "正解「経済」（経＝經營、済＝接濟）。「経財」把済誤成同音(ざい)的財（財產）；「径済」把経誤成同音(けい)的径（路徑）；「経剤」把済誤成同音(ざい)的剤（藥劑）。三者皆讀けいざい但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-seikou",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "success",
+    "sentence": "何度も実験して、ついに「せいこう」した。",
+    "english": "After running the experiment many times, it finally succeeded.",
+    "answers": [
+      "成功"
+    ],
+    "options": [
+      "成功",
+      "成効",
+      "性功",
+      "成工"
+    ],
+    "explanation": "正解「成功」（成＝達成、功＝功效）。「成効」把功誤成同音(こう)的効（效果）；「性功」把成誤成同音(せい)的性（性質）；「成工」把功誤成同音(こう)的工（工程）。三者皆讀せいこう但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-kenkou",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "health",
+    "sentence": "毎朝歩いて「けんこう」に気をつけている。",
+    "english": "I walk every morning and take care to stay healthy.",
+    "answers": [
+      "健康"
+    ],
+    "options": [
+      "健康",
+      "建康",
+      "健効",
+      "険康"
+    ],
+    "explanation": "正解「健康」（健＝強健、康＝安康）。「建康」把健誤成同音(けん)的建（建造）；「健効」把康誤成同音(こう)的効（效果）；「険康」把健誤成同音(けん)的険（危險）。三者皆讀けんこう但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-zouka",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "to increase",
+    "sentence": "この町の人口は年々「ぞうか」している。",
+    "english": "This town's population is increasing year by year.",
+    "answers": [
+      "増加"
+    ],
+    "options": [
+      "増加",
+      "像加",
+      "増価",
+      "造加"
+    ],
+    "explanation": "正解「増加」（増＝增多、加＝添加）。「像加」把増誤成同音(ぞう)的像（影像）；「増価」把加誤成同音(か)的価（價格）；「造加」把増誤成同音(ぞう)的造（製造）。三者皆讀ぞうか但非正確寫法。"
+  },
+  {
+    "id": "exam-orthography:n3-hyoki-shippai",
+    "category": "exam-orthography",
+    "level": "N3",
+    "pattern": "表記",
+    "meaning": "failure",
+    "sentence": "準備が足りなくて、発表は「しっぱい」だった。",
+    "english": "I wasn't well prepared, so the presentation was a flop.",
+    "answers": [
+      "失敗"
+    ],
+    "options": [
+      "失敗",
+      "矢敗",
+      "失敵",
+      "室敗"
+    ],
+    "explanation": "正解「失敗」（失＝失去、敗＝敗北）。「矢敗」把失誤成形近的矢（箭）；「失敵」把敗誤成形近的敵（敵人）；「室敗」把失誤成同音(しつ)的室（房間）。三者讀音或字形相近但非正確寫法。"
+  }
+]

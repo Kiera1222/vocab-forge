@@ -1,0 +1,2643 @@
+[
+  {
+    "id": "exam-usage:n1-usage-hossoku",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "(of an organization or system) to be established, to launch",
+    "sentence": "次の 文の うち、「発足」の 使い方が 最も 適切なものは どれか。",
+    "english": "Starting next month, a new committee is scheduled to be established.",
+    "answers": [
+      "来月から、新しい 委員会が 発足する 予定だ。"
+    ],
+    "options": [
+      "来月から、新しい 委員会が 発足する 予定だ。",
+      "桜の 季節が 今年は 早めに 発足した。",
+      "怒りが 発足して、彼は 大声で 叫んだ。",
+      "新型の 携帯電話が 来週 発足する。"
+    ],
+    "explanation": "「発足」專指組織、團體、制度的「成立／啟動」，主語必須是組織類名詞。季節用「始まる」，怒り用「爆発する」，商品上市用「発売される」。"
+  },
+  {
+    "id": "exam-usage:n1-usage-tegakeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to personally take on / work on",
+    "sentence": "次の 文の うち、「手がける」の 使い方が 最も 適切なものは どれか。",
+    "english": "To this day he has worked on many famous buildings.",
+    "answers": [
+      "彼は これまでに 多くの 著名な 建築物を 手がけて きた。"
+    ],
+    "options": [
+      "彼は これまでに 多くの 著名な 建築物を 手がけて きた。",
+      "弟は 階段で 転んで 手を 手がけて しまった。",
+      "雨が 強かったので、傘を 手がけて 外出した。",
+      "兄は 大学入試を 手がけて 見事 合格した。"
+    ],
+    "explanation": "「手がける」是「親自著手某項工作／作品」，對象常是創作、事業、案件。受傷用「怪我する」，攜帶物品用「持つ」，參加考試用「受ける」。"
+  },
+  {
+    "id": "exam-usage:n1-usage-miotosu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to overlook, to miss (by carelessness)",
+    "sentence": "次の 文の うち、「見落とす」の 使い方が 最も 適切なものは どれか。",
+    "english": "During proofreading I accidentally overlooked a few tiny typos.",
+    "answers": [
+      "校正で 細かい 誤字を いくつか 見落として しまった。"
+    ],
+    "options": [
+      "校正で 細かい 誤字を いくつか 見落として しまった。",
+      "山の 頂上から 街全体を 見落として 写真を 撮った。",
+      "彼は 約束の 時間を 見落として、家を 出なかった。",
+      "テストで 計算問題を すべて 見落として 答えた。"
+    ],
+    "explanation": "「見落とす」= 應留意卻沒看到（多用於文件、誤字、徵兆）。從山上望街用「見下ろす」，忘記約定時間用「忘れる」，把題目跳過用「飛ばす」。"
+  },
+  {
+    "id": "exam-usage:n1-usage-uchiawaseru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to arrange in advance, to hold a planning meeting",
+    "sentence": "次の 文の うち、「打ち合わせる」の 使い方が 最も 適切なものは どれか。",
+    "english": "I discussed the agenda for next week's meeting with the section chief in advance.",
+    "answers": [
+      "来週の 会議の 議題に ついて、課長と 打ち合わせた。"
+    ],
+    "options": [
+      "来週の 会議の 議題に ついて、課長と 打ち合わせた。",
+      "二人は 目を 打ち合わせて、互いに 微笑んだ。",
+      "兄弟は 仲が悪く、よく 打ち合わせて 喧嘩する。",
+      "釘を 板に 打ち合わせて、棚を 作った。"
+    ],
+    "explanation": "「打ち合わせる」是工作上的「事前協商」。彼此對望用「見合わせる」，吵架用「言い争う／喧嘩する」，把釘子打進去用「打ち付ける／打ち込む」。"
+  },
+  {
+    "id": "exam-usage:n1-usage-kokorogakeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to keep in mind, to make a point of doing",
+    "sentence": "「心がける」の使い方として最も適切なものを一つ選べ。",
+    "english": "「心がける」 refers to a habitual effort one deliberately makes in daily life.",
+    "answers": [
+      "健康のため、毎日歩くことを心がけている。"
+    ],
+    "options": [
+      "健康のため、毎日歩くことを心がけている。",
+      "危ないので、足元を心がけて歩いてください。",
+      "合格できるよう、心から心がけています。",
+      "受けた親切を、いつも心がけている。"
+    ],
+    "explanation": "「心がける」＝平時刻意去做（習慣性的努力），後接「自己要做的行為」。①養成每天走路的習慣＝正解。②注意腳下是「気をつける」。③祈求合格是「願う」。④把恩情記在心上是「心に留める」。"
+  },
+  {
+    "id": "exam-usage:n1-usage-kojitsukeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to force a connection, to trump up a reason",
+    "sentence": "「こじつける」の使い方として最も適切なものを一つ選べ。",
+    "english": "「こじつける」 means to forcibly tie together unrelated reasoning.",
+    "answers": [
+      "彼は遅刻の言い訳に、苦しい理由をこじつけた。"
+    ],
+    "options": [
+      "彼は遅刻の言い訳に、苦しい理由をこじつけた。",
+      "壊れた機械を、なんとかこじつけて動かした。",
+      "二つの机をこじつけて、一つの大きな机にした。",
+      "重い金庫の扉を、バールでこじつけて開けた。"
+    ],
+    "explanation": "「こじつける」＝牽強附會（硬把不相干的道理/理由扯在一起）。①為遲到硬掰牽強的理由＝正解。②勉強讓機器運轉是「だましだまし／工夫して」。③把兩張桌子拼起來是「くっつける」。④用鐵橇撬開門是「こじ開ける」（近形詞）。「こじつける」對象是理由/道理，不用於物理動作。"
+  },
+  {
+    "id": "exam-usage:n1-usage-misebirakasu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to show off, to flaunt",
+    "sentence": "「見せびらかす」の使い方として最も適切なものを一つ選べ。",
+    "english": "「見せびらかす」 means to flaunt something to others with satisfaction.",
+    "answers": [
+      "彼は新しい腕時計を、会う人ごとに見せびらかした。"
+    ],
+    "options": [
+      "彼は新しい腕時計を、会う人ごとに見せびらかした。",
+      "道に迷った人に、地図を見せびらかして教えた。",
+      "証拠の写真を、法廷で見せびらかした。",
+      "恥ずかしくて、人前で顔を見せびらかせない。"
+    ],
+    "explanation": "「見せびらかす」＝得意地炫耀。①逢人就炫耀新錶＝正解。②指路而出示地圖是「見せる」。③在法庭提出證據是「提示する」。④不好意思露臉是「見せられない」。帶炫耀語感，不用於中性出示。"
+  },
+  {
+    "id": "exam-usage:n1-usage-uchiakeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to confide, to pour out (one's feelings)",
+    "sentence": "「打ち明ける」の使い方として最も適切なものを一つ選べ。",
+    "english": "「打ち明ける」 means to frankly confide a secret in one's heart to someone.",
+    "answers": [
+      "彼女は誰にも言えなかった悩みを、親友に打ち明けた。"
+    ],
+    "options": [
+      "彼女は誰にも言えなかった悩みを、親友に打ち明けた。",
+      "朝になり、東の空が打ち明けてきた。",
+      "アナウンサーが、地震の速報をいち早く打ち明けた。",
+      "窓のカーテンを打ち明けて、光を入れた。"
+    ],
+    "explanation": "「打ち明ける」＝把藏在心裡的秘密/煩惱坦白傾訴，對象是私人心事。①向摯友吐露煩惱＝正解。②天亮是「夜が明ける」。③播報速報是「伝える／報じる」（速報是公開播報，非私下吐露）。④拉開窗簾是「開ける」。"
+  },
+  {
+    "id": "exam-usage:n1-usage-iiharu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to insist stubbornly, to persist in claiming",
+    "sentence": "「言い張る」の使い方として最も適切なものを一つ選べ。",
+    "english": "「言い張る」 means to stubbornly hold to one's own claim despite opposition.",
+    "answers": [
+      "彼は最後まで、自分は無実だと言い張った。"
+    ],
+    "options": [
+      "彼は最後まで、自分は無実だと言い張った。",
+      "会場の後ろまで届くよう、大声で言い張った。",
+      "分からない点を先生に言い張って質問した。",
+      "結婚式で、感謝の言葉を言い張った。"
+    ],
+    "explanation": "「言い張る」＝不顧反對、固執地堅稱（自己的主張）。①堅稱自己無辜＝正解。②大聲說是「言う／叫ぶ」。③提問是「質問する」。④致詞是「述べる」。帶「強硬不退讓」語感，不用於一般陳述。"
+  },
+  {
+    "id": "exam-usage:n1-usage-kuichigau",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to fail to match, to be at variance",
+    "sentence": "「食い違う」の使い方として最も適切なものを一つ選べ。",
+    "english": "「食い違う」 means that two sides' accounts or content don't line up with each other.",
+    "answers": [
+      "二人の証言が食い違っていて、どちらが本当か分からない。"
+    ],
+    "options": [
+      "二人の証言が食い違っていて、どちらが本当か分からない。",
+      "ボタンを一つ食い違って留めてしまった。",
+      "待ち合わせ場所で食い違って、結局会えなかった。",
+      "急いでいて、電車を食い違って乗ってしまった。"
+    ],
+    "explanation": "「食い違う」＝（內容/說法/意見）彼此不一致、有出入。①兩人證詞有出入＝正解。②鈕扣扣錯是「掛け違える」。③錯過碰面是「行き違う」。④搭錯車是「乗り間違える」。指抽象內容對不上，不用於物理動作之「錯」。"
+  },
+  {
+    "id": "exam-usage:n1-usage-iiwatasu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to (formally) pronounce, to hand down (a verdict)",
+    "sentence": "「言い渡す」の使い方として最も適切なものを一つ選べ。",
+    "english": "「言い渡す」 means a formal pronouncement of a verdict or order from a superior to a subordinate.",
+    "answers": [
+      "裁判官は被告に、懲役三年の判決を言い渡した。"
+    ],
+    "options": [
+      "裁判官は被告に、懲役三年の判決を言い渡した。",
+      "久しぶりに会った友人に、近況をあれこれ言い渡した。",
+      "新商品の発売日を、記者会見で言い渡した。",
+      "道を尋ねられたので、駅までの道順を言い渡した。"
+    ],
+    "explanation": "「言い渡す」＝（上對下、正式地）宣告、宣判（判決/處分/命令）。①法官宣判＝正解。②跟朋友聊近況是「話す」（近況不是可「宣告」的決定/命令）。③向記者公布是「発表する」。④告知路怎麼走是「教える」。「言い渡す」帶正式、由上而下的宣告語感，不用於平輩閒談或對外發表。"
+  },
+  {
+    "id": "exam-usage:n1-usage-fumaeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to base on; to build upon a given foundation",
+    "sentence": "「踏まえる」の使い方として最も適切なものを一つ選べ。",
+    "english": "「踏まえる」is used to take experience or a premise as the starting point for judgment.",
+    "answers": [
+      "前回の反省を踏まえて、今回の計画を立て直した。"
+    ],
+    "options": [
+      "前回の反省を踏まえて、今回の計画を立て直した。",
+      "彼は怒りのあまり、足元の空き缶を踏まえてつぶした。",
+      "山道で何度も小石を踏まえながら、慎重に下りた。",
+      "電車が混んでいて、隣の人の足を踏まえてしまった。"
+    ],
+    "explanation": "「踏まえる」＝以（事實/經驗/前提）為依據、立足於某基礎之上。①以前次的反省為基礎重訂計畫＝正解。②③④皆把「踏まえる」當成物理上的「踩」：踩扁空缶、踩到小石、踩到別人的腳，這些都是「踏む／踏みつける」。「踏まえる」是抽象的「以…為前提」，不用於用腳踩踏實物。"
+  },
+  {
+    "id": "exam-usage:n1-usage-hakadoru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "(of work or a task) to progress smoothly",
+    "sentence": "「はかどる」の使い方として最も適切なものを一つ選べ。",
+    "english": "「はかどる」is used when a task moves forward efficiently.",
+    "answers": [
+      "静かな環境のおかげで、今日は仕事がずいぶんはかどった。"
+    ],
+    "options": [
+      "静かな環境のおかげで、今日は仕事がずいぶんはかどった。",
+      "向かい風が強くて、自転車がなかなか前へはかどらない。",
+      "年をとって、最近は階段を上るのがはかどらなくなった。",
+      "渋滞がひどく、車が一向にはかどらず約束に遅れた。"
+    ],
+    "explanation": "「はかどる」＝（工作/作業）進展順利、效率高地往前推進，主語是「事情/作業」。①工作進展順利＝正解。②自行車前進不了是「進まない」（物體位移）。③上樓梯吃力是「きつい／つらい」（體力）。④車流動不了是「進まない」。「はかどる」針對作業的進度，不用於物體本身的移動。"
+  },
+  {
+    "id": "exam-usage:n1-usage-kuisagaru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to press doggedly; to refuse to back down in pursuit",
+    "sentence": "「食い下がる」の使い方として最も適切なものを一つ選べ。",
+    "english": "「食い下がる」is used for tenaciously sticking with an opponent and pressing the matter.",
+    "answers": [
+      "記者は納得せず、大臣にしつこく食い下がって質問を続けた。"
+    ],
+    "options": [
+      "記者は納得せず、大臣にしつこく食い下がって質問を続けた。",
+      "空腹のあまり、出された料理に夢中で食い下がった。",
+      "枝の先の果実に、子猿が両手で食い下がっていた。",
+      "値段が高すぎたので、その商品を買うのを食い下がった。"
+    ],
+    "explanation": "「食い下がる」＝不輕言放棄、緊咬不放地與對手周旋追問。①記者不服而緊追大臣不放＝正解。②埋頭大吃是「食らいつく／がつがつ食べる」。③猴子攀掛在樹枝上是「ぶら下がる」（近形詞）。④放棄購買是「あきらめた／見送った」，與「食い下がる（不放棄）」語意相反。「食い下がる」是面對對手的不退讓糾纏。"
+  },
+  {
+    "id": "exam-usage:n1-usage-tashinameru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to gently reprove or admonish",
+    "sentence": "「たしなめる」の使い方として最も適切なものを一つ選べ。",
+    "english": "「たしなめる」is used to politely caution someone for improper words or behavior.",
+    "answers": [
+      "騒ぐ子どもを、母親が「静かにしなさい」とやんわりたしなめた。"
+    ],
+    "options": [
+      "騒ぐ子どもを、母親が「静かにしなさい」とやんわりたしなめた。",
+      "彼は学生時代から、茶道と書道をたしなめている。",
+      "久しぶりの一杯を、彼はゆっくりとたしなめて味わった。",
+      "厳しい寒さに耐えながら、登山隊は前進をたしなめた。"
+    ],
+    "explanation": "「たしなめる」＝（對不當言行）委婉地規勸、責備。①母親委婉勸誡吵鬧的孩子＝正解。②有茶道書道的素養是「たしなむ」（嗜好/有造詣，近形他動詞）。③慢慢品味一杯酒也是「たしなむ」。④繼續前進是「続けた」。「たしなめる」是勸戒他人，與表「愛好/有修養」的「たしなむ」是不同的詞，勿混。"
+  },
+  {
+    "id": "exam-usage:n1-usage-moteamasu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to be at a loss over how to handle something",
+    "sentence": "「もてあます」の使い方として最も適切なものを一つ選べ。",
+    "english": "「もてあます」carries a negative sense of having so much of something that you don't know what to do with it.",
+    "answers": [
+      "退職してから、有り余る時間をもてあましている。"
+    ],
+    "options": [
+      "退職してから、有り余る時間をもてあましている。",
+      "彼の親切に、私は心からもてあまして礼を言った。",
+      "遠方からの客を、旅館は心を込めてもてあました。",
+      "今月は給料が余ったので、貯金にもてあますことにした。"
+    ],
+    "explanation": "「もてあます」＝（多到/難搞到）無法妥善處理而傷腦筋、不知如何是好。①退休後多出的時間多得不知怎麼打發＝正解。②心懷感謝是「感謝して」。③用心款待客人應是「もてなした」（近形詞，此處誤用了「もてあます」）。④拿去存起來是「回す／充てる」。「もてあます」帶「處理不來而困擾」的負面語感，不表款待，也不表正面運用。"
+  },
+  {
+    "id": "exam-usage:n1-usage-wakimaeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to know one's place; to have a sense of propriety and discernment",
+    "sentence": "「わきまえる」の使い方として最も適切なものを一つ選べ。",
+    "english": "「わきまえる」is used for recognizing one's own position and keeping to the proper bounds.",
+    "answers": [
+      "彼は立場をわきまえ、出すぎたまねは決してしない。"
+    ],
+    "options": [
+      "彼は立場をわきまえ、出すぎたまねは決してしない。",
+      "資料を種類ごとにわきまえて、棚に整理しておいた。",
+      "二つの案のどちらにするか、まだわきまえていない。",
+      "朝の冷たい空気を胸いっぱいにわきまえて深呼吸した。"
+    ],
+    "explanation": "「わきまえる」＝懂得分寸、明辨（場合/立場/道理）並照此行事。①懂得自身立場、不踰矩＝正解。②分門別類整理是「分ける／仕分ける」。③還沒決定是「決めていない／迷っている」。④把空氣吸入胸中是「吸い込む」。「わきまえる」的對象是場合、立場、是非分寸等抽象判斷，不用於分類物品或物理動作。"
+  },
+  {
+    "id": "exam-usage:n1-usage-mihakarau",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to gauge the right moment or amount",
+    "sentence": "「見計らう」の使い方として最も適切なものを一つ選べ。",
+    "english": "「見計らう」centers on seizing the right moment before acting.",
+    "answers": [
+      "相手の機嫌がよさそうな頃合いを見計らって、話を切り出した。"
+    ],
+    "options": [
+      "相手の機嫌がよさそうな頃合いを見計らって、話を切り出した。",
+      "暗い夜道で、足元をよく見計らって歩いた。",
+      "答えが合っているか、最後にもう一度見計らった。",
+      "遠くの山の高さを、目分量で見計らってみた。"
+    ],
+    "explanation": "「見計らう」＝（看準）斟酌、抓準適當的時機/分量。①看準對方心情好的時機才開口＝正解。②看清腳下是「確かめる／注意する」。③再次核對是「見直す／確かめる」。④目測山高是「見積もる／目測する」。「見計らう」核心在「抓準時機/恰當程度」，不用於確認對錯或單純估算數值。"
+  },
+  {
+    "id": "exam-usage:n1-usage-azamuku",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to deceive; to mislead others",
+    "sentence": "「あざむく」の使い方として最も適切なものを一つ選べ。",
+    "english": "「あざむく」refers to making someone believe something false and fall for it.",
+    "answers": [
+      "彼は巧みな嘘で取引相手をあざむき、大金をだまし取った。"
+    ],
+    "options": [
+      "彼は巧みな嘘で取引相手をあざむき、大金をだまし取った。",
+      "失敗続きの自分が情けなくて、深くあざむいた。",
+      "彼の無礼な態度に、上司はひどくあざむいていた。",
+      "暗い部屋で物音がして、思わず体をあざむいた。"
+    ],
+    "explanation": "「あざむく」＝欺騙、蒙蔽（使人信以為真）。①以巧言欺騙交易對象詐財＝正解。②為自己感到羞愧是「恥じた」。③大為光火是「怒っていた／憤慨していた」。④嚇得縮起身子是「すくめた／こわばらせた」。「あざむく」是「使人受騙」，與羞愧、憤怒、身體反應均無關。"
+  },
+  {
+    "id": "exam-usage:n1-usage-mikiwameru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to see through, to discern the true nature or veracity",
+    "sentence": "「見極める」の使い方として最も適切なものを一つ選べ。",
+    "english": "「見極める」is used for making a thorough judgment about truth, falsehood, or quality.",
+    "answers": [
+      "情報が錯綜する中、何が真実なのかを冷静に見極める必要がある。"
+    ],
+    "options": [
+      "情報が錯綜する中、何が真実なのかを冷静に見極める必要がある。",
+      "彼は約束の時間を見極めて、十分前に駅に着いた。",
+      "暗い部屋で、落とした鍵をようやく見極めた。",
+      "遠くの的を見極めて、弓を勢いよく射った。"
+    ],
+    "explanation": "「見極める」＝看到底、徹底辨明本質或真偽（對象是真假、好壞、實情等抽象判斷）。①在混亂情報中冷靜辨明何者為真＝正解。②記住約定時間是「確かめる」（時間不是『辨明真偽』的對象，搭配不符）。③終於找到鑰匙是「見つける」（找出實物，方向不對）。④瞄準遠處的靶是「狙う／見定める」（『見極める』不用於用眼瞄準目標物）。三個干擾皆把抽象的『徹底辨明』錯用為確認時間、找物、瞄準等具體動作，放進去語意不通。"
+  },
+  {
+    "id": "exam-usage:n1-usage-tsukitomeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to track down, to ascertain the truth",
+    "sentence": "「突き止める」の使い方として最も適切なものを一つ選べ。",
+    "english": "「突き止める」is used for uncovering a hidden cause or whereabouts through investigation.",
+    "answers": [
+      "警察は粘り強い捜査の末、事件の犯人をついに突き止めた。"
+    ],
+    "options": [
+      "警察は粘り強い捜査の末、事件の犯人をついに突き止めた。",
+      "強い風で飛ばされた帽子を、走って突き止めた。",
+      "上司の理不尽な要求を、彼ははっきり突き止めた。",
+      "予算が足りないので、計画の実行を来月まで突き止めた。"
+    ],
+    "explanation": "「突き止める」＝經追查而查明、找出（原因、犯人、下落等隱藏的真相）。①追查到案件的犯人＝正解。②追回被吹走的帽子是「追いかけて取り戻す」（追實物，搭配不符）。③拒絕無理要求是「断る／突っぱねる」（『突き止める』與拒絕無關，方向相反）。④把計畫延後是「先延ばしにする」（延期是『推遲』，與『查明』語意不通）。三個干擾分別把『查明真相』誤用為追物、拒絕、延期，放入句中皆不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-torihakarau",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to arrange and handle matters appropriately at one's discretion",
+    "sentence": "「取り計らう」の使い方として最も適切なものを一つ選べ。",
+    "english": "「取り計らう」is used for managing affairs so that things go smoothly.",
+    "answers": [
+      "ご事情は理解しましたので、皆様に不利益が出ないよう取り計らいます。"
+    ],
+    "options": [
+      "ご事情は理解しましたので、皆様に不利益が出ないよう取り計らいます。",
+      "重い荷物を、二人で力を合わせて取り計らった。",
+      "会議で出た反対意見を、彼は最後まで取り計らった。",
+      "難しい計算を、電卓を使って素早く取り計らった。"
+    ],
+    "explanation": "「取り計らう」＝（為使事情順利）酌情妥善地安排、處置事務。①為避免大家受損而妥善安排＝正解。②合力搬運重物是「運ぶ」（搬東西不是『安排事務』，搭配不符）。③堅持反對意見是「押し通す／突っぱねる」（『取り計らう』是設法調處，與固執己見方向相反）。④快速算出是「計算する」（『取り計らう』非算數，雖含『計』字仍語意不通）。三個干擾皆非『安排調處事務』，放進句中不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-mokuromu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to scheme, to plot secretly",
+    "sentence": "「もくろむ」の使い方として最も適切なものを一つ選べ。",
+    "english": "「もくろむ」usually carries a negative nuance, meaning to secretly plan some scheme.",
+    "answers": [
+      "その一味は、銀行の金庫を破る大胆な犯行をもくろんでいた。"
+    ],
+    "options": [
+      "その一味は、銀行の金庫を破る大胆な犯行をもくろんでいた。",
+      "彼は窓の外をぼんやりと、一日中もくろんでいた。",
+      "急な坂道を、息を切らしながら必死にもくろんで登った。",
+      "祖母は縁側で、暖かい日差しを浴びてもくろんでいた。"
+    ],
+    "explanation": "「もくろむ」＝（多為不正當地）暗中策劃、圖謀（計畫、陰謀）。①團夥圖謀大膽的犯案＝正解。②發呆望窗外是「ぼんやりする」（『もくろむ』是有意圖地謀劃，與放空相反）。③拚命爬坡是「あえぐ／頑張る」（爬坡是體力動作，非謀劃，搭配不符）。④曬太陽打盹是「うとうとする／くつろぐ」（與『圖謀』語意不通）。三個干擾皆無『暗中謀劃』之意，放入句中明顯不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-tajirogu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to flinch and shrink back under pressure",
+    "sentence": "「たじろぐ」の使い方として最も適切なものを一つ選べ。",
+    "english": "「たじろぐ」is used for shrinking back in the face of force or pressure.",
+    "answers": [
+      "相手の鋭い剣幕に、さすがの彼も一瞬たじろいだ。"
+    ],
+    "options": [
+      "相手の鋭い剣幕に、さすがの彼も一瞬たじろいだ。",
+      "うれしい知らせを聞いて、彼女は思わずたじろいで喜んだ。",
+      "長旅で疲れ果て、ベッドに倒れ込んでぐっすりたじろいだ。",
+      "賞賛の言葉に気をよくして、彼は得意げにたじろいだ。"
+    ],
+    "explanation": "「たじろぐ」＝（受對方氣勢或壓力而）畏縮、退卻、為之氣餒。①被對方逼人氣勢震得一瞬畏縮＝正解。②開心得不得了是「喜ぶ／はしゃぐ」（高興與畏縮相反，方向不對）。③睡得香甜是「眠る」（『たじろぐ』與睡眠無關，搭配不符）。④洋洋得意是「得意になる」（得意自滿與退縮相反）。三個干擾分別為喜悅、熟睡、自得，都與『受壓畏縮』相反或不相干，放入句中不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-negirau",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to thank someone for their labor, to reward their effort",
+    "sentence": "「ねぎらう」の使い方として最も適切なものを一つ選べ。",
+    "english": "「ねぎらう」carries the warmth of a superior thanking a subordinate for their effort.",
+    "answers": [
+      "社長は徹夜で働いた社員一人ひとりに、その労をねぎらった。"
+    ],
+    "options": [
+      "社長は徹夜で働いた社員一人ひとりに、その労をねぎらった。",
+      "規則を破った部下を、上司は会議室で厳しくねぎらった。",
+      "彼は将来が不安で、夜も眠れずに先のことをねぎらった。",
+      "高すぎる商品の値段を、何とか半額までねぎらった。"
+    ],
+    "explanation": "「ねぎらう」＝慰勞、犒賞（對方付出的辛勞），帶上對下感謝其努力的暖意。①社長慰勞通宵工作的員工＝正解。②嚴厲斥責部下是「叱る／戒める」（責備與慰勞相反，方向不對）。③為前途憂慮是「思い悩む／案じる」（『ねぎらう』是體恤他人辛勞，與自己煩惱無關）。④把價錢殺到半價是「値切る」（議價與慰勞語意不通，搭配不符）。三個干擾皆非『體恤慰勞辛勞』，放進句中不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-odateru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to flatter and butter up so as to egg someone on",
+    "sentence": "「おだてる」の使い方として最も適切なものを一つ選べ。",
+    "english": "「おだてる」is used for flattering someone into feeling pleased and going along with it.",
+    "answers": [
+      "周りがうまくおだてるので、彼はその気になって幹事を引き受けた。"
+    ],
+    "options": [
+      "周りがうまくおだてるので、彼はその気になって幹事を引き受けた。",
+      "彼は不正を見て見ぬふりをした上司を、激しくおだてた。",
+      "地震で崩れかけた塀を、太い柱でしっかりおだてた。",
+      "難しい計画が失敗しないか、彼は終始おだてていた。"
+    ],
+    "explanation": "「おだてる」＝（為使對方得意而順其意去做）吹捧、奉承慫恿。①被旁人一捧就得意地接下幹事＝正解。②激烈批評上司是「非難する／責める」（吹捧與責難相反，方向不對）。③用柱子撐住快倒的牆是「支える」（『おだてる』非物理支撐，搭配不符）。④擔心計畫失敗是「心配する／案じる」（與『捧高慫恿』語意不通）。三個干擾分別為責難、支撐、擔憂，皆無『奉承慫恿』之意，放入句中不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-tatekaeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to pay on someone's behalf and be reimbursed later",
+    "sentence": "「立て替える」の使い方として最も適切なものを一つ選べ。",
+    "english": "「立て替える」is used for paying for someone else first and collecting it back afterward.",
+    "answers": [
+      "今は手持ちがないので、飲み会の代金はとりあえず私が立て替えておく。"
+    ],
+    "options": [
+      "今は手持ちがないので、飲み会の代金はとりあえず私が立て替えておく。",
+      "古くなった家を取り壊し、同じ場所に新しく立て替えた。",
+      "倒れそうな本棚を、壁にぴったり立て替えて固定した。",
+      "会議の予定を、急用のため翌日に立て替えてもらった。"
+    ],
+    "explanation": "「立て替える」＝（替別人）先行墊付款項，事後再收回。①暫時替大家墊付聚餐費＝正解。②拆掉舊房重蓋是「建て替える」（同音近形詞，指『重建房屋』，非墊錢）。③把書架靠牆固定是「立てかける」（近形詞，指斜靠，搭配不符）。④把會議改到隔天是「延期する／ずらす」（更改日程與墊款語意不通）。三個干擾分別誤用為重建、斜靠、改期，皆非『代為墊付款項』，放進句中不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-habakaru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to hold back out of reserve or concern",
+    "sentence": "「はばかる」の使い方として最も適切なものを一つ選べ。",
+    "english": "「はばかる」is used for holding back because one is mindful of others' eyes.",
+    "answers": [
+      "周囲の目をはばかって、二人は人目につかない店で会っていた。"
+    ],
+    "options": [
+      "周囲の目をはばかって、二人は人目につかない店で会っていた。",
+      "彼は誰の前でも、思ったことを少しもはばかって口にする。",
+      "応援の声が、競技場いっぱいに大きくはばかって響いた。",
+      "丈夫な堤防が、押し寄せる濁流を力強くはばかった。"
+    ],
+    "explanation": "「はばかる」＝有所顧忌、忌憚而不敢放開（在意他人眼光、有所收斂）。①顧忌旁人目光而避人相會＝正解。②毫不顧忌地直言應是「はばからず」（句中『少しもはばかって口にする』語意自相矛盾，正確要用否定）。③聲音響徹會場是「響き渡る」（『はばかる』非聲音擴散，搭配不符）。④堤防擋住濁流是「せき止める／防ぐ」（攔阻水流是物理動作，與『心理顧忌』語意不通）。三個干擾皆非『顧忌收斂』，放入句中不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-mitsukurou",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to select and put together suitable items at one's discretion",
+    "sentence": "「見繕う」の使い方として最も適切なものを一つ選べ。",
+    "english": "「見繕う」is used for judging what is needed and putting together items accordingly.",
+    "answers": [
+      "予算は任せるので、お土産に喜ばれそうな品を適当に見繕ってください。"
+    ],
+    "options": [
+      "予算は任せるので、お土産に喜ばれそうな品を適当に見繕ってください。",
+      "壊れた時計を、彼は工具を使って丁寧に見繕った。",
+      "提出前に、書類に誤りがないか何度も見繕った。",
+      "暗がりで、人の顔をはっきりと見繕うことができなかった。"
+    ],
+    "explanation": "「見繕う」＝（衡量場合、需要而）斟酌挑選、酌量張羅出合適的東西。①酌情挑選討喜的伴手禮＝正解。②修理壞掉的鐘是「修理する／直す」（『見繕う』非修繕，搭配不符）。③再三核對有無錯誤是「見直す／確認する」（檢查與挑選張羅語意不通）。④看清人臉是「見分ける／識別する」（辨認與酌量挑選不同，方向不對）。三個干擾分別誤用為修理、核對、辨認，皆非『斟酌挑選張羅』，放進句中不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-ichigaini",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "across the board / sweepingly / uniformly",
+    "sentence": "次の文のうち、「一概に」の使い方が最も適切なものはどれか。",
+    "english": "Just because there's a lot of overtime doesn't mean you can sweepingly conclude that the company is bad.",
+    "answers": [
+      "残業が多いからといって、その会社が悪いとは一概に言えない。"
+    ],
+    "options": [
+      "残業が多いからといって、その会社が悪いとは一概に言えない。",
+      "彼は約束の時間に一概に遅れてきて、本当に困る。",
+      "この薬を飲めば、頭痛は一概に治るはずだ。",
+      "雨が降りそうなので、傘を一概に持って出かけた。"
+    ],
+    "explanation": "正解：「悪いとは一概に言えない」表示不能籠統地一概斷定，後接否定，是「一概に」的典型用法，母語者完全接受。干擾一「一概に遅れてきて」要表達「總是、每次」應用「いつも／決まって」，「一概に」無此義，搭配不成立。干擾二「一概に治る」要表達「一定、必定」應用「必ず／きっと」，「一概に」不能修飾肯定的必然結果。干擾三「傘を一概に持って」要表達「以防萬一、姑且」應用「一応／念のため」，與「一概に」毫無關係。三個干擾語意/搭配均明確不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-nagori",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "a remnant / vestige / trace that remains; also the feeling of parting",
+    "sentence": "次の文のうち、「名残」の使い方が最も適切なものはどれか。",
+    "english": "This old stone wall is a vestige showing that a castle once stood here.",
+    "answers": [
+      "この古い石垣は、かつてここに城があったことを示す名残だ。"
+    ],
+    "options": [
+      "この古い石垣は、かつてここに城があったことを示す名残だ。",
+      "彼は朝から名残もなく働き続けて、夕方には疲れ果てていた。",
+      "新しい計画について、部長に名残を取ってから進めよう。",
+      "この問題はとても難しいので、名残をもって取り組むべきだ。"
+    ],
+    "explanation": "正解：「城があったことを示す名残だ」表示過去事物留存下來的痕跡，是「名残」的典型用法，母語者接受。干擾一「名残もなく働き続けて」要表達「不間斷地、毫不停歇」應用「休みなく／絶え間なく」，「名残もなく」無此義，搭配不成立。干擾二「名残を取ってから」要表達「取得許可／聯絡確認」應用「許可を取って／連絡を取って」，「名残を取る」不成詞。干擾三「名残をもって取り組む」要表達「慎重、認真」應用「慎重に／真剣に」，「名残をもって」無此義。三個干擾搭配均明確不成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-tekozuru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to struggle with / have a hard time handling something",
+    "sentence": "次の文のうち、「てこずる」の使い方が最も適切なものはどれか。",
+    "english": "「てこずる」 is used when something drags on without going smoothly and takes a lot of wasted effort.",
+    "answers": [
+      "新しいソフトの操作が複雑で、設定にすっかりてこずってしまった。"
+    ],
+    "options": [
+      "新しいソフトの操作が複雑で、設定にすっかりてこずってしまった。",
+      "久しぶりの帰省で、両親の温かさにてこずった。",
+      "努力が実を結び、第一志望の大学にてこずった。",
+      "彼の見事な演奏に、観客は思わずてこずった。"
+    ],
+    "explanation": "「てこずる」＝（某件事）難搞、處理起來費盡工夫。①軟體操作複雜，設定費了好大勁＝正解。②感受到雙親的溫暖是「触れた／ほっとした」，てこずる不能搭配正面情緒。③考上第一志願是「合格した」，てこずる沒有「達成目標」之意。④被精彩演奏吸引而聽得入神是「聞き入った／聞きほれた」，てこずる沒有「陶醉、入迷」之意。てこずる的對象是難對付的事情或人，不用於情感體驗或達成成果。"
+  },
+  {
+    "id": "exam-usage:n1-usage-mikubiru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to underestimate / look down on (misjudge an opponent's ability as low)",
+    "sentence": "次の文のうち、「見くびる」の使い方が最も適切なものはどれか。",
+    "english": "「見くびる」 is used when one estimates an opponent or the situation too low and ends up paying for it.",
+    "answers": [
+      "相手を素人だと見くびっていたら、思わぬ反撃にあって負けた。"
+    ],
+    "options": [
+      "相手を素人だと見くびっていたら、思わぬ反撃にあって負けた。",
+      "遠くの看板の文字を、目を細めて見くびった。",
+      "受付で、来客の名前を一人ずつ見くびって確認した。",
+      "彼は責任を逃れようと、自分の失敗を見くびった。"
+    ],
+    "explanation": "「見くびる」＝把對方的實力或難度估得太低、瞧不起。①把對手當外行而小看，結果反被逆襲＝正解。②費力辨認遠處招牌的字是「見定めた／読み取った」，見くびる沒有「辨視」之意。③逐一核對來客姓名是「見て／照合して」，見くびる不是「確認」。④為了卸責而掩飾自己的過失是「ごまかした／隠した」，見くびる的對象是別人的本領，不能用在「自己的失敗」上。見くびる帶「低估而失算」的語感，不用於物理觀看或掩飾。"
+  },
+  {
+    "id": "exam-usage:n1-usage-kigane",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to be self-conscious about others' feelings; to feel constrained / hesitant / awkward",
+    "sentence": "次の文のうち、「気兼ね」の使い方が最も適切なものはどれか。",
+    "english": "Ever since moving into a detached house, I no longer have to worry about the neighbors even when I play the piano in the middle of the night.",
+    "answers": [
+      "一戸建てに引っ越してからは、夜中にピアノを弾いても近所に気兼ねする必要がなくなった。"
+    ],
+    "options": [
+      "一戸建てに引っ越してからは、夜中にピアノを弾いても近所に気兼ねする必要がなくなった。",
+      "この機械は操作が複雑なので、初心者には気兼ねしないように説明書を読ませた。",
+      "彼は試験の結果が気兼ねで、発表の日まで一睡もできなかったそうだ。",
+      "山頂から見下ろす夜景は、思わず気兼ねするほど美しかった。"
+    ],
+    "explanation": "正解句：「近所に気兼ねする必要がなくなった」＝不必再顧慮鄰居、放得開地行動，這正是「気兼ね」（顧慮他人、拘束自己、不好意思）的典型用法，搭配「〜に気兼ねする」助詞與語境完全成立。「初心者には気兼ねしないように」＝這裡要表達的是「不要因不懂而退縮／不要慌」，但「気兼ね」是顧慮他人感受，對著說明書並無他人需顧慮，語意不通，應改用「気後れ」「物怖じ」等。「結果が気兼ねで一睡もできなかった」＝這是擔心、掛念結果，應為「気がかり」；「気兼ね」不表示心中掛念某事，且「結果が気兼ね」搭配不成立。「思わず気兼ねするほど美しかった」＝面對美景的反應應是「息をのむ」「見とれる」，「気兼ね」與美景無關，語意完全錯置。故僅有正解句的「顧慮他人而拘束」情境成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-tachigie",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "(of a plan, topic, etc.) to fizzle out midway / come to nothing",
+    "sentence": "次の文のうち、「立ち消え」の使い方が最も適切なものはどれか。",
+    "english": "The merger talks between the two companies, which had been so lively, quietly fizzled out before anyone knew it when the person in charge was replaced.",
+    "answers": [
+      "あれほど盛り上がった両社の合併話は、責任者の交代を機にいつのまにか立ち消えになってしまった。"
+    ],
+    "options": [
+      "あれほど盛り上がった両社の合併話は、責任者の交代を機にいつのまにか立ち消えになってしまった。",
+      "長年の努力が実を結び、彼の研究はついに世界的な評価へと立ち消えになった。",
+      "新しい靴を一日中はいていたら、かかとがすっかり立ち消えになった。",
+      "渋滞に巻き込まれ、約束の時間に立ち消えになりそうで気が気でなかった。"
+    ],
+    "explanation": "正解句：「合併話は…いつのまにか立ち消えになってしまった」＝原本熱烈的計畫／話題在中途無疾而終、不了了之，正是「立ち消え」最典型的抽象用法（多搭配計畫・話題・企画），語意與搭配完全成立。干擾1「世界的な評価へと立ち消えになった」＝研究獲得高評價是正向結果，與「無疾而終」語意相反，應用「結実する」「至る」等；「立ち消え」帶負面消失之意，方向矛盾。干擾2「かかとがすっかり立ち消えになった」＝鞋跟磨損應用「すり減る」，物理上的磨損與「（計畫）無疾而終」的「立ち消え」毫無關係，搭配完全不成立。干擾3「約束の時間に立ち消えになりそう」＝這是怕來不及、要遲到，應用「遅れる」「間に合わない」；「立ち消え」不能修飾「趕不上時間」，搭配不成立。故僅正解句的「計畫不了了之」情境成立。"
+  },
+  {
+    "id": "exam-usage:n1-usage-manioukeru",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to take literally, to take a joke or polite remark seriously",
+    "sentence": "次の文のうち、「真に受ける」の使い方が最も適切なものはどれか。",
+    "english": "A scene where someone says something not meant to be taken seriously, and the other person takes it entirely at face value.",
+    "answers": [
+      "ただの冗談を真に受けて、彼は本気で怒ってしまった。"
+    ],
+    "options": [
+      "ただの冗談を真に受けて、彼は本気で怒ってしまった。",
+      "頼まれた仕事は、いつも責任を持って真に受けている。",
+      "試験前は、一日中机に向かって真に受けて勉強した。",
+      "先生の説明をノートに真に受けて、丁寧に書き写した。"
+    ],
+    "explanation": "「真に受ける」＝把本不必當真的話（玩笑、客套、謊言）信以為真。①把單純的玩笑當真而動了真火＝正解。②認真承接被託付的工作應是「引き受ける／真剣に取り組む」，受け持つ責任不是「真に受ける」。③埋頭認真讀書是「真面目に」，「真に受ける」不修飾讀書態度。④把老師的說明仔細抄到筆記上是「書き留める／そのまま写す」，這裡並非「把可疑的話信以為真」，故不成立。三個干擾都把「真に」誤當成「認真地」，但「真に受ける」是固定慣用，只用於『輕信不該信的話』。"
+  },
+  {
+    "id": "exam-usage:n1-usage-ninoashiwofumu",
+    "category": "exam-usage",
+    "level": "N1",
+    "pattern": "詞彙用法",
+    "meaning": "to hesitate, to waver and be unable to take action",
+    "sentence": "次の文のうち、「二の足を踏む」の使い方が最も適切なものはどれか。",
+    "english": "A scene where someone can't make up their mind in the face of a fairly risky decision.",
+    "answers": [
+      "条件があまりに不利で、契約には誰もが二の足を踏んだ。"
+    ],
+    "options": [
+      "条件があまりに不利で、契約には誰もが二の足を踏んだ。",
+      "暗い夜道で段差に気づかず、二の足を踏んで転びかけた。",
+      "同じ失敗を繰り返し、彼はまた二の足を踏んでしまった。",
+      "悔しさのあまり、彼は地面で二の足を踏んで泣き叫んだ。"
+    ],
+    "explanation": "「二の足を踏む」＝因猶豫、顧慮而遲遲無法踏出第二步、下不了決心。①條件太不利，誰都對簽約躊躇不前＝正解。②在暗路沒注意到落差差點跌倒，是「踏み外す」，與『猶豫』無關，靠語境鎖死。③重蹈覆轍、再次犯同樣的錯是「二の舞を演じる」這個近形慣用句，並非『猶豫』之意。④懊悔得在地上又跺又叫是「地団駄を踏む」，表示憤恨跺腳，方向與『躊躇』相反。三個干擾都含『足／踏む』類意象來誘導，但唯有①是『因顧慮而遲疑』的語境。"
+  },
+  {
+    "id": "exam-usage:n2-usage-habuku",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to omit, to leave out",
+    "sentence": "次の 文の うち、「省く」の 使い方が 最も 適切なものは どれか。",
+    "english": "「省く」is used for omitting or removing unnecessary parts.",
+    "answers": [
+      "説明を 簡単に するため、専門用語を 省いた。"
+    ],
+    "options": [
+      "説明を 簡単に するため、専門用語を 省いた。",
+      "健康の ために、毎日 体重を 省いている。",
+      "彼は 約束を 省いて、来なかった。",
+      "試験で 問題を 全部 省いて、白紙で 出した。"
+    ],
+    "explanation": "「省く」= 省略不必要的部分（語句、步驟）。減少體重用「減らす」，違反約定用「破る」，跳過題目用「飛ばす」。"
+  },
+  {
+    "id": "exam-usage:n2-usage-motomeru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to request, to seek",
+    "sentence": "次の 文の うち、「求める」の 使い方が 最も 適切なものは どれか。",
+    "english": "「求める」means to request or seek something from someone.",
+    "answers": [
+      "判断に 迷ったので、上司に 助言を 求めた。"
+    ],
+    "options": [
+      "判断に 迷ったので、上司に 助言を 求めた。",
+      "なくした 指輪を 一日中 求めた。",
+      "雨に 求められて、傘を 開いた。",
+      "落し物の 鍵を 部屋中 求めて 探した。"
+    ],
+    "explanation": "「求める」= 向他人請求（助言、協力、回答等抽象事物）。弄丟的具體物品（指輪・鍵）要用「探す」；被雨淋要用「降られる」。"
+  },
+  {
+    "id": "exam-usage:n2-usage-kotowaru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to decline, to refuse",
+    "sentence": "次の 文の うち、「断る」の 使い方が 最も 適切なものは どれか。",
+    "english": "「断る」means to decline an invitation or request.",
+    "answers": [
+      "急な 誘いだったので、丁寧に 断った。"
+    ],
+    "options": [
+      "急な 誘いだったので、丁寧に 断った。",
+      "強い 雨に 断られて、外出を やめた。",
+      "兄に 断られた 服を 弟が 着て 出かけた。",
+      "道路工事で 断られた ため、迂回した。"
+    ],
+    "explanation": "「断る」= 拒絕邀請、請求等。被雨阻擋用「降られる」；衣服「不要的」用「着なくなった／お下がり」；道路因施工不通用「通れない／通行止め」。"
+  },
+  {
+    "id": "exam-usage:n2-usage-osamaru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to fit (inside); to subside",
+    "sentence": "次の 文の うち、「収まる」の 使い方が 最も 適切なものは どれか。",
+    "english": "「収まる」means for something to fit within a space, or for emotions or a disturbance to settle down.",
+    "answers": [
+      "大量の 荷物が なんとか この 箱に 収まった。"
+    ],
+    "options": [
+      "大量の 荷物が なんとか この 箱に 収まった。",
+      "風邪が 収まって、薬を 飲んだ。",
+      "彼の 怒りは 収まって、激しく 怒鳴った。",
+      "夕食が 収まって、お腹が 空いて きた。"
+    ],
+    "explanation": "「収まる」= 容納於某範圍內，或事態、情緒平息。但 B、C、D 在語意上自相矛盾（先平息又生病／先平息又生氣／吃飽又餓）。"
+  },
+  {
+    "id": "exam-usage:n2-usage-enchou",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "extension; to extend (a deadline or an available period)",
+    "sentence": "次の文のうち、「延長」の使い方が最も適切なものはどれか。",
+    "english": "Seeing that they won't make the deadline, they ask to have the submission deadline extended.",
+    "answers": [
+      "締め切りに間に合いそうにないので、提出期限の延長をお願いした。"
+    ],
+    "options": [
+      "締め切りに間に合いそうにないので、提出期限の延長をお願いした。",
+      "音が小さくて聞こえないので、音量を延長してください。",
+      "古くなった電池を、新しいものに延長した。",
+      "暗くなってきたので、部屋の電気を延長した。"
+    ],
+    "explanation": "「延長」＝把時限或期限往後拉長。A 趕不上截止日而申請把提出期限往後延＝唯一正解。B 調大音量要用「上げて／大きくして」，「音量を延長」搭配不對；C 換新電池要用「交換した」，把電池「延長」說不通；D 開燈要用「つけた」，「電気を延長」不成立。三個干擾在語境中皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-sekkyokuteki",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "active, proactive; eager to take the initiative",
+    "sentence": "次の文のうち、「積極的」の使い方が最も適切なものはどれか。",
+    "english": "Though still a newcomer, he always states his opinions proactively in meetings.",
+    "answers": [
+      "新人ながら、彼は会議でいつも積極的に意見を述べる。"
+    ],
+    "options": [
+      "新人ながら、彼は会議でいつも積極的に意見を述べる。",
+      "朝起きるのがつらくて、毎日積極的に遅刻している。",
+      "雨が降りそうだから、積極的に傘を持ってきた。",
+      "この花は日が当たらない積極的な場所でもよく育つ。"
+    ],
+    "explanation": "「積極的」＝主動、踴躍投入。A 雖是新人卻在會議上總是主動發言＝唯一正解。B 接續通，但「遅刻（遲到）」是消極失誤、沒人會「積極地遲到」，該說「しょっちゅう／つい」；C 帶傘是預防行為，該說「念のため」，「積極的に傘を持ってきた」搭配不對；D「日が当たらない積極的な場所」自相矛盾，背陰處該說「日陰の／暗い」，「積極的な場所」不成詞。三個干擾皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-soroeru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to get ready in full, to gather together; to make uniform",
+    "sentence": "次の文のうち、「揃える」の使い方が最も適切なものはどれか。",
+    "english": "After getting all the documents needed for the interview together, she left the house.",
+    "answers": [
+      "面接に必要な書類をすべて揃えてから家を出た。"
+    ],
+    "options": [
+      "面接に必要な書類をすべて揃えてから家を出た。",
+      "風邪をひいてしまい、高い熱を揃えて寝込んだ。",
+      "道が混んでいたので、約束の時間に揃えなかった。",
+      "部屋が暑かったので、窓を揃えて風を入れた。"
+    ],
+    "explanation": "「揃える」＝把該有的東西備齊、湊齊。A 把面試所需文件全部備齊後再出門＝唯一正解。B 發燒要說「熱を出して」，「熱を揃える」說不通；C 趕不上約定時間要說「間に合わなかった」，「時間に揃える」不成立；D 開窗要說「窓を開けて」，「窓を揃える」搭配不對。三個干擾皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-tanomoshii",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "reliable, dependable, trustworthy",
+    "sentence": "次の文のうち、「頼もしい」の使い方が最も適切なものはどれか。",
+    "english": "He always steps in to help when you're in trouble — he's truly dependable.",
+    "answers": [
+      "困ったときに必ず助けてくれる彼は、本当に頼もしい。"
+    ],
+    "options": [
+      "困ったときに必ず助けてくれる彼は、本当に頼もしい。",
+      "この椅子は古くて、座るとぐらぐら揺れて頼もしい。",
+      "今日は朝から雨で、空がどんよりして頼もしい。",
+      "値段が高いわりに量が少なくて、この店は頼もしい。"
+    ],
+    "explanation": "「頼もしい」＝靠得住、讓人安心。A 遇到困難時一定伸出援手的人正是「頼もしい」＝唯一正解。B 椅子搖晃該說「不安だ／危ない」，搖晃卻「頼もしい」自相矛盾；C 陰沉的天空令人鬱悶，該說「うっとうしい」，與「頼もしい」不合；D 貴又量少令人失望，該說「物足りない」，不會用「頼もしい」。三個干擾皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-tema",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "effort, labor, a troublesome/time-consuming process",
+    "sentence": "次の文のうち、「手間」の使い方が最も適切なものはどれか。",
+    "english": "Making stock from scratch takes a lot of effort, so I always end up reaching for the store-bought kind.",
+    "answers": [
+      "一から出汁を取るのは手間がかかるので、つい市販のものを使ってしまう。"
+    ],
+    "options": [
+      "一から出汁を取るのは手間がかかるので、つい市販のものを使ってしまう。",
+      "電車が遅れて、約束の時間に手間が合わなかった。",
+      "会議室が狭いので、もっと広い手間に変えてもらった。",
+      "風邪をひいたので、今日は一日中手間で寝ていた。"
+    ],
+    "explanation": "「手間」＝做某事所需投入的工夫與勞力。A 從頭熬高湯很花工夫，所以忍不住用市售品＝唯一正解，「手間がかかる」是固定搭配。B 趕不上約定時間要說「間に合わなかった」，「手間が合う」不成詞；C 換到更大的房間要說「部屋／会議室」，「広い手間」說不通；D 一整天臥床要說「家／ベッドで寝ていた」，「手間で寝る」搭配不對。三個干擾在語境中皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-medatsu",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to stand out, to be conspicuous, to be striking",
+    "sentence": "次の文のうち、「目立つ」の使い方が最も適切なものはどれか。",
+    "english": "Among everyone in black suits, his red jacket really stood out.",
+    "answers": [
+      "みんなが黒いスーツの中で、彼の赤い上着はとても目立っていた。"
+    ],
+    "options": [
+      "みんなが黒いスーツの中で、彼の赤い上着はとても目立っていた。",
+      "朝から何も食べていないので、おなかがとても目立っている。",
+      "この問題は難しすぎて、いくら考えても答えが目立たない。",
+      "電池が切れたのか、時計の針が目立って動かなくなった。"
+    ],
+    "explanation": "「目立つ」＝在周圍襯托下格外搶眼、引人注意。A 眾人一身黑、唯獨他的紅外套格外搶眼＝唯一正解。B 肚子很餓要說「すいている」，「おなかが目立つ」搭配不對；C 想不出答案要說「答えが見つからない／出ない」，「答えが目立たない」說不通；D 指針不動了要說「止まって動かない」，「目立って動かない」語意不合。三個干擾皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-sumaseru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to finish up, to get done, to take care of",
+    "sentence": "次の文のうち、「済ませる」の使い方が最も適切なものはどれか。",
+    "english": "Since I was going out in the afternoon, I took care of my bank errands in the morning first.",
+    "answers": [
+      "午後に出かけるので、銀行の用事を午前中に済ませておいた。"
+    ],
+    "options": [
+      "午後に出かけるので、銀行の用事を午前中に済ませておいた。",
+      "古くなった牛乳のにおいを、窓を開けて済ませた。",
+      "暗くなってきたので、部屋の電気を済ませた。",
+      "暑かったので、冷たい水を一気に済ませた。"
+    ],
+    "explanation": "「済ませる」＝把該做的事處理完、辦妥。A 下午要出門，於是上午先把銀行的事辦完＝唯一正解，「用事を済ませる」是典型搭配。B 把臭味散掉要說「消した／逃がした」，「においを済ませる」說不通；C 開燈要說「電気をつけた」，「電気を済ませる」不成立；D 把水喝光要說「飲んだ／飲み干した」，「水を済ませる」搭配不對。三個干擾皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-oitsuku",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to catch up, to overtake, to keep up with progress",
+    "sentence": "次の文のうち、「追いつく」の使い方が最も適切なものはどれか。",
+    "english": "Having been absent for a week, I found it hard to catch up with the class.",
+    "answers": [
+      "一週間休んだので、クラスの授業に追いつくのが大変だった。"
+    ],
+    "options": [
+      "一週間休んだので、クラスの授業に追いつくのが大変だった。",
+      "古い電池を捨てて、新しい電池に追いついた。",
+      "部屋が寒かったので、エアコンの温度を追いついた。",
+      "彼の意見にはどうしても賛成できず、最後まで追いついた。"
+    ],
+    "explanation": "「追いつく」＝趕上原本領先的進度或對象。A 請了一週假、要趕上班上落下的進度很吃力＝唯一正解。B 換新電池要說「交換した」，「電池に追いついた」說不通；C 調高冷氣溫度要說「上げた」，「温度を追いついた」搭配不對；D 始終無法贊成、堅持反對要說「反対した／意見が合わなかった」，「最後まで追いついた」語意不合。三個干擾皆不成立，唯 A 自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-shimeru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to occupy, to account for (a proportion or position)",
+    "sentence": "次の文のうち、「占める」の使い方が最も適切なものはどれか。",
+    "english": "Exports to overseas markets account for more than half of our company's sales.",
+    "answers": [
+      "海外向けの輸出が、わが社の売上の半分以上を占めている。"
+    ],
+    "options": [
+      "海外向けの輸出が、わが社の売上の半分以上を占めている。",
+      "引っ越しのために、棚の本を全部段ボールに占めた。",
+      "駅前の広い土地に、来年新しいビルを占める予定だ。",
+      "会議では、自分の考えをはっきりと占めるようにしている。"
+    ],
+    "explanation": "「占める」＝某事物在整體中佔有一定的比例或位置。正解句說海外輸出佔了公司營收一半以上的比例，搭配「売上の半分以上を」最自然，唯一成立。干擾一「本を段ボールに」要把書「裝進」紙箱，應用「詰めた」，「占めた」說不通；干擾二「ビルを」蓋大樓要用「建てる」，「占める」沒有「興建」之意；干擾三「考えをはっきりと」要表達意見應用「述べる／言う」，「占める」無此用法。三個干擾搭配皆不成立，故唯正解自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-tsumeru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to pack in, to stuff (to fit something into a container)",
+    "sentence": "次の文のうち、「詰める」の使い方が最も適切なものはどれか。",
+    "english": "Mom neatly packed rice and side dishes into my lunch box for me.",
+    "answers": [
+      "母は弁当箱に、ご飯とおかずをきれいに詰めてくれた。"
+    ],
+    "options": [
+      "母は弁当箱に、ご飯とおかずをきれいに詰めてくれた。",
+      "電車が事故で止まり、約束の時間に詰めなかった。",
+      "部屋が寒かったので、エアコンの温度を少し詰めた。",
+      "会議の資料が足りないので、人数分を詰めておいた。"
+    ],
+    "explanation": "「詰める」＝把東西塞滿、裝進容器裡。正解句把飯和菜整齊地裝進便當盒，搭配「弁当箱に〜を」最自然，唯一成立。干擾一「約束の時間に」趕不上要用「間に合わなかった」，「詰めなかった」說不通；干擾二「温度を」調高溫度應用「上げた」，「詰めた」沒有調節之意；干擾三「資料を人数分」按人數準備份數應用「用意した／コピーした」，「詰めておいた」搭配不對。三個干擾皆不成立，故唯正解自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-nakami",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "contents, what is inside",
+    "sentence": "次の文のうち、「中身」の使い方が最も適切なものはどれか。",
+    "english": "When I opened the box that had arrived, the contents were completely broken.",
+    "answers": [
+      "届いた箱を開けてみたら、中身がすっかり壊れていた。"
+    ],
+    "options": [
+      "届いた箱を開けてみたら、中身がすっかり壊れていた。",
+      "渋滞のせいで、会議の中身に遅れて到着してしまった。",
+      "この道の中身をまっすぐ進むと、駅の前に出ますよ。",
+      "部屋の中身が暑かったので、窓を開けて風を入れた。"
+    ],
+    "explanation": "「中身」＝容器或包裝裡面所裝的東西。正解句打開寄到的箱子，發現裡頭的東西全壞了，搭配「箱を開けたら〜が壊れて」最自然，唯一成立。干擾一「会議の」遲到要表達抵達晚了應用「会議に遅れて」，會議沒有「中身（內容物）」可遲到；干擾二「この道を」沿著路直走應用「道をまっすぐ」，路沒有「中身」；干擾三「部屋が暑い」房間裡面熱要用「部屋の中（なか）」，「中身」指裝入物而非空間內部。三個干擾皆不成立，故唯正解自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-hikiukeru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to take on, to take over (a responsibility, job, or task)",
+    "sentence": "次の文のうち、「引き受ける」の使い方が最も適切なものはどれか。",
+    "english": "He took on, all by himself, the troublesome job nobody wanted to do.",
+    "answers": [
+      "誰もやりたがらない面倒な仕事を、彼が一人で引き受けてくれた。"
+    ],
+    "options": [
+      "誰もやりたがらない面倒な仕事を、彼が一人で引き受けてくれた。",
+      "電車が遅れたので、彼は約束の時間に間に合わずに引き受けた。",
+      "古くなった機械が動かなくなり、ついに引き受けてしまった。",
+      "彼女は窓を開けて、部屋の空気を新しいものに引き受けた。"
+    ],
+    "explanation": "正解是「引き受ける（承擔／接下責任、工作）」。句意為「沒人想做的麻煩工作，他一人接了下來」，承擔工作的用法完全成立。干擾一「電車誤點趕不上約定時間」應用「遅れる／間に合わない」，「引き受けた」在此語意不通；干擾二「機器壞掉終於……」應用「壊れる／動かなくなる」，承擔不能描述機器故障；干擾三「把房間空氣換新」應用「入れ替える」，「引き受ける」不能表示更換。三者皆語意不成立，唯有第一句自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-omoikomu",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to be convinced (without checking), to assume firmly, to be mistakenly sure",
+    "sentence": "次の文のうち、「思い込む」の使い方が最も適切なものはどれか。",
+    "english": "He was convinced the exam was tomorrow and ended up getting the date wrong.",
+    "answers": [
+      "彼は試験が明日だと思い込んでいて、日にちを間違えてしまった。"
+    ],
+    "options": [
+      "彼は試験が明日だと思い込んでいて、日にちを間違えてしまった。",
+      "毎晩寝る前に、その日にあったことを日記に思い込んでいる。",
+      "難しい問題だったが、よく思い込んでから答えを出した。",
+      "彼は将来のことを真剣に思い込んで、進路を決めた。"
+    ],
+    "explanation": "正解是「思い込む（不加確認地深信、誤以為）」。句意為「他一口咬定考試是明天，結果記錯日子」，誤信導致出錯的用法成立。干擾一「把當天的事寫進日記」應用「書き込む／記録する」，「思い込む」不能表示寫入；干擾二「仔細思考後再作答」應用「考える／よく考えてから」，「思い込む」帶有主觀誤信之意、與冷靜思考相反；干擾三「認真考慮未來決定出路」應用「考える／思案する」，此處需要審慎權衡而非片面深信。三個干擾語意明確不對，僅第一句自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-kigasumu",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to feel satisfied, to be content, to be at ease (only after doing something to a degree one accepts)",
+    "sentence": "次の文のうち、「気が済む」の使い方が最も適切なものはどれか。",
+    "english": "He's the type who can't rest easy unless he checks everything through to the last step himself.",
+    "answers": [
+      "彼は自分で最後まで確認しないと気が済まない性格だ。"
+    ],
+    "options": [
+      "彼は自分で最後まで確認しないと気が済まない性格だ。",
+      "天気がいい日は外を散歩したいと気が済むものだ。",
+      "難しそうな仕事だが、やってみようと気が済んできた。",
+      "長い会議が終わって、ようやく緊張が気が済んだ。"
+    ],
+    "explanation": "正解是「気が済む（做到自己能接受的程度才安心、罷休）」。句意為「他不親自確認到最後就無法罷休的個性」，描述非做到滿意不肯停手，用法完全成立。干擾一「天氣好就想出去散步」表心情上想做某事，應用「気が向く（一時興起想做）」，「気が済む」無法表示興致，不成立。干擾二「看似難的工作，漸漸湧起想試試的念頭」應用「気が進む／やる気が出る」，「気が済む」不能表示意願上升，不成立。干擾三「長會結束終於……」要表示緊張鬆懈，應用「気が緩む／緊張がほぐれる」，「緊張が気が済む」搭配不通，不成立。三個干擾語意明確不對，僅第一句自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-uchikesu",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to deny, to flatly refute; to dispel (a rumor, an unease, a stray thought)",
+    "sentence": "次の文のうち、「打ち消す」の使い方が最も適切なものはどれか。",
+    "english": "There's a rumor going around that he's going to quit, and he comes forward to firmly deny it.",
+    "answers": [
+      "彼は退職するといううわさをきっぱりと打ち消した。"
+    ],
+    "options": [
+      "彼は退職するといううわさをきっぱりと打ち消した。",
+      "悩んだ末に、彼は本当の気持ちを友人に打ち消した。",
+      "来週の予定について、二人で細かく打ち消した。",
+      "間違って予約してしまったので、急いで打ち消した。"
+    ],
+    "explanation": "正解是「打ち消す（否認、極力否定；消除謠言、念頭）」。句意為「他斬釘截鐵地否認了要辭職的傳聞」，否定流言的用法完全成立。干擾一「煩惱許久後把真心話告訴朋友」是吐露心聲，應用「打ち明ける（坦白傾訴）」，「打ち消す」反而是否定、抹去，與說出真心話矛盾，不成立。干擾二「兩人就下週行程仔細……」是事前商量，應用「打ち合わせる（事前商議）」，「打ち消す」不能表示討論，不成立。干擾三「訂錯了趕緊……」要表示取消預約，應用「取り消す（取消）」，「打ち消す」用於否定言論而非撤銷手續，不成立。三個干擾語意明確不對，僅第一句自然。"
+  },
+  {
+    "id": "exam-usage:n2-usage-akogareru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to yearn for, to long for, to admire",
+    "sentence": "次の文のうち、「憧れる」の使い方が最も適切なものはどれか。",
+    "english": "I had always admired her—someone who could be so natural and unaffected.",
+    "answers": [
+      "あんなふうに自然体でいられる彼女に、私はずっと憧れていた。"
+    ],
+    "options": [
+      "あんなふうに自然体でいられる彼女に、私はずっと憧れていた。",
+      "テストの点数が彼女より低かったので、私は彼女に憧れて落ち込んだ。",
+      "彼女の連絡先を聞きたかったが、勇気が出なくて憧れてしまった。",
+      "雨に憧れて、洗濯物がすっかり濡れてしまった。"
+    ],
+    "explanation": "正解是「あんなふうに自然体でいられる彼女に、私はずっと憧れていた」。「憧れる」表示對理想中的人或姿態強烈地心生嚮往，以助詞「に」承接對象，此句用法最自然。選項2是分數比不上對方而自卑消沉的語境，與「憧れる」表達的正面嚮往方向相反，不自然。選項3是該用「ためらう／ひるむ」的場面，「憧れる」沒有對行動猶豫退縮之意，錯誤。選項4把它用在無生命的自然現象上，而且與「濡れる」的結果也接不起來，語意不通。因此用法正確的只有選項1。"
+  },
+  {
+    "id": "exam-usage:n2-usage-tamerau",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "to hesitate, to waver, to be hesitant",
+    "sentence": "次の文のうち、「ためらう」の使い方が最も適切なものはどれか。",
+    "english": "Just as I was about to press send, the thought of being disliked made me hesitate.",
+    "answers": [
+      "送信ボタンを押そうとして、嫌われたらと思うとためらってしまった。"
+    ],
+    "options": [
+      "送信ボタンを押そうとして、嫌われたらと思うとためらってしまった。",
+      "彼女のひと言で気持ちが軽くなり、心からためらうことができた。",
+      "約束の時間に間に合うよう、駅まで全力でためらった。",
+      "部屋がとても暑かったので、窓を大きくためらった。"
+    ],
+    "explanation": "正解是「送信ボタンを押そうとして、嫌われたらと思うとためらってしまった」。「ためらう」表示因迷惘而遲遲無法踏出行動的心理，此句因不安而下不了決心，用法最自然。選項2是心情變輕鬆、轉為積極的語境，與表示遲疑的「ためらう」方向相反，不自然。選項3是該用「走る／急ぐ」的移動場面，「ためらう」不能表示全力趕路，錯誤。選項4該用「開ける」，「ためらう」無法以窗戶為對象，語意不通。因此用法自然的只有選項1。"
+  },
+  {
+    "id": "exam-usage:n2-usage-kuseninaru",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "讓人上癮、欲罷不能",
+    "sentence": "次の 文の うち、「クセになる」の 使い方が 最も 適切なものは どれか。",
+    "english": "「クセになる」形容味道或體驗好到讓人想一再重複。",
+    "answers": [
+      "この 激辛スナックは 刺激が 強いのに クセになって、手が 止まらない。"
+    ],
+    "options": [
+      "この 激辛スナックは 刺激が 強いのに クセになって、手が 止まらない。",
+      "毎日 カレーばかりで、いいかげん クセになった。",
+      "料理中に 指を 切って、クセになった。",
+      "医者の 助けで、爪を かむのが やっと クセになった。"
+    ],
+    "explanation": "「クセになる」＝ 味道或體驗太吸引人，讓人忍不住想一再重複（正解是「激辛スナック」的刺激讓人「手が 止まらない」）。同一道菜吃到受夠要用「飽きる」；切到手的當下要用「怪我をする」；靠協助戒掉舊有壞習慣要用「直す」或「やめられる」。陷阱＝把「クセになる」誤套到與『上癮』方向相反的膩、受傷、戒除場景。另注意「クセになる」雖能形容「捻挫」「脱臼」這類舊傷『反覆發作』，但一次性的切傷不會反覆，故仍屬誤用。"
+  },
+  {
+    "id": "exam-usage:n2-usage-panchi",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "夠勁、有衝擊感",
+    "sentence": "次の 文の うち、「パンチがある」の 使い方が 最も 適切なものは どれか。",
+    "english": "「パンチがある」形容味道或印象強烈、有震撼力。",
+    "answers": [
+      "にんにくを たっぷり 使った この 料理は パンチがあって おいしい。"
+    ],
+    "options": [
+      "にんにくを たっぷり 使った この 料理は パンチがあって おいしい。",
+      "今日は 宿題が 多くて、パンチがある。",
+      "この 箱は 重くて、パンチがある。",
+      "重い 荷物を 軽々 持ち上げる 彼は パンチがある。"
+    ],
+    "explanation": "「パンチがある」＝ 味道或印象強烈、有衝擊力（正解是大量使用「にんにく」的重口味料理）。「宿題が 多い」（作業多）、「箱が 重い」（箱子重）、「荷物を 持ち上げる 力」（單純體力）都不是「パンチがある」形容的對象——它講的是味覺或印象上的強烈感，不是數量、重量或力氣。"
+  },
+  {
+    "id": "exam-usage:n2-usage-umami",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "鮮味、鮮美滋味",
+    "sentence": "次の 文の うち、「うま味」の 使い方が 最も 適切なものは どれか。",
+    "english": "「うま味」指高湯或食材本身散發的鮮美風味。",
+    "answers": [
+      "きのこの だしが、この スープに 深い うま味を 加えている。"
+    ],
+    "options": [
+      "きのこの だしが、この スープに 深い うま味を 加えている。",
+      "彼は 料理の うま味が あって、新しい 店を 任された。",
+      "熟した 桃は 砂糖のような うま味が 強い。",
+      "先月の 売り上げの うま味は 百万円だった。"
+    ],
+    "explanation": "「うま味」＝ 高湯或食材（「だし」「きのこ」「肉」）帶出的鮮美滋味（第五種味覺）。廚藝高超要用「腕がある」；甜味要用「甘み」；生意賺到的錢要用「利益」。陷阱＝與同音的「うまい（＝上手）」和比喻的「うまみ（＝利益）」混淆，本題鎖定味覺，故只有「うま味」成立。"
+  },
+  {
+    "id": "exam-usage:n2-usage-noukou",
+    "category": "exam-usage",
+    "level": "N2",
+    "pattern": "詞彙用法",
+    "meaning": "濃郁、濃醇",
+    "sentence": "次の 文の うち、「濃厚」の 使い方が 最も 適切なものは どれか。",
+    "english": "「濃厚」形容味道、香氣或內容濃郁深厚。",
+    "answers": [
+      "この チーズケーキは 濃厚な 味わいで 大人気だ。"
+    ],
+    "options": [
+      "この チーズケーキは 濃厚な 味わいで 大人気だ。",
+      "彼女は まゆげが 濃厚で、顔立ちが はっきり している。",
+      "冬用の コートは 生地が 濃厚で 暖かい。",
+      "来週は 会議や 出張の 予定が 濃厚で、休む 暇も ない。"
+    ],
+    "explanation": "「濃厚」＝ 味道、香氣或內容濃郁深厚（如「チーズ」「だし」的醇厚）。眉毛或顏色的深淺要用「濃い」；布料的厚度要用「厚い」；行程排得滿要用「詰まっている」。陷阱＝「濃厚」與同樣含『濃』『厚』字的「濃い」「厚い」形近，但適用對象不同。"
+  },
+  {
+    "id": "exam-usage:n3-usage-tsutaeru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to convey, to pass on a message",
+    "sentence": "次の文のうち、「伝える」の使い方が最も適切なものはどれか。",
+    "english": "Please let everyone know that the meeting has been postponed.",
+    "answers": [
+      "会議が延期になったと、みんなに伝えてください。"
+    ],
+    "options": [
+      "会議が延期になったと、みんなに伝えてください。",
+      "風邪を弟に伝えないように、マスクをした。",
+      "仲間にボールを伝えて、ゴールを決めた。",
+      "この病気は親から子へ伝えることがある。"
+    ],
+    "explanation": "「伝える」＝把話語、訊息傳達給人，本句「請向大家轉達會議延期」最自然。把感冒傳染給人用「うつす」；把球傳給隊友用「パスする／渡す」；疾病經由血緣遺傳用「遺伝する」。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-tsukareru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to be tired, to be worn out",
+    "sentence": "次の文のうち、「疲れる」の使い方が最も適切なものはどれか。",
+    "english": "Because I walked all day, my legs are very tired.",
+    "answers": [
+      "一日中歩いたので、足がとても疲れた。"
+    ],
+    "options": [
+      "一日中歩いたので、足がとても疲れた。",
+      "電池が疲れて、時計が止まってしまった。",
+      "夏は食べ物がすぐに疲れるので注意が必要だ。",
+      "水をやらなかったので、花が疲れてしまった。"
+    ],
+    "explanation": "「疲れる」＝（人或身體部位）因勞動而感到勞累，本句「走了一整天，腳很累」最自然。電池沒電用「なくなる／切れる」；食物變質用「腐る」；花枯萎用「枯れる」。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-tarinai",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "insufficient, not enough",
+    "sentence": "次の文のうち、「足りない」の使い方が最も適切なものはどれか。",
+    "english": "Because there aren't enough hands, we decided to call in one more person.",
+    "answers": [
+      "人手が足りないので、もう一人呼ぶことにした。"
+    ],
+    "options": [
+      "人手が足りないので、もう一人呼ぶことにした。",
+      "弟はクラスでいちばん背が足りない。",
+      "勉強しなかったので、試験に足りてしまった。",
+      "急いだのに、電車に足りなくて遅刻した。"
+    ],
+    "explanation": "「足りない」＝數量、程度不夠，本句「人手不夠，所以決定再找一個人」最自然。個子矮用「（背が）低い」；考試不及格用「落ちる」；沒趕上電車用「間に合わない」。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-kuraberu",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to compare, to contrast",
+    "sentence": "次の文のうち、「比べる」の使い方が最も適切なものはどれか。",
+    "english": "After comparing the prices at the two stores, I decided which one to buy from.",
+    "answers": [
+      "二つの店の値段を比べてから、買う店を決めた。"
+    ],
+    "options": [
+      "二つの店の値段を比べてから、買う店を決めた。",
+      "駅のホームに、たくさんの人が比べて立っていた。",
+      "発表のために、図書館で資料を比べておいた。",
+      "本を大きさの順に、棚に比べてください。"
+    ],
+    "explanation": "「比べる」＝把兩者對照看出差別，本句「比較兩家店的價格後再決定」最自然。並排站立用「並ぶ」；收集資料用「集める」；按順序排放用「並べる」。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-todoku",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "(of an object) to arrive, to be delivered",
+    "sentence": "次の文のうち、「届く」の使い方が最も適切なものはどれか。",
+    "english": "The book I ordered yesterday already arrived today.",
+    "answers": [
+      "昨日注文した本が、今日もう届いた。"
+    ],
+    "options": [
+      "昨日注文した本が、今日もう届いた。",
+      "急いで走って、なんとか電車に届いた。",
+      "私は約束より早く駅に届いた。",
+      "棚の上の箱に手を届いて、取ろうとした。"
+    ],
+    "explanation": "「届く」＝（寄送的物品）送達、寄到，本句「昨天訂的書今天就寄到了」最自然。趕上電車用「間に合う」；（人）抵達某處用「着く」（届く 用於物品，不用於人到達）；伸手搆到用「手が届く」（自動詞，不可說「手を届く」）。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-boshuu",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to recruit, to solicit (openly seeking people or submissions)",
+    "sentence": "次の文のうち、「募集」の使い方が最も適切なものはどれか。",
+    "english": "This shop is currently recruiting part-time staff.",
+    "answers": [
+      "この店では今、アルバイトのスタッフを募集しています。"
+    ],
+    "options": [
+      "この店では今、アルバイトのスタッフを募集しています。",
+      "駅前で配られていたチラシを募集して、かばんに入れた。",
+      "彼は来月、新しい会社に募集することになっている。",
+      "母にお願いして、旅行のお金を少し募集してもらった。"
+    ],
+    "explanation": "正解句意為「這家店現在正在徵求兼職員工」，對外公開徵求人員，正是「募集」的典型用法。干擾一「拿了傳單放進包包」應改用「拾う／もらう」，撿拾／拿取個別物品不是募集。干擾二「下個月要進新公司」是自己求職入職，應改用「就職する／入る」，主語是被招募的一方而非招募者，方向相反。干擾三「拜託媽媽要點旅費」是向個人索討金錢，應改用「もらう／借りる」，募集是向不特定多數公開徵集，對象與規模不符。陷阱類型為對象/方向混淆與規模誤用。"
+  },
+  {
+    "id": "exam-usage:n3-usage-oboeru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to memorize, to remember, to learn (to hold knowledge or a skill in mind)",
+    "sentence": "次の文のうち、「覚える」の使い方が最も適切なものはどれか。",
+    "english": "For tomorrow's test, I have to memorize fifty new words.",
+    "answers": [
+      "明日のテストのために、新しい単語を五十個覚えなければならない。"
+    ],
+    "options": [
+      "明日のテストのために、新しい単語を五十個覚えなければならない。",
+      "冷めたスープを電子レンジで覚えて、温かくした。",
+      "部屋がとても暗かったので、電気を覚えて明るくした。",
+      "友だちとの約束の時間を、手帳に覚えておいた。"
+    ],
+    "explanation": "正解句意為「為了明天的考試，得記住五十個新單字」，把新詞記進腦中，正是「覚える」的典型用法。干擾一「把冷掉的湯放進微波爐加熱」應改用「温める」，加熱食物不是記憶。干擾二「房間太暗就把燈打開」應改用「つける」，開燈不能用「覚える」。干擾三「把約定時間記在手帳上」是寫在紙上而非記在腦中，應改用「書く／メモする」；「覚えておく」是記在腦裡，與寫進手帳矛盾。陷阱類型為「腦中記憶」與「書面記錄／其他動作」的混淆。"
+  },
+  {
+    "id": "exam-usage:n3-usage-tsuzukeru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to continue, to keep doing something (to carry on without interruption)",
+    "sentence": "次の文のうち、「続ける」の使い方が最も適切なものはどれか。",
+    "english": "For my health, I've been jogging thirty minutes every day, and I've kept it up for a whole five years.",
+    "answers": [
+      "健康のために、毎日三十分のジョギングを五年間も続けている。"
+    ],
+    "options": [
+      "健康のために、毎日三十分のジョギングを五年間も続けている。",
+      "雨が強くなったので、開いていた窓をすぐに続けた。",
+      "仕事が全部終わったので、パソコンの電源を続けた。",
+      "授業が終わったので、教室の電気を続けて帰った。"
+    ],
+    "explanation": "正解句意為「為了健康，每天慢跑三十分鐘，已持續了五年」，不間斷地長期進行同一件事，正是「続ける」的核心用法。干擾一「雨變大趕緊把窗戶關上」應改用「閉める」，關窗是中止開著的狀態，與「持續」相反。干擾二「工作做完了就把電腦電源關掉」應改用「切る」，關電源是停止而非繼續。干擾三「下課了把教室的電燈『続けて』回家」應改用「消す」，關燈是中止亮著的狀態、而非繼續，與「続ける」語意相反。陷阱類型為以「停止／關閉」類動詞當干擾，用反義鎖死方向。"
+  },
+  {
+    "id": "exam-usage:n3-usage-akeru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "(of night, year, season, etc.) to end, to pass, to dawn",
+    "sentence": "次の文のうち、「明ける」の使い方が最も適切なものはどれか。",
+    "english": "The long rainy season has finally ended, and I can see the blue sky again.",
+    "answers": [
+      "長い梅雨がやっと明けて、青い空が見えるようになった。"
+    ],
+    "options": [
+      "長い梅雨がやっと明けて、青い空が見えるようになった。",
+      "部屋が暗かったので、電気をつけて明けた。",
+      "重い荷物を持って、階段を一段ずつ明けて行った。",
+      "難しい問題だったが、辞書で調べて明けた。"
+    ],
+    "explanation": "正解：「梅雨が明ける」是「明ける」的典型搭配，指梅雨季結束、放晴，自動詞用法自然成立。干擾一「電気をつけて明けた」：開燈讓房間變亮應用「明るくなった／明るくした」，「明ける」不指空間變亮，搭配不成立。干擾二「階段を…明けて行った」：上樓梯應用「上がる／上って」，「明ける」與移動無關，語意不通。干擾三「調べて明けた」：解開問題應用「解けた／分かった」，「明ける」不表示問題解決，明顯不對。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-omoikiru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to make up one's mind, to work up the courage, decisively",
+    "sentence": "次の文のうち、「思い切って」の使い方が最も適切なものはどれか。",
+    "english": "I had been hesitating for a long time, but I worked up the courage and told my teacher how I really felt.",
+    "answers": [
+      "ずっと迷っていたが、思い切って先生に本当の気持ちを話した。"
+    ],
+    "options": [
+      "ずっと迷っていたが、思い切って先生に本当の気持ちを話した。",
+      "今日は疲れたので、思い切って早く寝るのが普通だ。",
+      "雨が降りそうだから、思い切って傘を持って行くべきだ。",
+      "毎朝同じ時間に、思い切って電車に乗っている。"
+    ],
+    "explanation": "正解：「ずっと迷っていたが、思い切って…話した」前有「迷っていた」鋪墊猶豫，後接果斷行動，正是「思い切って」鼓起勇氣的核心用法。干擾一「思い切って早く寝るのが普通だ」：早睡是日常選擇、非需下決心之事，且「普通だ」與果斷語氣矛盾，不成立。干擾二「思い切って傘を持って行くべきだ」：帶傘是合理的小判斷應用「念のため」，談不上需要鼓起勇氣，搭配不對。干擾三「毎朝…思い切って電車に乗っている」：每天通勤是習慣動作，與下定決心的語意完全不合。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-yakunitatsu",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "useful, handy, helpful",
+    "sentence": "次の文のうち、「役に立つ」の使い方が最も適切なものはどれか。",
+    "english": "This dictionary has many example sentences, so it's very helpful for studying a foreign language.",
+    "answers": [
+      "この辞書は例文が多いので、外国語の勉強にとても役に立つ。"
+    ],
+    "options": [
+      "この辞書は例文が多いので、外国語の勉強にとても役に立つ。",
+      "朝寝坊してしまい、約束の時間に役に立たなかった。",
+      "山の上に登ると、遠くの町の景色がよく役に立った。",
+      "弟は今日からこの学校に役に立つことになった。"
+    ],
+    "explanation": "正解句「この辞書は…外国語の勉強にとても役に立つ」＝這本字典對學外語很有用，『工具/知識＋に役に立つ』是標準搭配。干擾一「約束の時間に役に立たなかった」想表達『沒趕上時間』，應用「間に合わなかった」，趕時間不用役に立つ。干擾二「景色がよく役に立った」想說『景色看得很清楚』，應用「見えた」，景色不會『派上用場』。干擾三「学校に役に立つことになった」想說『開始上這所學校』，應用「通う」，「役に立つ」不能表示就讀，搭配不成立。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-heiki",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "unbothered, indifferent, fine, no problem",
+    "sentence": "次の文のうち、「平気」の使い方が最も適切なものはどれか。",
+    "english": "No matter what the people around him say, he always keeps a calm, unbothered look.",
+    "answers": [
+      "彼は周りの人に何を言われても、いつも平気な顔をしている。"
+    ],
+    "options": [
+      "彼は周りの人に何を言われても、いつも平気な顔をしている。",
+      "この問題はとても難しくて、私一人ではもう平気だ。",
+      "天気予報によると、明日は一日中平気な天気になるそうだ。",
+      "大好きな歌手に会えたので、今日はとても平気な気持ちだ。"
+    ],
+    "explanation": "正解句「何を言われても…平気な顔をしている」＝不管別人說什麼都一副無所謂的樣子，『平気な顔』是固定說法，表不受影響。干擾一「難しくて…もう平気だ」想表達『太難我做不到』，方向相反，應用「無理だ／解けない」。干擾二「平気な天気」不成立，天氣好應說「いい天気／穏やかな天気」。干擾三「平気な気持ち」與『見到喜歡的歌手』的喜悅不合，應用「うれしい気持ち」。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-mettani",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "rarely, hardly ever (followed by a negative)",
+    "sentence": "次の文のうち、「めったに」の使い方が最も適切なものはどれか。",
+    "english": "My older brother is very quiet and rarely talks about himself.",
+    "answers": [
+      "兄はとても無口で、自分のことをめったに話さない。"
+    ],
+    "options": [
+      "兄はとても無口で、自分のことをめったに話さない。",
+      "急いでいたのに財布を忘れて、結局めったに買い物ができなかった。",
+      "山の上は空気がきれいなので、夜は星がめったに見えなかった。",
+      "今日は朝からひどい雨で、一日中めったに外に出られなかった。"
+    ],
+    "explanation": "正解句「自分のことをめったに話さない」＝幾乎不談自己的事，『めったに＋否定』表平時很少發生，符合無口（沉默）的習慣描述。干擾一寫的是當天忘了錢包這個一次性事件，『幾乎不能買東西』不通，應用「結局／とうとう買い物ができなかった」。干擾二空氣乾淨理應『星星看得清楚』，用『幾乎看不到』與きれい矛盾，應用「よく見えた」。干擾三是某一天大雨整天出不了門的單一情況，不是『偶爾才會』，應用「ほとんど／まったく外に出られなかった」。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-hattatsu",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to develop, to advance (technology, ability, society, etc. becoming more advanced)",
+    "sentence": "次の文のうち、「発達」の使い方が最も適切なものはどれか。",
+    "english": "In recent years medical technology has advanced greatly, and more diseases can now be cured.",
+    "answers": [
+      "近年は医療の技術が大きく発達して、治せる病気が増えた。"
+    ],
+    "options": [
+      "近年は医療の技術が大きく発達して、治せる病気が増えた。",
+      "うちの子どもは毎日少しずつ背が発達していて、もうすぐ私を超えそうだ。",
+      "駅の前に新しいビルが発達したので、町がにぎやかになった。",
+      "毎日練習を続けたので、日本語の会話がだいぶ発達した。"
+    ],
+    "explanation": "正解句「医療の技術が大きく発達して」＝醫療技術大幅進步，『技術＋発達』是標準搭配，指領域整體的進步。干擾一講身高變化，應用「伸びて」，身高不用発達。干擾二講蓋好新大樓，建築物落成應用「建った」，建物不用発達。干擾三講個人語言能力進步，應用「上達した」，個人技能的精進用上達而非発達。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-choushi",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "the condition or state (of one's body or a machine)",
+    "sentence": "次の文のうち、「調子」の使い方が最も適切なものはどれか。",
+    "english": "Lately my body hasn't been feeling well, so I went to the hospital to get it checked.",
+    "answers": [
+      "最近、体の調子が悪いので、病院で診てもらった。"
+    ],
+    "options": [
+      "最近、体の調子が悪いので、病院で診てもらった。",
+      "駅までの調子が分からなくて、人に道をたずねた。",
+      "今日は風が強くて、外の調子がとても寒い。",
+      "この本の調子はむずかしくて、最後まで読めなかった。"
+    ],
+    "explanation": "「調子」＝身體或機器運作的狀態、情況。正解「体の調子が悪い」＝身體狀況不好，是最典型的搭配，與「病院で診てもらった」語境完全相配。干擾「駅までの調子が分からない」要表達不知道路，應用「道」或「行き方」，「調子」不指路線；「外の調子が寒い」要表達天氣寒冷，應用「天気」，「調子」不形容氣溫；「この本の調子はむずかしい」要表達內容難，應用「内容」，書本本身不用「調子」形容難易。三個干擾接續都通，但搭配明確不對，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-yoyuu",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "leeway, spare room, room to spare (in time, money, or mind)",
+    "sentence": "次の文のうち、「余裕」の使い方が最も適切なものはどれか。",
+    "english": "There's still a full hour to spare before departure, so there's no need to rush.",
+    "answers": [
+      "出発まで一時間も余裕があるので、急がなくても大丈夫だ。"
+    ],
+    "options": [
+      "出発まで一時間も余裕があるので、急がなくても大丈夫だ。",
+      "この料理は塩を入れすぎて、味が余裕になってしまった。",
+      "兄は背が高くて、弟より頭一つ分も余裕がある。",
+      "雨がやんだので、空が明るく余裕になってきた。"
+    ],
+    "explanation": "「余裕」＝時間、金錢或心情上的從容、空閒、餘地。正解「一時間も余裕がある」＝還有一小時的寬裕時間，與「急がなくても大丈夫」相配。干擾「味が余裕になってしまった」要表達味道變濃／變鹹，應用「濃い」或「しょっぱい」，「余裕」不形容味道；「弟より頭一つ分も余裕がある」要表達身高差距，應用「差」，「余裕」不指身高差；「空が明るく余裕になってきた」要表達天空轉晴，應用「晴れて」，「余裕」不形容天氣。三個干擾句語法雖通順，但搭配明確不對，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-monotarinai",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "feeling unsatisfied; something is missing",
+    "sentence": "次の文のうち、「物足りない」の使い方が最も適切なものはどれか。",
+    "english": "This restaurant's lunch portions are small, so it leaves you feeling a bit unsatisfied.",
+    "answers": [
+      "この店のランチは量が少なくて、少し物足りない。"
+    ],
+    "options": [
+      "この店のランチは量が少なくて、少し物足りない。",
+      "財布を家に忘れたので、買い物のお金が物足りない。",
+      "棚が高すぎて、手が物足りなくて本が取れない。",
+      "電車が事故で止まり、会議に物足りなくて遅刻した。"
+    ],
+    "explanation": "「物足りない」＝雖然沒有具體缺什麼，但總覺得不夠滿足、美中不足。正解「量が少なくて、少し物足りない」＝分量少而覺得不夠滿足，是最典型的用法。干擾「お金が物足りない」要表達錢數不夠，應用「足りない」，缺具體數量用「足りない」而非「物足りない」；「手が物足りなくて」要表達搆不到，應用「届かなくて」，「物足りない」不指距離不及；「会議に物足りなくて遅刻した」要表達趕不上，應用「間に合わなくて」，「物足りない」不表示來不及。三個干擾接續都通，但搭配明確不對，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-afureru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to overflow; to be full of",
+    "sentence": "次の文のうち、「あふれる」の使い方が最も適切なものはどれか。",
+    "english": "Because the water was left running, it overflowed from the sink.",
+    "answers": [
+      "水を出しっぱなしにしたので、水が洗面台からあふれてしまった。"
+    ],
+    "options": [
+      "水を出しっぱなしにしたので、水が洗面台からあふれてしまった。",
+      "電池が切れたので、時計があふれて動かなくなった。",
+      "風が強くて、机の上の書類が床にあふれて散らばった。",
+      "暗い道で石につまずいて、前にあふれて転んでしまった。"
+    ],
+    "explanation": "「あふれる」＝液體等裝不下而從容器中溢出（也引申為充滿）。正解「水が洗面台からあふれてしまった」＝水從洗手台溢出，是最典型的用法。干擾「時計があふれて動かなくなった」要表達電池沒電而停，應用「止まって」，「あふれる」不表示停止；「書類が床にあふれて散らばった」要表達被吹落，應用「落ちて」，紙張被風吹掉不是「溢出」；「前にあふれて転んでしまった」要表達身體往前傾倒，應用「のめって」或「倒れて」，「あふれる」不形容人跌倒。三個干擾接續都通，但搭配明確不對，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-chuumon",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to order (food or goods); to place an order (requesting an item or dish from a shop)",
+    "sentence": "次の文のうち、「注文」の使い方が最も適切なものはどれか。",
+    "english": "At the restaurant, I ordered curry.",
+    "answers": [
+      "レストランで、私はカレーを注文した。"
+    ],
+    "options": [
+      "レストランで、私はカレーを注文した。",
+      "朝起きてから、私は顔を注文した。",
+      "公園で、私は静かに本を注文した。",
+      "公園で、子どもたちが元気に注文している。"
+    ],
+    "explanation": "正解「レストランで、私はカレーを注文した」：在餐廳向店家要求咖哩，正是「注文（點餐／訂購）」的標準用法。干擾1「顔を注文した」：早上起床洗臉應用「洗う」，向誰要求「臉」語意完全不通。干擾2「公園で、私は静かに本を注文した」：在公園靜靜地是看書「読む」，並非向店家訂購，搭配「静かに」也不對。干擾3「子どもたちが注文している」：在公園小孩活力地玩耍應用「遊ぶ」，沒有任何訂購對象，語意不成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-watasu",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to hand over, to pass (to transfer something from your own hand into another's)",
+    "sentence": "次の文のうち、「渡す」の使い方が最も適切なものはどれか。",
+    "english": "I handed the documents to my colleague.",
+    "answers": [
+      "同僚に、私は書類を渡した。"
+    ],
+    "options": [
+      "同僚に、私は書類を渡した。",
+      "電車の中で、私は時間を渡した。",
+      "暑かったので、私は窓を渡した。",
+      "試験のために、私は単語を渡した。"
+    ],
+    "explanation": "正解「同僚に、私は書類を渡した」：把文件交到同事手裡，正是「渡す（交給）」的核心用法，有具體物品與接收對象。干擾1「時間を渡した」：時間不是能交到別人手上的東西，「時間を渡す」語意不通。干擾2「窓を渡した」：天熱應「窓を開ける（開窗）」，把窗戶「交給誰」語意不通。干擾3「単語を渡した」：為考試而記單字應用「覚える」，沒有交付對象，「渡す」不成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-makaseru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to entrust, to leave to (to hand over an entire task or matter for someone else to handle)",
+    "sentence": "次の文のうち、「任せる」の使い方が最も適切なものはどれか。",
+    "english": "I decided to leave this job to my junior colleague.",
+    "answers": [
+      "この仕事は、後輩に任せることにした。"
+    ],
+    "options": [
+      "この仕事は、後輩に任せることにした。",
+      "暗い道で、私は足元に任せて歩いた。",
+      "風邪をひいたので、薬を任せて寝た。",
+      "電車に乗り遅れて、私は次の電車を任せた。"
+    ],
+    "explanation": "正解「この仕事は、後輩に任せることにした」：把工作整件交給後輩負責，正是「任せる（託付）」的典型用法。干擾1「足元に任せて」：黑暗的路上要「注意（気をつける）」腳下，把腳下「託付」給某人語意不成立。干擾2「薬を任せて寝た」：感冒應「薬を飲む（吃藥）」，藥不是交給別人負責的對象。干擾3「次の電車を任せた」：錯過電車後是「次の電車を待つ（等下一班）」，電車不是可以託付給別人負責的事，「任せる」不通。"
+  },
+  {
+    "id": "exam-usage:n3-usage-awateru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to panic, to be flustered (to grow anxious and lose composure over something unexpected)",
+    "sentence": "次の文のうち、「慌てる」の使い方が最も適切なものはどれか。",
+    "english": "I overslept and rushed out of the house in a panic.",
+    "answers": [
+      "寝坊して、私は慌てて家を出た。"
+    ],
+    "options": [
+      "寝坊して、私は慌てて家を出た。",
+      "天気がよくて、私は慌てて散歩した。",
+      "おなかがすいて、私は慌てて昼寝した。",
+      "宿題が終わって、私は慌てて休んだ。"
+    ],
+    "explanation": "正解「寝坊して、私は慌てて家を出た」：睡過頭這個突發狀況使人心急、慌張出門，正是「慌てる（驚慌失措）」的用法。干擾1「天気がよくて慌てて散歩した」：天氣好心情應是悠閒，沒有令人慌張的事，前後語意矛盾，宜用「のんびり」。干擾2「おなかがすいて慌てて昼寝した」：肚子餓應「食べる」，餓了去午睡本身不通，也無慌張的理由。干擾3「宿題が終わって慌てて休んだ」：作業做完是輕鬆下來，應「ゆっくり休んだ」，不該慌張。"
+  },
+  {
+    "id": "exam-usage:n3-usage-enki",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to push a scheduled date back to a later day",
+    "sentence": "次の文のうち、「延期」の使い方が最も適切なものはどれか。",
+    "english": "Because a typhoon is approaching, the sports day was postponed to next Saturday.",
+    "answers": [
+      "台風が近づいているため、運動会は来週の土曜日に延期になった。"
+    ],
+    "options": [
+      "台風が近づいているため、運動会は来週の土曜日に延期になった。",
+      "試合が同点のまま終わったので、時間を延期してもう一度戦った。",
+      "今朝は寝坊してしまい、会社に延期してしまった。",
+      "体に悪いと分かったので、たばこを延期することにした。"
+    ],
+    "explanation": "正解句「運動会が台風で来週の土曜日に延期になった」＝把預定的活動改到別的日子，正是「延期」的用法。第二句「同分後再延長比賽時間」應用「延長」（延長同一場的時間），不是把日子挪到改天；第三句「睡過頭，到公司遲到」應用「遅刻」，「延期」不能用在個人晚到；第四句「因為對身體不好而戒菸」應用「やめた／諦めた」（戒掉習慣），與把日期往後挪無關。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-chirakaru",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "things left lying around; in a mess",
+    "sentence": "次の文のうち、「散らかる」の使い方が最も適切なものはどれか。",
+    "english": "After the children played, toys are scattered all over the room.",
+    "answers": [
+      "子どもが遊んだあとで、部屋中におもちゃが散らかっている。"
+    ],
+    "options": [
+      "子どもが遊んだあとで、部屋中におもちゃが散らかっている。",
+      "雨の日に外で遊んだので、靴が泥で散らかってしまった。",
+      "古いいすに乱暴に座ったら、足が一本散らかってしまった。",
+      "朝の電車はいつも人が多くて、ひどく散らかっている。"
+    ],
+    "explanation": "正解句「玩具散落滿屋」＝東西到處放著、亂糟糟，正是「散らかる」的用法。第二句「鞋子沾到泥巴」應用「汚れる」（變髒），不是東西散落；第三句「椅子腳斷掉」應用「壊れる」（壞掉、斷掉），不能用「散らかる」；第四句「早上電車人很多」應用「込む／混む」（擁擠），與物品凌亂無關。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-kurou",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to go to great effort; to endure hardship",
+    "sentence": "次の文のうち、「苦労」の使い方が最も適切なものはどれか。",
+    "english": "My mother raised the three of us on her own, working hard through many hardships.",
+    "answers": [
+      "母は女手一つで、苦労して私たち三人を育ててくれた。"
+    ],
+    "options": [
+      "母は女手一つで、苦労して私たち三人を育ててくれた。",
+      "明日の試験に合格できるか、ずっと苦労している。",
+      "大きな声で話して、ほかのお客さんに苦労をかけた。",
+      "私は子どものころから、泳ぐことがとても苦労だ。"
+    ],
+    "explanation": "正解句「母親獨力辛苦地把三個孩子養大」＝費盡力氣、歷經難處，正是「苦労」的用法。第二句「擔心明天能不能考過」應用「心配」（擔心），不是付出辛勞；第三句「大聲說話給其他客人添麻煩」應用「迷惑（をかけた）」（給人添麻煩），不能用「苦労をかけた」；第四句「我從小很不擅長游泳」應用「苦手」（不擅長），與費盡力氣的辛勞無關。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-waku",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to well up; to arise (of spring water, interest, courage, etc., arising naturally)",
+    "sentence": "次の文のうち、「湧く」の使い方が最も適切なものはどれか。",
+    "english": "Seeing the dinosaur fossils, my interest in ancient creatures welled up.",
+    "answers": [
+      "恐竜の化石を見て、古代の生き物への興味が湧いてきた。"
+    ],
+    "options": [
+      "恐竜の化石を見て、古代の生き物への興味が湧いてきた。",
+      "毎朝、やかんで水を湧いて、お茶を入れている。",
+      "天気がいいので、公園のベンチで湧いて休んだ。",
+      "宿題が多すぎて、夜おそくまで湧いていた。"
+    ],
+    "explanation": "正解「湧く」表示興趣、感情、勇氣等自然地從心中冒出，與『興味が湧く』為固定搭配，「興味が湧いてきた」最自然。干擾一「やかんで水を湧いてお茶を入れている」助詞與自他不對，水是被燒開的對象，應用「沸かして」(他動)或「お湯を沸かす」，「湧く」用於泉水自然冒出而非把水煮開。干擾二「ベンチで湧いて休んだ」語意不通，在長椅上休息是「座って／休んで」，「湧く」不能描述人坐下休息。干擾三「夜おそくまで湧いていた」應為「起きていた」(熬夜)，「湧く」無法表示人醒著或熬夜的狀態。四句都含「湧く」，只有第一句（興趣自然湧出）成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-usui",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "(of flavor) weak, bland; thin",
+    "sentence": "次の文のうち、「薄い」の使い方が最も適切なものはどれか。",
+    "english": "This coffee tastes too weak; I'd like a bit more beans added.",
+    "answers": [
+      "このコーヒーは味が薄いので、もう少し豆を足してほしい。"
+    ],
+    "options": [
+      "このコーヒーは味が薄いので、もう少し豆を足してほしい。",
+      "この荷物はとても薄いので、一人では持てなかった。",
+      "今日は薄い一日だったので、早く寝たい。",
+      "彼は走るのが薄いので、いつも一等になる。"
+    ],
+    "explanation": "正解「味が薄い」形容味道淡、不濃，為地道搭配，與後句『再加點豆子（讓味道更濃）』邏輯一致。干擾一「荷物が薄いので一人では持てなかった」語意矛盾，行李拿不動是因為「重い」(重)，與「薄い」(薄)無關。干擾二「薄い一日」不成立，形容一天累或忙應用「疲れた／忙しい」，「薄い」不修飾日子。干擾三「走るのが薄い」不通，跑得快應用「速い」，「薄い」與速度無關。四句都含「薄い」，只有第一句（味道淡）符合其詞義與搭配。"
+  },
+  {
+    "id": "exam-usage:n3-usage-komu",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to be crowded / congested; also 'thoroughly, deeply' as a compound suffix",
+    "sentence": "次の文のうち、「込む」の使い方が最も適切なものはどれか。",
+    "english": "On the first day of the long weekend, the highways were jammed with cars everywhere.",
+    "answers": [
+      "連休の初日で、高速道路はどこも車で込んでいた。"
+    ],
+    "options": [
+      "連休の初日で、高速道路はどこも車で込んでいた。",
+      "かぜをひいて、三日も学校を込んでしまった。",
+      "引き出しの奥に、大切な手紙を込んでおいた。",
+      "コーヒーに砂糖をたくさん込んで、甘くして飲んだ。"
+    ],
+    "explanation": "「込む」單獨當自動詞時，意思是『（場所）擠滿、混雜』——正解「高速道路はどこも車で込んでいた（高速公路到處塞滿車）」正是這個用法，主語是場所、以「が/は」呈現。干擾一「学校を込んでしまった」想表達『請假、缺席』，但那要用「休む」；而且「込む」是自動詞、不接受詞，「学校を込む」本身就不成句。干擾二「手紙を込んでおいた」想說『收好、放進去』，該用「しまう／入れる」，「込む」不作『收納』解。干擾三「砂糖を込んで」想說『加進去』，該用「入れる」。三個干擾都把自動詞「込む」誤當及物動詞亂用，只有正解成立。（另注：「込む」也常作複合詞後項，如「考え込む＝陷入沉思」，那是另一種用法。）"
+  },
+  {
+    "id": "exam-usage:n3-usage-omoikiri",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "to one's heart's content, wholeheartedly, with all one's might (holding nothing back)",
+    "sentence": "次の文のうち、「思いっきり」の使い方が最も適切なものはどれか。",
+    "english": "Reaching the summit, the companions raised their voices toward the sky with all their might.",
+    "answers": [
+      "頂上に着いた仲間たちは、空に向かって思いっきり声を張り上げた。"
+    ],
+    "options": [
+      "頂上に着いた仲間たちは、空に向かって思いっきり声を張り上げた。",
+      "明日の集合は思いっきり九時だから、遅れないようにね。",
+      "この荷物は思いっきり重いかどうか、まだ持っていないのでわからない。",
+      "彼はまだ新人なので、仕事には思いっきり慣れていないらしい。"
+    ],
+    "explanation": "「思いっきり」是「毫無保留、卯足全力地做某動作」的副詞，修飾的是有意志、可放開去做的動作，如「声を張り上げる（放聲喊）」。第二句要表「正好九時」應用「ちょうど」；第三句把「思いっきり」放進「〜かどうかわからない」的不確定判斷裡並不成立，且「重い」是非意志的性質，要表程度應用「かなり／相当」；第四句「還不太習慣」是程度不足，方向與「盡情、全力」相反，應用「あまり〜ない」。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n3-usage-omoni",
+    "category": "exam-usage",
+    "level": "N3",
+    "pattern": "詞彙用法",
+    "meaning": "mainly, for the most part (the largest share)",
+    "sentence": "次の文のうち、「主に」の使い方が最も適切なものはどれか。",
+    "english": "For this one month leading up to the actual performance, I plan to spend my time mainly on practicing singing in unison.",
+    "answers": [
+      "本番までの一か月は、主に声を合わせる練習に時間を使うつもりだ。"
+    ],
+    "options": [
+      "本番までの一か月は、主に声を合わせる練習に時間を使うつもりだ。",
+      "夢に向かって一歩ずつ進めば、主にいつか必ずたどり着けるはずだ。",
+      "仲間の応援が、私を主に前へと押し出してくれた一番の力だった。",
+      "彼は約束の時間に主に間に合うように、いつも早めに家を出ている。"
+    ],
+    "explanation": "「主に」表「在多數情況／多數比重上以某事為主」，修飾「占大部分的對象或內容」，如「主に〜の練習に時間を使う（時間主要花在某練習）」。第二句要表「總有一天」應用「いつか」搭配，「主に」無法修飾「たどり着ける」這種單一結果；第三句句中已有「一番の力」表唯一最大，要強調是最大推力應用「何よりも」，「主に」與「一番（唯一）」語意衝突；第四句「準時趕上」是時間點而非比重，應用「ちゃんと／きちんと」。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-naoru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "(of an illness or injury) to heal; to get better",
+    "sentence": "次の文のうち、「治る」の使い方が最も適切なものはどれか。",
+    "english": "After taking medicine and resting, my cold got completely better.",
+    "answers": [
+      "薬を飲んで休んだら、風邪がすっかり治った。"
+    ],
+    "options": [
+      "薬を飲んで休んだら、風邪がすっかり治った。",
+      "こわれた時計を、店の人が治ってくれた。",
+      "へやが暗いので、電気を治ってください。",
+      "道が分からなくて、駅で人に治った。"
+    ],
+    "explanation": "「治る」是自動詞，指生病、受傷恢復健康，本句「吃藥休息後感冒痊癒」最自然。修理壞掉的東西用「直す」（直してくれた）；開電燈用「つける」；向人問路用「聞く／たずねる」。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-sodateru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to raise; to bring up; to grow (something)",
+    "sentence": "次の文のうち、「育てる」の使い方が最も適切なものはどれか。",
+    "english": "Growing vegetables in the garden is my father's pleasure.",
+    "answers": [
+      "庭で野菜を育てるのが、父の楽しみだ。"
+    ],
+    "options": [
+      "庭で野菜を育てるのが、父の楽しみだ。",
+      "古いビルを育てて、新しい店にした。",
+      "週末は部屋を育ててから出かける。",
+      "重いにもつを二階まで育ててもらった。"
+    ],
+    "explanation": "「育てる」指花心力使人或動植物成長，本句「在院子裡種菜是爸爸的樂趣」最自然。把舊大樓改建用「建て直す」；整理房間用「片付ける」；把行李搬上樓用「運ぶ」。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-kimeru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to decide; to settle on",
+    "sentence": "次の文のうち、「決める」の使い方が最も適切なものはどれか。",
+    "english": "After talking it over together, we settled on the day for the trip.",
+    "answers": [
+      "みんなで相談して、旅行に行く日を決めた。"
+    ],
+    "options": [
+      "みんなで相談して、旅行に行く日を決めた。",
+      "へやが暗いので、電気を決めてください。",
+      "駅前で友だちを決めて、いっしょに帰った。",
+      "重いにもつを、一人で二階に決めた。"
+    ],
+    "explanation": "「決める」＝做出選擇、把事情定下來，本句「大家商量後決定旅行的日子」最自然。開電燈用「つける」；和朋友碰面用「会う」；把行李搬上樓用「運ぶ」。三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-nigiyaka",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "lively; bustling",
+    "sentence": "次の文のうち、「にぎやか」の使い方が最も適切なものはどれか。",
+    "english": "On the night of the festival, the town was very lively.",
+    "answers": [
+      "お祭りの夜、町はとてもにぎやかだった。"
+    ],
+    "options": [
+      "お祭りの夜、町はとてもにぎやかだった。",
+      "このスープは少しにぎやかで、おいしくない。",
+      "みせの前に車がにぎやかにとまっている。",
+      "夜の図書館はにぎやかで、よく眠れる。"
+    ],
+    "explanation": "「にぎやか」形容人多、有活力而熱鬧，本句「祭典的夜晚，街上很熱鬧」最自然。形容湯的味道要用「味が濃い／薄い」；車子停著的狀態不會用「熱鬧」形容；圖書館應是「静か（安靜）」才好睡，「にぎやかでよく眠れる」自相矛盾。三句皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-tariru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to be enough; to be sufficient",
+    "sentence": "次の文のうち、「足りる」の使い方が最も適切なものはどれか。",
+    "english": "As long as you have a thousand yen, it's enough to buy a boxed lunch.",
+    "answers": [
+      "千円あれば、お弁当を買うのに足りる。"
+    ],
+    "options": [
+      "千円あれば、お弁当を買うのに足りる。",
+      "レジで千円を足りた。",
+      "友だちにお金を足りた。",
+      "このペンで名前を足りてください。"
+    ],
+    "explanation": "「足りる」是自動詞『足夠』。正解『千円あれば〜足りる』表示一千日圓足以買便當。其餘為誤用：『レジで千円を足りた』應用『払った（付）』；『友だちにお金を足りた』應用『貸した／借りた』；『名前を足りてください』應用『書いて（寫）』。"
+  },
+  {
+    "id": "exam-usage:n4-usage-niru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to resemble; to look like",
+    "sentence": "次の文のうち、「似る」の使い方が最も適切なものはどれか。",
+    "english": "That child's face looks a lot like his mother's.",
+    "answers": [
+      "あの子は顔がお母さんによく似ている。"
+    ],
+    "options": [
+      "あの子は顔がお母さんによく似ている。",
+      "毎朝、駅で友だちに似ている。",
+      "窓の外を似てください。",
+      "部屋の壁の色を白に似た。"
+    ],
+    "explanation": "「似る」是『相像』。正解『顔がお母さんに似ている』表示長得像媽媽。其餘誤用：『駅で友だちに似ている』應用『会う（遇見）』；『窓の外を似てください』應用『見て（看）』；『壁の色を白に似た』應用『した／塗った（漆成）』。"
+  },
+  {
+    "id": "exam-usage:n4-usage-maniau",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to make it in time; to be in time",
+    "sentence": "次の文のうち、「間に合う」の使い方が最も適切なものはどれか。",
+    "english": "Because I ran in a hurry, I made it to the nine o'clock train.",
+    "answers": [
+      "急いで走ったので、九時の電車に間に合った。"
+    ],
+    "options": [
+      "急いで走ったので、九時の電車に間に合った。",
+      "九時の電車を間に合った。",
+      "駅で友だちと間に合った。",
+      "宿題を明日までに間に合った。"
+    ],
+    "explanation": "「間に合う」是『趕得上』。正解表示趕上了九點的電車。其餘誤用：『九時の電車を間に合った』應用『に乗った（搭上）』；『駅で友だちと間に合った』應用『会った（碰面）』；『宿題を明日までに間に合った』應用『終わらせた／出した（完成／交出）』。"
+  },
+  {
+    "id": "exam-usage:n4-usage-taoreru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to fall over; to collapse (also to fall ill)",
+    "sentence": "次の文のうち、「倒れる」の使い方が最も適切なものはどれか。",
+    "english": "Because of the strong wind, the tree in the yard fell over.",
+    "answers": [
+      "強い風で、庭の木が倒れてしまった。"
+    ],
+    "options": [
+      "強い風で、庭の木が倒れてしまった。",
+      "木から葉が倒れてしまった。",
+      "コップの水が倒れてしまった。",
+      "電気が倒れて、部屋が暗くなった。"
+    ],
+    "explanation": "「倒れる」是『倒下』。正解表示庭院的樹被強風吹倒。其餘誤用：『葉が倒れて』應用『落ちて（掉落）』；『コップの水が倒れて』應用『こぼれて（灑出）』；『電気が倒れて』應用『消えて（熄掉）』。"
+  },
+  {
+    "id": "exam-usage:n4-usage-wakasu",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to boil, to heat (water) to boiling",
+    "sentence": "次の文のうち、「沸かす」の使い方が最も適切なものはどれか。",
+    "english": "To make tea, I boiled water in a kettle.",
+    "answers": [
+      "お茶を入れるために、やかんでお湯を沸かした。"
+    ],
+    "options": [
+      "お茶を入れるために、やかんでお湯を沸かした。",
+      "暑いので、まどを開けて部屋を沸かした。",
+      "野菜をフライパンで沸かして食べた。",
+      "寒い朝は、ストーブで手を沸かす。"
+    ],
+    "explanation": "「沸かす」是他動詞，專指把水（湯）加熱到沸騰。正解『やかんでお湯を沸かした』表示為了泡茶用水壺把水燒開，搭配對象是「お湯」，完全正確。其餘三句都把不能「沸かす」的對象硬接上去而誤用：『部屋を沸かした』要讓房間變涼／通風應用『涼しくした／換気した』，房間不能用「沸かす」；『野菜をフライパンで沸かして』用平底鍋炒菜應用『炒めた（炒）』，蔬菜不是水不能「沸かす」；『手を沸かす』暖手應用『温める（取暖、暖和）』，身體部位不能用「沸かす」。只有針對「水／湯」的第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-norikaeru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to transfer, to change trains (to switch from one vehicle to another)",
+    "sentence": "次の文のうち、「乗り換える」の使い方が最も適切なものはどれか。",
+    "english": "At Tokyo Station I transfer from the JR to the subway to go to work.",
+    "answers": [
+      "東京駅でJRから地下鉄に乗り換えて、会社へ行く。"
+    ],
+    "options": [
+      "東京駅でJRから地下鉄に乗り換えて、会社へ行く。",
+      "バスていで二十分も電車を乗り換えて待った。",
+      "つかれたので、いすに座って少し乗り換えた。",
+      "新しい服に乗り換えて、出かけた。"
+    ],
+    "explanation": "「乗り換える」是『中途下車改搭另一種交通工具』。正解『東京駅でJRから地下鉄に乗り換えて』用「AからBに乗り換える」標準搭配。其餘誤用：『電車を乗り換えて待った』搭配不通；『いすに座って少し乗り換えた』應用『休んだ』；『新しい服に乗り換えて出かけた』換衣服應用『着替えて』。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-suteru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to throw away, to discard (to get rid of unwanted things)",
+    "sentence": "次の文のうち、「捨てる」の使い方が最も適切なものはどれか。",
+    "english": "I gathered up the old magazines I no longer read and threw them away.",
+    "answers": [
+      "読まなくなった古いざっしは、まとめて捨てた。"
+    ],
+    "options": [
+      "読まなくなった古いざっしは、まとめて捨てた。",
+      "大切な写真をアルバムに捨てておいた。",
+      "友だちにペンを一本捨ててもらって、じゅぎょうで使った。",
+      "つくえの上の本をたなに捨ててください。"
+    ],
+    "explanation": "「捨てる」是『把不要的東西扔掉』。正解『古いざっしは、まとめて捨てた』把不再看的舊雜誌整批丟掉，正確。其餘誤用：『大切な写真をアルバムに捨てておいた』珍惜的東西應用『しまっておいた』；『友だちにペンを一本捨ててもらって、じゅぎょうで使った』請人丟掉卻又拿來用、前後矛盾，應為『貸してもらって』；『本をたなに捨ててください』放回架上應用『戻して』。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-naosu",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to repair, to fix/correct (to make something broken or wrong right)",
+    "sentence": "次の文のうち、「直す」の使い方が最も適切なものはどれか。",
+    "english": "I had the shop staff fix my broken bicycle.",
+    "answers": [
+      "こわれた自転車を、店の人に直してもらった。"
+    ],
+    "options": [
+      "こわれた自転車を、店の人に直してもらった。",
+      "つかれたので、ベンチに座って少し直した。",
+      "あついコーヒーを、冷たい水で直して飲んだ。",
+      "図書館で借りた本を、来週までに直すつもりだ。"
+    ],
+    "explanation": "「直す」是他動詞，指把壞掉或錯誤的東西修好、改正。正解『こわれた自転車を、店の人に直してもらった』把壞掉的腳踏車請店家修好，「こわれた」與「直す」搭配完全正確。其餘三句都把不能「直す」的對象硬接上去而誤用：『ベンチに座って少し直した』休息應用『休んだ』，疲勞不是壞掉的東西不能「直す」；『冷たい水で直して飲んだ』把熱咖啡弄涼應用『冷ました（弄涼）』，咖啡溫度不是故障不能「直す」；『本を来週までに直すつもりだ』借的書要還回去應用『返す（歸還）』，借來的書沒壞也不需要「直す」。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-enryo",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to hold back / decline out of consideration for others (to refrain, be reserved)",
+    "sentence": "次の文のうち、「遠慮」の使い方が最も適切なものはどれか。",
+    "english": "Please refrain from using your mobile phone inside the hospital.",
+    "answers": [
+      "病院の中では、けいたい電話は遠慮してください。"
+    ],
+    "options": [
+      "病院の中では、けいたい電話は遠慮してください。",
+      "あした雨が降るかどうか、まだ遠慮しています。",
+      "むずかしい問題なので、先生に遠慮して教えてもらった。",
+      "あつくなってきたので、まどを遠慮して開けた。"
+    ],
+    "explanation": "「遠慮」指顧慮場合或他人而克制、不做某事，或客氣地謝絕。正解『病院の中では、けいたい電話は遠慮してください』請人在醫院內克制不打手機，「遠慮してください」是標準用法，完全正確。其餘三句都誤用：『まだ遠慮しています』要表達還不確定應用『迷っています／わかりません』，對天氣不存在「客氣」的對象；『先生に遠慮して教えてもらった』請教老師應用『質問して（請教）』，向老師求教與「克制不打擾」方向相反、前後矛盾；『まどを遠慮して開けた』開窗只是動作，應直接說『開けた』，開窗不是需要克制的事。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-fukuzatsu",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "complicated / intricate (having many tangled parts, not simple)",
+    "sentence": "次の文のうち、「複雑」の使い方が最も適切なものはどれか。",
+    "english": "This game's rules are complicated—you can't understand them after just one read.",
+    "answers": [
+      "このゲームのルールは複雑で、一回読んだだけでは分からなかった。"
+    ],
+    "options": [
+      "このゲームのルールは複雑で、一回読んだだけでは分からなかった。",
+      "今日は天気が複雑で、朝から気持ちがいい。",
+      "このスープは複雑で、とても甘いです。",
+      "この道はまっすぐで複雑だから、すぐに駅に着く。"
+    ],
+    "explanation": "「複雑」是『繁雜、錯綜』。正解『ゲームのルールは複雑で、一回読んだだけでは分からなかった』＝規則複雜、看一次看不懂。其餘誤用：『天気が複雑で気持ちがいい』應為『いい』；『スープは複雑で、とても甘い』味道不用複雑形容，應為『甘くて』；『道はまっすぐで複雑だから』まっすぐ與複雑矛盾。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-okiru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to happen / to get up",
+    "sentence": "次の文のうち、「起きる」の使い方が最も適切なものはどれか。",
+    "english": "Last night, a serious accident happened on this road.",
+    "answers": [
+      "昨日の夜、この道で大きい事故が起きました。"
+    ],
+    "options": [
+      "昨日の夜、この道で大きい事故が起きました。",
+      "棚の上の荷物が、急に台所で起きました。",
+      "コップの水が、テーブルの上で起きました。",
+      "つくえの上の本が、ひとりでに起きました。"
+    ],
+    "explanation": "正解「この道で大きい事故が起きました」中，「事故が起きる」是「起きる」標準的自動詞用法，表示事件發生，母語者自然接受。其餘三句雖都用自動詞「が」接續，但「起きる」不能搭配這些主語：「荷物が起きる」應改用「落ちる」（東西掉下來）；「コップの水が起きる」應改用「こぼれる」（水灑出來）；「本がひとりでに起きる」應改用「倒れる／落ちる」，書本不會「起きる（醒來／發生）」。三個干擾的主語都與「起きる」的語意不符，唯一正解成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-yawarakai",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "soft / tender",
+    "sentence": "次の文のうち、「やわらかい」の使い方が最も適切なものはどれか。",
+    "english": "This bread is fresh out of the oven and very soft.",
+    "answers": [
+      "このパンは焼きたてで、とてもやわらかいです。"
+    ],
+    "options": [
+      "このパンは焼きたてで、とてもやわらかいです。",
+      "今日は風が強くて、外はとてもやわらかいです。",
+      "この問題は難しくて、答えがやわらかいです。",
+      "駅まで歩くと三十分で、ちょっとやわらかいです。"
+    ],
+    "explanation": "正解「このパンは焼きたてで、とてもやわらかい」中，「やわらかい」描述剛烤好麵包的鬆軟觸感，是該形容詞最典型的用法，母語者自然接受。干擾1「外はとてもやわらかい」不成立，風強天氣應用「寒い／涼しい」等，「やわらかい」不形容天氣。干擾2「答えがやわらかい」錯誤，答案難求應用「分からない／難しい」，「やわらかい」不形容問題答案。干擾3「ちょっとやわらかい」不通，距離稍遠應用「遠い」，「やわらかい」不形容距離。三個干擾的描述對象都與「やわらかい」的觸感語意不符，唯一正解成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-seikatsu",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "daily life / everyday living",
+    "sentence": "次の文のうち、「生活」の使い方が最も適切なものはどれか。",
+    "english": "When I first started living on my own, life was really hard.",
+    "answers": [
+      "一人で住みはじめたころは、生活がとても大変でした。"
+    ],
+    "options": [
+      "一人で住みはじめたころは、生活がとても大変でした。",
+      "スーパーで、ばんごはんの生活を三つ買いました。",
+      "この映画は生活がおもしろくて、最後まで楽しめました。",
+      "母が作ってくれた生活は、とてもおいしかったです。"
+    ],
+    "explanation": "正解「一人で住みはじめたころは、生活がとても大変でした」中，「生活」指每天的食衣住行起居，獨自居住時的起居很辛苦，母語者自然接受。干擾1「ばんごはんの生活を三つ買いました」不成立，在超市買的應是「品物（東西、商品）」，「生活」不能用「三つ」計數購買。干擾2「この映画は生活がおもしろくて」錯誤，電影吸引人的應是「話（劇情）／内容」，「生活」不形容電影本身。干擾3「母が作ってくれた生活は、おいしかった」搭配不合，媽媽做的、好吃的應是「料理（菜）」，「生活」不能吃。三個干擾的對象都與「生活」語意不符，唯一正解成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-itai",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "painful / sore",
+    "sentence": "次の文のうち、「痛い」の使い方が最も適切なものはどれか。",
+    "english": "My tooth has been really painful since yesterday, so I'm going to the dentist now.",
+    "answers": [
+      "昨日から歯がとても痛いので、これから歯医者に行きます。"
+    ],
+    "options": [
+      "昨日から歯がとても痛いので、これから歯医者に行きます。",
+      "今日は雪が降って、外はとても痛いです。",
+      "このカレーはとうがらしが多くて、すごく痛いです。",
+      "テストの問題が分からなくて、とても痛かったです。"
+    ],
+    "explanation": "正解「昨日から歯がとても痛いので、これから歯医者に行きます」中，「痛い」描述身體上的疼痛感，牙齒痛去看牙醫，母語者自然接受。天氣句「外はとても痛いです」不成立，下雪寒冷應用「寒い」，「痛い」不形容天氣。咖哩句「とうがらしが多くて、すごく痛い」錯誤，辣椒多應用「辛い」，「痛い」不形容味道。考試句「テストの問題が分からなくて、とても痛かった」搭配不合，題目難應用「難しい」，「痛い」不形容題目難度。三個干擾的描述對象都與「痛い」的身體疼痛語意不符，唯一正解成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-kayou",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to commute; to attend (school) regularly; to go back and forth",
+    "sentence": "次の文のうち、「通う」の使い方が最も適切なものはどれか。",
+    "english": "「通う」means to go back and forth to a place regularly for a purpose such as school or work.",
+    "answers": [
+      "妹は毎日バスで学校に通っています。"
+    ],
+    "options": [
+      "妹は毎日バスで学校に通っています。",
+      "この道をまっすぐ通うと、駅に着きます。",
+      "暑いので、窓を開けて風を通いました。",
+      "夏休みは家族で一度だけ外国へ通うつもりです。"
+    ],
+    "explanation": "正解「妹は毎日バスで学校に通っています」：「通う」表示定期往返學校、公司等場所，用在每天上學的場面最自然。干擾①「この道をまっすぐ通うと」：這裡是穿過道路之意，正確的是「通る（とおる）」，用「通う」不自然。干擾②「窓を開けて風を通いました」：是讓空氣通過的場面，應該說「風を通しました（通す）」，「通う」不能這樣用。干擾③「一度だけ外国へ通うつもり」：旅行只去一次，卻用表示定期往返的「通う」並不自然，正確的是「行く」。"
+  },
+  {
+    "id": "exam-usage:n4-usage-nigai",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "bitter (taste)",
+    "sentence": "次の文のうち、「苦い」の使い方が最も適切なものはどれか。",
+    "english": "「苦い」is an adjective describing taste.",
+    "answers": [
+      "このコーヒーは砂糖を入れないと苦くて飲めません。"
+    ],
+    "options": [
+      "このコーヒーは砂糖を入れないと苦くて飲めません。",
+      "レモンはとても苦いので、口の中がすっぱくなりました。",
+      "このスープは塩が多くて、ちょっと苦いです。",
+      "このケーキは砂糖が多くて、とても苦いです。"
+    ],
+    "explanation": "正解「このコーヒーは砂糖を入れないと苦くて飲めません」：不加糖的咖啡味道是「苦い」，作為味覺的表達正確。干擾①「レモンはとても苦いので、口の中がすっぱく」：檸檬的味道是「すっぱい」，而且與後半矛盾，用「苦い」不自然。干擾②「塩が多くて、ちょっと苦い」：鹽放多的味道是「しょっぱい（塩辛い）」，不是「苦い」。干擾③「砂糖が多くて、とても苦い」：糖放多味道應該變「甘い（あまい）」，與「苦い」正好相反，不成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-wakareru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to part (from a person); to say goodbye; to separate",
+    "sentence": "次の文のうち、「別れる」の使い方が最も適切なものはどれか。",
+    "english": "「別れる」is a verb used about relationships between people.",
+    "answers": [
+      "駅で友だちと別れて、一人で家に帰りました。"
+    ],
+    "options": [
+      "駅で友だちと別れて、一人で家に帰りました。",
+      "このケーキを四つに別れて、みんなで食べましょう。",
+      "壁にかけてあった絵が、急に別れて落ちました。",
+      "古くなったノートは、いらない紙と別れてください。"
+    ],
+    "explanation": "正解「駅で友だちと別れて、一人で家に帰りました」：與人道別、各自離去的場面用「別れる」正確。干擾①「ケーキを四つに別れて」：是把東西分成幾份之意，正確的是「分ける（わける）」，「別れる」不自然。干擾②「絵が急に別れて落ちました」：是從牆上脫落之意，應該用「外れる（はずれる）」，「別れる」不能這樣用。干擾③「いらない紙と別れてください」：是按種類區分整理之意，正確的是「分ける」，用「別れる」不合。"
+  },
+  {
+    "id": "exam-usage:n4-usage-okureru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to be late; to arrive later than scheduled; to miss (a deadline/transport)",
+    "sentence": "次の文のうち、「遅れる」の使い方が最も適切なものはどれか。",
+    "english": "Because the train stopped, I ended up being a full thirty minutes late to work.",
+    "answers": [
+      "電車が止まったので、会社に三十分も遅れてしまいました。"
+    ],
+    "options": [
+      "電車が止まったので、会社に三十分も遅れてしまいました。",
+      "天気がいいので、今日はとても遅れています。",
+      "宿題がやさしかったので、すぐに遅れました。",
+      "この料理はおいしいので、いつも遅れています。"
+    ],
+    "explanation": "正解：「遅れる」指比預定／應到的時間晚，「会社に三十分遅れる（遲到三十分鐘）」是最自然的用法，符合電車停駛導致晚到的語境。干擾1「天気がいいので…遅れています」天氣好和「遲到」沒有因果關係，且「とても遅れています」缺主語語意空洞，不成立。干擾2「宿題がやさしかったので、すぐに遅れました」作業簡單應該是「すぐに終わった（很快寫完）」，與「遅れる（變晚）」語意相反，明顯不對。干擾3「この料理はおいしいので、いつも遅れています」料理好吃與遲到沒有因果，「遅れる」也不能形容料理，語意不通。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n4-usage-mamoru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to obey/follow; to protect; to keep (a promise)",
+    "sentence": "次の文のうち、「守る」の使い方が最も適切なものはどれか。",
+    "english": "When you ride a bicycle, be sure to follow the traffic rules properly.",
+    "answers": [
+      "自転車に乗るときは、交通のルールをしっかり守りましょう。"
+    ],
+    "options": [
+      "自転車に乗るときは、交通のルールをしっかり守りましょう。",
+      "駅まで遠いので、バスでルールを守りました。",
+      "このカメラは便利なので、よく写真を守っています。",
+      "部屋が寒いので、まどを守ってください。"
+    ],
+    "explanation": "正解：「守る」常與「ルール・約束・時間」搭配，表示遵守，「交通のルールを守る（遵守交通規則）」是標準用法，與騎自行車的語境完全相符。選項「バスでルールを守りました」雖然「ルールを守る」搭配對，但「駅まで遠いので、バスで（因為到車站遠所以搭公車）」與「守る」毫無因果與語意連結，整句不成立。選項「写真を守っています」照片應該用「撮る（拍）」，「守る」用在照片上搭配不對，語意不成立。選項「まどを守ってください」窗戶應該用「閉める（關）」來禦寒，「窓を守る」搭配與語意都不對。"
+  },
+  {
+    "id": "exam-usage:n4-usage-hieru",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "(of things, the body, the weather) to get cool/cold",
+    "sentence": "次の文のうち、「冷える」の使い方が最も適切なものはどれか。",
+    "english": "You'll get chilly at night, so please take a jacket with you.",
+    "answers": [
+      "夜は体が冷えるので、上着を一枚持って行ってください。"
+    ],
+    "options": [
+      "夜は体が冷えるので、上着を一枚持って行ってください。",
+      "この問題はむずかしくて、頭がよく冷えません。",
+      "毎日走っているので、足がだんだん冷えてきました。",
+      "新しい仕事をはじめて、気持ちが冷えています。"
+    ],
+    "explanation": "正解：「冷える」指溫度自然下降變涼／變冷，「夜は体が冷える（夜裡身體會冷）」是典型用法，與提醒帶外套的情境吻合。「頭がよく冷えません」要表達題目難，應說「分からない／頭が働かない」，「頭が冷える」並非此語意，搭配不對。「足がだんだん冷えてきました」每天跑步腿應是「強くなる（變強）」，且跑步反而會發熱，與「冷える（變冷）」語意相反，不成立。「気持ちが冷えています」開始新工作通常是緊張或期待，「気持ちが冷える」用在這裡語意不通、不自然。"
+  },
+  {
+    "id": "exam-usage:n4-usage-aisatsu",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "greeting; exchanging pleasantries; a speech/address",
+    "sentence": "次の文のうち、「あいさつ」の使い方が最も適切なものはどれか。",
+    "english": "When you meet someone at the company in the morning, you greet them cheerfully.",
+    "answers": [
+      "朝、会社で人に会ったら、元気にあいさつをします。"
+    ],
+    "options": [
+      "朝、会社で人に会ったら、元気にあいさつをします。",
+      "のどがかわいたので、つめたいあいさつを飲みました。",
+      "あさごはんに、パンとたまごとあいさつを食べました。",
+      "さむいので、あついあいさつを着て出かけました。"
+    ],
+    "explanation": "正解「あいさつをします」＝早上見到人時打招呼、寒暄，搭配「人に会ったら」最自然。干擾一「つめたいあいさつを飲みました」應改用「お茶」或「水」，喉嚨渴是喝飲料，あいさつ無法用「飲む」；干擾二「あいさつを食べました」應改用「ごはん」類食物，早餐吃的不是あいさつ；干擾三「あついあいさつを着て」應改用「コート／服」，穿在身上的是衣物而非あいさつ。四句都含「あいさつ」，但只有第一句的動詞搭配（あいさつをする）成立，其餘三句的飲む／食べる／着る都與あいさつ語意不通。"
+  },
+  {
+    "id": "exam-usage:n4-usage-sodan",
+    "category": "exam-usage",
+    "level": "N4",
+    "pattern": "詞彙用法",
+    "meaning": "to consult; to discuss; to seek advice",
+    "sentence": "次の文のうち、「相談」の使い方が最も適切なものはどれか。",
+    "english": "Because I couldn't decide on my own, I consulted my teacher.",
+    "answers": [
+      "一人で決められないので、先生に相談しました。"
+    ],
+    "options": [
+      "一人で決められないので、先生に相談しました。",
+      "おなかがすいたので、おいしい相談を食べました。",
+      "暑かったので、つめたい相談を一杯飲みました。",
+      "雨がふってきたので、相談をさして歩きました。"
+    ],
+    "explanation": "正解「先生に相談しました」＝自己一個人無法決定，找老師商量、徵詢意見，與「決められない」的語境完全吻合，相談する是地道搭配。干擾一「相談を食べました」應改用「ごはん／料理」，相談不能用「食べる」；干擾二「つめたい相談を飲みました」應改用「お茶／水」，相談不能用「飲む」；干擾三「相談をさして歩きました」應改用「傘」，撐著走的是傘而非相談。四句都含「相談」，但只有第一句的動詞搭配（相談する）與語意成立，其餘三句的食べる／飲む／さす都與相談不通。"
+  },
+  {
+    "id": "exam-usage:n5-usage-arau",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to wash",
+    "sentence": "次の文のうち、「洗う」の使い方が最も適切なものはどれか。",
+    "english": "Every morning after getting up, I wash my face.",
+    "answers": [
+      "まいあさ おきてから、かおを 洗います。"
+    ],
+    "options": [
+      "まいあさ おきてから、かおを 洗います。",
+      "こわれた とけいを、みせの 人が 洗いました。",
+      "へやが くらいので、でんきを 洗って ください。",
+      "えきで ともだちを 洗って、いっしょに 帰りました。"
+    ],
+    "explanation": "「洗う」是用水把東西弄乾淨，本句「每天早上起床後洗臉」最自然。修理壞掉的時鐘要用「直す」（直しました）；開電燈要用「つける」；和朋友碰面要用「会う」。後三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-samui",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "(of weather) cold",
+    "sentence": "次の文のうち、「寒い」の使い方が最も適切なものはどれか。",
+    "english": "In winter it snows and it's very cold.",
+    "answers": [
+      "ふゆは ゆきが ふって、とても 寒いです。"
+    ],
+    "options": [
+      "ふゆは ゆきが ふって、とても 寒いです。",
+      "この 水は 寒いので、手が つめたく なりました。",
+      "この もんだいは 寒くて、ぜんぜん わかりません。",
+      "この スープは 寒いので、あたためて ください。"
+    ],
+    "explanation": "「寒い」用來形容氣溫低、身體覺得冷的環境，本句「冬天下雪，非常冷」最自然。摸到的水或湯要用「つめたい」（つめたい水／つめたいスープ）；題目難要用「難しい」，不會用「寒い」形容。後三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-oyogu",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to swim",
+    "sentence": "次の文のうち、「泳ぐ」の使い方が最も適切なものはどれか。",
+    "english": "I like swimming in the sea in summer.",
+    "answers": [
+      "なつに うみで 泳ぐのが すきです。"
+    ],
+    "options": [
+      "なつに うみで 泳ぐのが すきです。",
+      "あさ、でんしゃで かいしゃまで 泳ぎます。",
+      "おなかが すいたので、ごはんを 泳ぎます。",
+      "よる、いえで テレビを 泳ぎます。"
+    ],
+    "explanation": "「泳ぐ」是在水裡前進，本句「喜歡夏天在海裡游泳」最自然。搭電車去公司要用「行く」；吃飯要用「食べる」；看電視要用「見る」。後三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-kasu",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to lend",
+    "sentence": "次の文のうち、「貸す」の使い方が最も適切なものはどれか。",
+    "english": "I lent a pen to a friend who had forgotten theirs.",
+    "answers": [
+      "ペンを わすれた ともだちに、ペンを 貸しました。"
+    ],
+    "options": [
+      "ペンを わすれた ともだちに、ペンを 貸しました。",
+      "私は 本が よみたくて、としょかんで 貸しました。",
+      "やおやで やさいを たくさん 貸しました。",
+      "おもい にもつを、二かいまで 貸しました。"
+    ],
+    "explanation": "「貸す」是把自己的東西讓給別人用（東西從自己流向對方），本句「把筆借給忘記帶筆的朋友」方向正確、最自然。在圖書館取得書是『借入』，要用「借りる」；在蔬果店取得蔬菜要用「買う」；把行李搬到二樓要用「運ぶ」。後三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-matsu",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to wait, to await",
+    "sentence": "次の文のうち、「待つ」の使い方が最も適切なものはどれか。",
+    "english": "I waited for my friend at the station for thirty minutes.",
+    "answers": [
+      "えきで 友達を 30ぷん 待ちました。"
+    ],
+    "options": [
+      "えきで 友達を 30ぷん 待ちました。",
+      "この りんごは あかくて、とても 待ちます。",
+      "つめたい おちゃを コップに 待ちました。",
+      "あさ あたらしい くつを 待って、でかけました。"
+    ],
+    "explanation": "「待つ」是停在原地直到人或事物到來，本句「在車站等了朋友三十分鐘」最自然。第二句形容蘋果又紅，那是描述狀態，要用「おいしい」之類的形容詞，蘋果無法被『等』；第三句把茶倒進杯子要用「入れる」（入れました）；第四句早上穿上新鞋要用「はく」（はいて）。後三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-akarui",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "bright, well-lit",
+    "sentence": "次の文のうち、「明るい」の使い方が最も適切なものはどれか。",
+    "english": "This room has big windows, so it's very bright.",
+    "answers": [
+      "この へやは まどが おおきくて、とても 明るいです。"
+    ],
+    "options": [
+      "この へやは まどが おおきくて、とても 明るいです。",
+      "この コーヒーは さとうを いれて、明るいです。",
+      "この もんだいは かんたんで、明るいです。",
+      "この にもつは ちいさくて、明るいです。"
+    ],
+    "explanation": "「明るい」形容地方光線充足、看得清楚，本句「這個房間窗戶很大，非常明亮」最自然。第二句咖啡加了糖是味道甜，要用「あまい」；第三句題目簡單要用「やさしい／かんたん」，無法用『明亮』形容；第四句行李小是體積，要用「ちいさい」，跟『明亮』無關。後三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-hima",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "free, having spare time",
+    "sentence": "次の文のうち、「ひま」の使い方が最も適切なものはどれか。",
+    "english": "I have no work today, so I'm very free.",
+    "answers": [
+      "きょうは しごとが なくて、とても ひまです。"
+    ],
+    "options": [
+      "きょうは しごとが なくて、とても ひまです。",
+      "この みせの ラーメンは とても ひまです。",
+      "あの やまは たかくて、とても ひまです。",
+      "この にもつは おもくて、ひまです。"
+    ],
+    "explanation": "「ひま」是沒有事情要做、時間很多，本句「今天沒有工作，非常有空」最自然。第二句拉麵好吃要用「おいしい」，食物無法用『有空』形容；第三句山很高要用「たかい」，山的高度跟『有空』無關；第四句行李重要用「おもい」本身，重量跟『有空』無關。後三句搭配皆不通，唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-akeru",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to open (a door, window, etc.)",
+    "sentence": "次の文のうち、「開ける」の使い方が最も適切なものはどれか。",
+    "english": "Because the room is hot, I open the window.",
+    "answers": [
+      "へやが あついので、まどを 開けます。"
+    ],
+    "options": [
+      "へやが あついので、まどを 開けます。",
+      "つめたい ぎゅうにゅうを コップに 開けます。",
+      "あさ 七時に めを さまして、ベッドから 開けます。",
+      "やすみの 日は、こうえんで 子どもと 開けます。"
+    ],
+    "explanation": "正解「まどを 開けます」：房間悶熱、想讓空氣進來，對著窗戶用「開ける」＝打開，方向與搭配都正確。干擾「ぎゅうにゅうを コップに 開けます」：把牛奶倒進杯子要用「入れる」（入れます），液體不能用『打開』；干擾「ベッドから 開けます」：早上睡醒離開床要用「起きる」（起きます），『開ける』不能形容起身；干擾「子どもと 開けます」：和孩子在公園應是『玩』要用「あそぶ」（あそびます），『開ける』不能表示遊玩。四句都含「開ける」，但僅『打開窗戶』的搭配成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-kirei",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "clean; pretty",
+    "sentence": "次の文のうち、「きれい」の使い方が最も適切なものはどれか。",
+    "english": "Because I cleaned, the room became clean.",
+    "answers": [
+      "そうじを したので、へやが きれいに なりました。"
+    ],
+    "options": [
+      "そうじを したので、へやが きれいに なりました。",
+      "この にもつは きれいなので、一人では もてません。",
+      "コーヒーに さとうを 入れて、きれいに のみます。",
+      "けさは さむくて、手が きれいに なりました。"
+    ],
+    "explanation": "正解「へやが きれいに なりました」：打掃過後房間變得乾淨整潔，這種狀態用「きれい」＝乾淨，最自然。干擾「にもつは きれいなので、一人では もてません」：拿不動是因為行李『重』要用「おもい」，『きれい』不能形容重量；干擾「さとうを 入れて、きれいに のみます」：加糖後咖啡是變『甜』要用「あまい」，『きれい』不能形容味道；干擾「手が きれいに なりました」：天冷手是變『冰冷』要用「つめたい」，『きれい』不能表示冷。四句都含「きれい」，但僅『房間變乾淨』的語境成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-wakaru",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to understand; to get it",
+    "sentence": "次の文のうち、「わかる」の使い方が最も適切なものはどれか。",
+    "english": "Because I asked the teacher, I understood this problem.",
+    "answers": [
+      "先生に きいたので、もんだいが わかりました。"
+    ],
+    "options": [
+      "先生に きいたので、もんだいが わかりました。",
+      "あさごはんに パンと たまごを わかりました。",
+      "つくえの 上に ほんが 三さつ わかって います。",
+      "あした、ともだちと えいがを わかります。"
+    ],
+    "explanation": "「わかる」是『懂、明白』。正解『先生に きいたので、もんだいが わかりました』＝問了老師後就懂了。其餘誤用：『パンとたまごをわかりました』應為『食べました』；『本が三さつわかっています』應為『あります』；『えいがをわかります』應為『見ます』。唯第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-amai",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "sweet",
+    "sentence": "次の文のうち、「あまい」の使い方が最も適切なものはどれか。",
+    "english": "This cake is very sweet.",
+    "answers": [
+      "このケーキはとてもあまいです。"
+    ],
+    "options": [
+      "このケーキはとてもあまいです。",
+      "このコーヒーはとてもあまい音です。",
+      "きょうはあまいですから、まどをしめます。",
+      "そのかばんはあまいですね。"
+    ],
+    "explanation": "正解：「このケーキはとてもあまいです」——蛋糕甜，符合「あまい＝甜」的味覺形容用法。其餘干擾搭配不成立：「コーヒーはとてもあまい音です（咖啡是很甜的聲音）」把味覺的「あまい」硬接到「音（聲音）」上，語意完全錯亂，聲音不能用甜形容；「きょうはあまいですから、まどをしめます（因為今天很甜所以關窗）」天氣不能用甜形容，應是「さむい(冷)」之類；「そのかばんはあまいですね（那個包包很甜）」包包不是可嚐味道的東西，搭配不成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-oshieru",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to teach (knowledge); to tell",
+    "sentence": "次の文のうち、「教える」の使い方が最も適切なものはどれか。",
+    "english": "The teacher teaches the students kanji.",
+    "answers": [
+      "先生は 学生に かんじを 教えます。"
+    ],
+    "options": [
+      "先生は 学生に かんじを 教えます。",
+      "しらない ことばを じしょに 教えます。",
+      "えきへ いく でんしゃに 教えます。",
+      "きれいな しゃしんを ともだちに 教えます。"
+    ],
+    "explanation": "「教える」是把知識或方法傳授給別人，本句「老師教學生漢字」搭配與語意都自然，唯一成立。干擾「じしょに 教えます」：不認識的詞要用字典「調べる」（調べます）去查，「じしょに教える」是把詞「教給字典」的明確誤用；干擾「でんしゃに 教えます」：搭電車要用「乗る」（乗ります），『教える』不能表示搭乘；干擾「しゃしんを ともだちに 教えます」：把照片給朋友看要用「見せる」（見せます），照片是給人看不是教。四句都含「教える」，但僅老師傳授漢字的搭配成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-kirai",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to dislike, to not like",
+    "sentence": "次の文のうち、「嫌い」の使い方が最も適切なものはどれか。",
+    "english": "My little sister hates dogs and runs away when she sees one.",
+    "answers": [
+      "いもうとは いぬが 嫌いで、見ると にげます。"
+    ],
+    "options": [
+      "いもうとは いぬが 嫌いで、見ると にげます。",
+      "この ケーキは 嫌いで、とても おいしいです。",
+      "きょうは てんきが 嫌いで、そとで あそびます。",
+      "この みせは サービスが 嫌いで、また 来たいです。"
+    ],
+    "explanation": "「嫌い」表示對人事物的厭惡，本句「妹妹討厭狗，一看到就逃走」用『逃走』把厭惡的情緒鎖死，唯一成立。干擾「嫌いで、とても おいしいです」：蛋糕好吃應該是喜歡，要用「好き」，與『おいしい』搭配矛盾；干擾「てんきが 嫌いで、そとで あそびます」：在外面玩表示天氣好，要用「いい」（てんきが いい），與討厭矛盾；干擾「サービスが 嫌いで、また 来たいです」：還想再來表示喜歡那家店，要用「いい／好き」，與『また来たい』矛盾。四句都含「嫌い」，但僅妹妹怕狗逃走的句子語意一致。"
+  },
+  {
+    "id": "exam-usage:n5-usage-aruku",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to walk; to go on foot",
+    "sentence": "次の文のうち、「歩く」の使い方が最も適切なものはどれか。",
+    "english": "My house is close to school, so I walk there every morning.",
+    "answers": [
+      "うちは学校に近いので、毎朝歩いて行きます。"
+    ],
+    "options": [
+      "うちは学校に近いので、毎朝歩いて行きます。",
+      "空に鳥が三羽、気持ちよさそうに歩いています。",
+      "プールで一時間ぐらい歩くのが好きです。",
+      "バスに歩いて、会社まで行きました。"
+    ],
+    "explanation": "正解「うちは学校に近いので、毎朝歩いて行きます」：距離近、用雙腳步行去學校，「歩く」用法正確自然。干擾一「空に鳥が…歩いています」：鳥在天空中應是「飛ぶ（飛）」，天上不能「歩く」，語意明確不成立。干擾二「プールで一時間ぐらい歩く」：在游泳池裡一小時應是「泳ぐ（游）」才自然，雖文法接得上但搭配明確錯誤。干擾三「バスに歩いて」：搭巴士應是「バスに乗って（乘坐）」，「バスに歩いて」語意不通。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-urusai",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "noisy; loud",
+    "sentence": "次の文のうち、「うるさい」の使い方が最も適切なものはどれか。",
+    "english": "The sound from the neighbor's TV is loud, so I can't sleep well.",
+    "answers": [
+      "となりのテレビの音がうるさくて、よく寝られません。"
+    ],
+    "options": [
+      "となりのテレビの音がうるさくて、よく寝られません。",
+      "この店のラーメンはうるさいので、もう来ません。",
+      "夜になると道がうるさくて、何も見えません。",
+      "この川はうるさいですから、子どもは入れません。"
+    ],
+    "explanation": "正解「となりのテレビの音がうるさくて、よく寝られません」：因為聲音很吵而睡不好，「音がうるさい」搭配正確自然。干擾一「ラーメンはうるさいので」：對食物的負評應是「まずい（難吃）」，味道不會用「うるさい」，語意明確錯誤。干擾二「夜になると道がうるさくて、何も見えません」：看不見東西的原因應是「暗い（くらい，昏暗）」，「うるさい」與「看不見」無關。干擾三「この川はうるさいですから」：水深危險不能進去應是「深い（ふかい，深的）」，河川不會因「吵」而不能進去。故只有第一句成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-ushiro",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "behind; the back",
+    "sentence": "次の文のうち、「後ろ」の使い方が最も適切なものはどれか。",
+    "english": "There is a bag behind my chair.",
+    "answers": [
+      "わたしの いすの 後ろに かばんが あります。"
+    ],
+    "options": [
+      "わたしの いすの 後ろに かばんが あります。",
+      "あの 店は 後ろが 高いです。",
+      "りんごを 後ろ 食べました。",
+      "きょうは 後ろが いい 天気です。"
+    ],
+    "explanation": "正解「わたしの いすの 後ろに かばんが あります」用「Xの後ろに」表示位置在椅子背後，是後ろ的標準用法。「あの店は後ろが高いです」要表達價格貴應用「値段」，後ろ在此不通。「りんごを後ろ食べました」是時間先後，應用「あとで」，後ろ(空間)不能修飾動詞。「きょうは後ろがいい天気です」要講今天天氣應直接說「きょうはいい天気です」，後ろ在此完全不成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-motsu",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to hold, to carry",
+    "sentence": "次の文のうち、「持つ」の使い方が最も適切なものはどれか。",
+    "english": "Holding my bag in my hand, I went to the station.",
+    "answers": [
+      "かばんを 手に 持って、駅へ 行きました。"
+    ],
+    "options": [
+      "かばんを 手に 持って、駅へ 行きました。",
+      "あさ 七時に 持ちました。",
+      "ともだちと 公園を 持ちました。",
+      "この みずは とても 持ちます。"
+    ],
+    "explanation": "正解「かばんを手に持って、駅へ行きました」用「Nを持つ」表示用手拿著包包，是持つ的核心用法。「あさ七時に持ちました」要表達起床的時間動作，意思不成立，這裡需要的是別的動詞。「ともだちと公園を持ちました」要表達在公園散步或玩，持つ不能搭配公園這樣的場所做受詞。「このみずはとても持ちます」要形容水的性質(冷、好喝等)，持つ無法形容水，語意完全不通。"
+  },
+  {
+    "id": "exam-usage:n5-usage-byouki",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to be sick; illness",
+    "sentence": "次の文のうち、「病気」の使い方が最も適切なものはどれか。",
+    "english": "I took the day off school today because I was sick.",
+    "answers": [
+      "病気で きょうは 学校を 休みました。"
+    ],
+    "options": [
+      "病気で きょうは 学校を 休みました。",
+      "この りょうりは とても 病気です。",
+      "あの 山は 病気が たかいです。",
+      "あたらしい くつを 病気で 買いました。"
+    ],
+    "explanation": "正解「病気できょうは学校を休みました」用「病気で」表示因為生病而請假，是病気的典型用法。「このりょうりはとても病気です」要形容料理(好吃、辣等)，病気不能形容食物味道。「あの山は病気がたかいです」要說山的高度應用「高さ」，病気在此完全不通。「あたらしいくつを病気で買いました」要說在某地或用某種方式買鞋，病気不能當買鞋的手段或場所，語意不成立。"
+  },
+  {
+    "id": "exam-usage:n5-usage-hiroi",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "wide, spacious",
+    "sentence": "次の文のうち、「広い」の使い方が最も適切なものはどれか。",
+    "english": "This room is very spacious.",
+    "answers": [
+      "この部屋はとても広いです。"
+    ],
+    "options": [
+      "この部屋はとても広いです。",
+      "このコーヒーは広いですから、気をつけてください。",
+      "きょうは雪がふって、広いです。",
+      "この本は広いので、二時間で読めました。"
+    ],
+    "explanation": "正解「この部屋はとても広いです」中，「広い」用來形容房間的空間寬敞，搭配自然。干擾一「このコーヒーは広いです」應改用「熱い」(燙)，咖啡無法用「廣」形容。干擾二「きょうは…広いです」應改用「寒い」(冷)，天氣冷暖不會用「廣」。干擾三「この本は広いので」應改用「おもしろい」(有趣)或「やさしい」(簡單)，書能不能兩小時讀完取決於難易或趣味，而非寬廣。三個干擾雖接續正確，但語意與搭配都不成立，故唯一正解為房間句。"
+  },
+  {
+    "id": "exam-usage:n5-usage-nugu",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "to take off (clothes, shoes, etc.)",
+    "sentence": "次の文のうち、「脱ぐ」の使い方が最も適切なものはどれか。",
+    "english": "Before entering the house, you take off your shoes.",
+    "answers": [
+      "家に入る前に、くつを脱ぎます。"
+    ],
+    "options": [
+      "家に入る前に、くつを脱ぎます。",
+      "毎朝、つめたいぎゅうにゅうを脱ぎます。",
+      "図書館でおもしろい本を脱ぎました。",
+      "国の母に長い手紙を脱ぎました。"
+    ],
+    "explanation": "正解「家に入る前に、くつを脱ぎます」中，「脱ぐ」用於脫鞋，搭配自然。干擾一「ぎゅうにゅうを脱ぎます」應改用「飲む」(喝)，牛奶是用喝的。干擾二「本を脱ぎました」應改用「読む」(讀)，書是用讀的。干擾三「手紙を脱ぎました」應改用「書く」(寫)，信是用寫的。三個干擾的受詞都不能用「脫」，語意明確錯誤，故唯一正解為脫鞋句。"
+  },
+  {
+    "id": "exam-usage:n5-usage-eiga",
+    "category": "exam-usage",
+    "level": "N5",
+    "pattern": "詞彙用法",
+    "meaning": "movie, film",
+    "sentence": "次の文のうち、「映画」の使い方が最も適切なものはどれか。",
+    "english": "On the weekend I watched a movie with a friend.",
+    "answers": [
+      "週末に友達と映画を見ました。"
+    ],
+    "options": [
+      "週末に友達と映画を見ました。",
+      "のどがかわいたので、つめたい映画を飲みました。",
+      "あさ、パンとたまごと映画を食べました。",
+      "えきからうちまで映画で帰りました。"
+    ],
+    "explanation": "正解「週末に友達と映画を見ました」中，「映画」搭配「見る」(看)，是看電影的自然說法。干擾一「映画を飲みました」應改用「お茶」或「水」，喉嚨渴是喝飲料而非電影。干擾二「映画を食べました」應改用「ごはん」或「ごはん類」，早餐吃的是食物而非電影。干擾三「映画で帰りました」應改用「電車」或「バス」，從車站回家的交通工具不是電影。三個干擾的動詞與助詞都把語意鎖死，唯一成立的是看電影句。"
+  }
+]

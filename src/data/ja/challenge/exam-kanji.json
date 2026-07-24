@@ -1,0 +1,4904 @@
+[
+  {
+    "id": "exam-kanji:n1-read-kencho",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "marked, conspicuous",
+    "sentence": "近年、環境問題の影響は「顕著」に現れている。",
+    "english": "In recent years, the impact of environmental problems has become plainly evident.",
+    "answers": [
+      "けんちょ"
+    ],
+    "options": [
+      "けんちょ",
+      "けんしょ",
+      "げんちょ",
+      "けんちょう"
+    ],
+    "explanation": "「顕」音讀「けん」，「著」音讀「ちょ」→ けんちょ。「けんしょ」是清濁混淆；「げんちょ」是首字濁音；「けんちょう」是多餘的長音（撞到「県庁」）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-suikou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to carry out, to accomplish",
+    "sentence": "与えられた任務を確実に「遂行」する。",
+    "english": "To reliably carry out the task entrusted to you.",
+    "answers": [
+      "すいこう"
+    ],
+    "options": [
+      "すいこう",
+      "ついこう",
+      "ずいこう",
+      "すいぎょう"
+    ],
+    "explanation": "「遂」音讀「すい」，「行」音讀「こう」→ すいこう。「ついこう」是首字子音錯誤；「ずいこう」是「随行」（濁音化）；「すいぎょう」是「行」誤讀為「ぎょう」（修行 しゅぎょう 的類推）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-dakyou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "compromise",
+    "sentence": "この問題で安易な「妥協」はできない。",
+    "english": "On this issue, we cannot compromise lightly.",
+    "answers": [
+      "だきょう"
+    ],
+    "options": [
+      "だきょう",
+      "たきょう",
+      "だこう",
+      "だぎょう"
+    ],
+    "explanation": "「妥」音讀「だ」，「協」音讀「きょう」→ だきょう。「たきょう」是清濁混淆；「だこう」是「蛇行」（次字錯讀）；「だぎょう」是次字濁音化。"
+  },
+  {
+    "id": "exam-kanji:n1-read-anmoku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "tacit, unspoken",
+    "sentence": "チーム内には「暗黙」のルールがある。",
+    "english": "Within the team there are unspoken rules.",
+    "answers": [
+      "あんもく"
+    ],
+    "options": [
+      "あんもく",
+      "あんぼく",
+      "あんしょう",
+      "あんめい"
+    ],
+    "explanation": "「暗」音讀「あん」，「黙」音讀「もく」→ あんもく。「あんぼく」是次字濁音；「あんしょう」是「暗証／暗唱」（次字錯讀）；「あんめい」是「暗冥」類錯讀。"
+  },
+  {
+    "id": "exam-kanji:n1-read-todokooru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to stagnate, to be delayed",
+    "sentence": "作業の進行が予定より「滞って」いる。",
+    "english": "The progress of the work is running behind schedule.",
+    "answers": [
+      "とどこおって"
+    ],
+    "options": [
+      "とどこおって",
+      "とどまって",
+      "とどろいて",
+      "とどこうって"
+    ],
+    "explanation": "「滞」訓讀「とどこお-る」→ とどこおって。「とどまって」是「留まる／止まる」（同字根 とど- 但不同字）；「とどろいて」是「轟いて」（同字根，意為轟鳴）；「とどこうって」是把「こお」的母音 お 誤讀成 う 的陷阱。"
+  },
+  {
+    "id": "exam-kanji:n1-read-tsuchikau",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to cultivate (an ability, a sensibility)",
+    "sentence": "豊かな感性を「培う」教育を目指している。",
+    "english": "Aiming for an education that cultivates a rich sensibility.",
+    "answers": [
+      "つちかう"
+    ],
+    "options": [
+      "つちかう",
+      "ばいかう",
+      "つちこう",
+      "つくろう"
+    ],
+    "explanation": "「培」訓讀「つちか-う」→ つちかう。「ばいかう」是把訓讀換成音讀「ばい」的陷阱；「つちこう」是次音節母音錯誤；「つくろう」是「繕う」（修補，不同字）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-unagasu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to urge, to prompt",
+    "sentence": "改善を「促す」声が市民の間で高まっている。",
+    "english": "Among the citizens, calls for improvement are growing louder.",
+    "answers": [
+      "うながす"
+    ],
+    "options": [
+      "うながす",
+      "そくす",
+      "もよおす",
+      "せかす"
+    ],
+    "explanation": "「促」訓讀「うなが-す」→ うながす。「そくす」是直接套音讀「そく」（如「促進」）的錯讀；「もよおす」是「催す」（不同字，意思接近）；「せかす」是「急かす」（口語近義詞，不同字）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-kobamu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to refuse, to reject",
+    "sentence": "彼は最後まで提案を「拒んだ」。",
+    "english": "He refused the proposal right to the end.",
+    "answers": [
+      "こばんだ"
+    ],
+    "options": [
+      "こばんだ",
+      "ふせいだ",
+      "はばんだ",
+      "ことわった"
+    ],
+    "explanation": "「拒」訓讀「こば-む」→ こばんだ（た形）。「ふせいだ」是「防いだ」（防止，不同字）；「はばんだ」是「阻んだ」（阻擋，字形相近但訓讀不同）；「ことわった」是「断った」（拒絕，同義字但漢字不同）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-habamu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to block, to hinder",
+    "sentence": "高い壁が彼の野心を「阻む」。",
+    "english": "A high wall blocks his ambition.",
+    "answers": [
+      "はばむ"
+    ],
+    "options": [
+      "はばむ",
+      "こばむ",
+      "ふせぐ",
+      "そむ"
+    ],
+    "explanation": "「阻」訓讀「はば-む」→ はばむ。「こばむ」是「拒む」（字形相近，但拒む是「拒絕」，阻む是「阻擋」）；「ふせぐ」是「防ぐ」（不同字）；「そむ」是把音讀「そ」（如「阻止」）+ 訓尾的錯讀。"
+  },
+  {
+    "id": "exam-kanji:n1-read-tsunoru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "(of emotion) to grow stronger; to recruit",
+    "sentence": "不安が日に日に「募って」きた。",
+    "english": "The unease grew stronger day by day.",
+    "answers": [
+      "つのって"
+    ],
+    "options": [
+      "つのって",
+      "ぼって",
+      "ぼしゅうって",
+      "あつまって"
+    ],
+    "explanation": "「募」訓讀「つの-る」→ つのって（て形）。「ぼって」是直接套音讀「ぼ」的錯讀；「ぼしゅうって」是把熟語「募集」拆出讀法的陷阱；「あつまって」是「集まって」（聚集，意義接近但不同字）。注意「募る」是自他兩用：自動詞義「（情感）增強」、他動詞義「徵集」。"
+  },
+  {
+    "id": "exam-kanji:n1-read-ayatsuru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to manipulate; to handle with ease",
+    "sentence": "彼は四つの言語を自在に「操る」。",
+    "english": "He can handle four languages with ease.",
+    "answers": [
+      "あやつる"
+    ],
+    "options": [
+      "あやつる",
+      "そうる",
+      "あつる",
+      "みさおる"
+    ],
+    "explanation": "「操」訓讀「あやつ-る」→ あやつる。「そうる」是直接套音讀「そう」（如「操作」）的錯讀；「あつる」是縮短訓讀的造詞陷阱；「みさおる」是把名詞「操」（みさお＝節操）誤當動詞訓讀。"
+  },
+  {
+    "id": "exam-kanji:n1-read-tainou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "delinquency / falling behind on (payments)",
+    "sentence": "家賃の「滞納」が三ヶ月続いている。",
+    "english": "The rent has been in arrears for three months.",
+    "answers": [
+      "たいのう"
+    ],
+    "options": [
+      "たいのう",
+      "たいなん",
+      "たいとう",
+      "じゅうのう"
+    ],
+    "explanation": "「滞」音讀「たい」、「納」音讀「のう」→ たいのう。「たいなん」是「納」誤讀為「なん」；「たいとう」是把「納」誤套多音字的另一讀「とう」（如「出納（すいとう）」）；「じゅうのう」是把「滞」與「渋滞」的「渋（じゅう）」記混的錯位誤讀。注意 N1 也常考「滞る」的訓讀「とどこお-る」，是同字多音的典型。"
+  },
+  {
+    "id": "exam-kanji:n1-read-tekkai",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to withdraw, to retract",
+    "sentence": "彼は前言を「撤回」した。",
+    "english": "He retracted what he had said earlier.",
+    "answers": [
+      "てっかい"
+    ],
+    "options": [
+      "てっかい",
+      "てつかい",
+      "ちょっかい",
+      "てっき"
+    ],
+    "explanation": "「撤」音讀「てつ」＋ 「回」音讀「かい」，連音促音化後 → てっかい。「てつかい」是漏掉促音的錯讀；「ちょっかい」是不相關的常見詞（騷擾義）陷阱；「てっき」是「回」誤為「き」。"
+  },
+  {
+    "id": "exam-kanji:n1-read-koumyou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "clever, ingenious",
+    "sentence": "犯人の「巧妙」な手口に警察は手を焼いている。",
+    "english": "The criminal's clever methods are giving the police a hard time.",
+    "answers": [
+      "こうみょう"
+    ],
+    "options": [
+      "こうみょう",
+      "たくみょう",
+      "こうびょう",
+      "きゅうみょう"
+    ],
+    "explanation": "「巧」音讀「こう」＋ 「妙」音讀「みょう」→ こうみょう。「たくみょう」是「巧」混入訓讀「たくみ」（巧み）的錯讀；「こうびょう」是「妙」受同聲旁字「秒（びょう）」類推的誤讀；「きゅうみょう」是「巧」與形近字「朽（きゅう）」混淆的誤讀。"
+  },
+  {
+    "id": "exam-kanji:n1-read-katayoru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to be biased, to be one-sided",
+    "sentence": "意見が一方に「偏らない」よう、複数の専門家に意見を聞いた。",
+    "english": "To keep opinions from leaning to one side, they consulted several experts.",
+    "answers": [
+      "かたよらない"
+    ],
+    "options": [
+      "かたよらない",
+      "へんよらない",
+      "かたまらない",
+      "へんらない"
+    ],
+    "explanation": "「偏」訓讀「かたよ-る」→ かたよらない（ない形）。「へんよらない」是直接套音讀「へん」（如「偏見」）的錯讀；「かたまらない」是「固まらない」（凝固，訓讀接近但不同字）；「へんらない」是音讀＋無訓尾的陷阱。"
+  },
+  {
+    "id": "exam-kanji:n1-read-sokonau",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to damage, to harm; to fail to...",
+    "sentence": "信頼を「損なう」ような行動は慎むべきだ。",
+    "english": "You should refrain from any behavior that would damage trust.",
+    "answers": [
+      "そこなう"
+    ],
+    "options": [
+      "そこなう",
+      "そんなう",
+      "そこわす",
+      "うしなう"
+    ],
+    "explanation": "「損」訓讀「そこ-なう」→ そこなう。「そんなう」是直接套音讀「そん」（如「損失」）的錯讀；「そこわす」是訓尾「なう」誤為「わす」；「うしなう」是「失う」（失去，同義字但不同字）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-shitau",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to admire, to yearn for",
+    "sentence": "彼は今でも亡き恩師を心から「慕って」いる。",
+    "english": "Even now he yearns from the bottom of his heart for his late mentor.",
+    "answers": [
+      "したって"
+    ],
+    "options": [
+      "したって",
+      "ぼって",
+      "おもって",
+      "あがめって"
+    ],
+    "explanation": "「慕」訓讀「した-う」→ したって（て形）。「ぼって」是直接套音讀「ぼ」（如「思慕」）的錯讀；「おもって」是「思って」（不同字）；「あがめって」是把「崇める（あがめる）」混入的造詞陷阱。"
+  },
+  {
+    "id": "exam-kanji:n1-read-ninau",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to bear, to shoulder (responsibility)",
+    "sentence": "若い世代が次の時代を「担う」のだ。",
+    "english": "It is the younger generation who will carry the next era.",
+    "answers": [
+      "になう"
+    ],
+    "options": [
+      "になう",
+      "かたぐう",
+      "たんがう",
+      "せおう"
+    ],
+    "explanation": "「担」訓讀「にな-う」→ になう。「かたぐう」是把「肩（かた）」混入的造詞陷阱；「たんがう」是直接套音讀「たん」（如「担当」）的錯讀；「せおう」是「背負う」（同義字但不同字）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-moukeru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to establish, to set up",
+    "sentence": "新しい部署を社内に「設ける」予定だ。",
+    "english": "They plan to set up a new department within the company.",
+    "answers": [
+      "もうける"
+    ],
+    "options": [
+      "もうける",
+      "せつける",
+      "もとめる",
+      "そなえる"
+    ],
+    "explanation": "「設」訓讀「もう-ける」→ もうける。「せつける」是直接套音讀「せつ」（如「設置」）的錯讀；「もとめる」是「求める」（不同字）；「そなえる」是「備える」（同義字但不同字）。注意同音字「儲ける」（賺錢）讀法相同但漢字不同。"
+  },
+  {
+    "id": "exam-kanji:n1-read-hedataru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to be distant, to be separated / differ",
+    "sentence": "故郷から遠く「隔たった」場所で暮らしている。",
+    "english": "He lives in a place far removed from his hometown.",
+    "answers": [
+      "へだたった"
+    ],
+    "options": [
+      "へだたった",
+      "へだてた",
+      "へだまった",
+      "かくたった"
+    ],
+    "explanation": "「隔」訓讀「へだ-たる」（自動詞）→ へだたった（た形）。「へだてた」是「隔てた」（他動詞「隔開」，訓讀對但語幹不同）；「へだまった」是訓尾誤；「かくたった」是直接套音讀「かく」（如「隔離」）的錯讀。「隔たる／隔てる」是自他成對動詞。"
+  },
+  {
+    "id": "exam-kanji:n1-read-makanau",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to cover (costs), to provide for",
+    "sentence": "彼は奨学金で生活費を「賄って」いる。",
+    "english": "He covers his living expenses with a scholarship.",
+    "answers": [
+      "まかなって"
+    ],
+    "options": [
+      "まかなって",
+      "わいろって",
+      "おぎなって",
+      "やしなって"
+    ],
+    "explanation": "「賄」訓讀「まかな-う」→ まかなって（て形）。「わいろって」是把「賄賂（わいろ）」當動詞訓讀的陷阱（賄賂是名詞）；「おぎなって」是「補って」（補足，同義字但不同字）；「やしなって」是「養って」（撫養，相關但不同字）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-ichijirushii",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "remarkable, striking",
+    "sentence": "技術の進歩が「著しい」業界では、常に学び続ける必要がある。",
+    "english": "In an industry where technological progress is remarkable, you have to keep learning constantly.",
+    "answers": [
+      "いちじるしい"
+    ],
+    "options": [
+      "いちじるしい",
+      "ちょしい",
+      "あらわしい",
+      "めずらしい"
+    ],
+    "explanation": "「著」訓讀「いちじる-しい」→ いちじるしい。「ちょしい」是直接套音讀「ちょ」（如「著名」）的錯讀；「あらわしい」是把「著す（あらわす）」的訓讀套形容詞語尾的造詞錯誤；「めずらしい」是「珍しい」（不同字）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-sukoyaka",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "healthy, in good health",
+    "sentence": "子供たちは「健やか」に育っている。",
+    "english": "The children are growing up healthy.",
+    "answers": [
+      "すこやか"
+    ],
+    "options": [
+      "すこやか",
+      "けんやか",
+      "けんこうやか",
+      "おだやか"
+    ],
+    "explanation": "「健」訓讀「すこ-やか」→ すこやか。「けんやか」是直接套音讀「けん」（如「健康」）的錯讀；「けんこうやか」是把熟語「健康」拆出來再加訓尾的陷阱；「おだやか」是「穏やか」（不同字，平穩）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-azayaka",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "vivid, brilliant",
+    "sentence": "夕日が空を「鮮やか」に染めていた。",
+    "english": "The setting sun dyed the sky in vivid colors.",
+    "answers": [
+      "あざやか"
+    ],
+    "options": [
+      "あざやか",
+      "せんやか",
+      "あらやか",
+      "つややか"
+    ],
+    "explanation": "「鮮」訓讀「あざ-やか」→ あざやか。「せんやか」是直接套音讀「せん」（如「新鮮」）的錯讀；「あらやか」是「新やか」式的造詞陷阱；「つややか」是「艶やか」（光澤，不同字）。"
+  },
+  {
+    "id": "exam-kanji:n1-read-itsuwaru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to falsify, to deceive",
+    "sentence": "経歴を「偽って」就職するのは犯罪だ。",
+    "english": "Getting a job by falsifying your résumé is a crime.",
+    "answers": [
+      "いつわって"
+    ],
+    "options": [
+      "いつわって",
+      "ぎって",
+      "あざむいて",
+      "だまして"
+    ],
+    "explanation": "「偽」訓讀「いつわ-る」→ いつわって（て形）。「ぎって」是直接套音讀「ぎ」（如「偽物」）的錯讀；「あざむいて」是近義動詞「欺く（あざむく）」的て形，並非「偽る」的讀音；「だまして」是近義動詞「騙す（だます）」的て形，同樣不是「偽」字的訓讀。"
+  },
+  {
+    "id": "exam-kanji:n1-read-hazumu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to bounce; (of a conversation or mood) to liven up",
+    "sentence": "話が「弾んで」、つい時間を忘れてしまった。",
+    "english": "The conversation got lively and we lost track of time.",
+    "answers": [
+      "はずんで"
+    ],
+    "options": [
+      "はずんで",
+      "だんで",
+      "たまんで",
+      "とんで"
+    ],
+    "explanation": "「弾」訓讀「はず-む」→ はずんで（て形）。「だんで」是直接套音讀「だん」（如「爆弾」）的錯讀；「たまんで」是把名詞「弾（たま＝彈丸）」當動詞訓讀的陷阱；「とんで」是「飛んで」（不同字）。注意「弾む」可接「話／ボール／体／心」等廣泛主語。"
+  },
+  {
+    "id": "exam-kanji:n1-vocab-kobamu-cdx",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to refuse",
+    "sentence": "彼は最後まで条件の変更を「拒む」姿勢を崩さなかった。",
+    "english": "He never wavered, right to the end, in his stance of refusing to change the conditions.",
+    "answers": [
+      "こばむ"
+    ],
+    "options": [
+      "こばむ",
+      "はばむ",
+      "そむく",
+      "ふせぐ"
+    ],
+    "explanation": "「拒」訓讀「こば-む」→ こばむ。「はばむ」是「阻む」（阻擋、妨礙，字形相近但訓讀不同）；「そむく」是「背く」（違背、背叛，不同字）；「ふせぐ」是「防ぐ」（防止，不同字）。表「拒絕」的「拒む」讀作 こばむ。"
+  },
+  {
+    "id": "exam-kanji:reinforce-yomi-todokooru-2",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to stall, be delayed",
+    "sentence": "申請が一部の部署で「滞る」と、全体の承認スケジュールにも影響が出る。",
+    "english": "If an application stalls in some departments, the overall approval schedule is affected too.",
+    "answers": [
+      "とどこおる"
+    ],
+    "options": [
+      "とどこおる",
+      "とどまる",
+      "たちどまる",
+      "とどける"
+    ],
+    "explanation": "「滞」訓讀「とどこお-る」→ とどこおる，指手續、付款的進行受阻而停滯。「とどまる」是「留まる／止まる」（停留，同字根 とど- 但不同字）；「たちどまる」是「立ち止まる」（停下腳步，不同字）；「とどける」是「届ける」（送達，同字根的混淆陷阱）。"
+  },
+  {
+    "id": "exam-kanji:reinforce-yomi-shitau-1",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to be admired, be beloved",
+    "sentence": "その医師は誠実な人柄で、地域の人々から長く「慕われて」きた。",
+    "english": "That doctor, being sincere by nature, was long beloved by the people of the community.",
+    "answers": [
+      "したわれて"
+    ],
+    "options": [
+      "したわれて",
+      "うやまわれて",
+      "おそれられて",
+      "ねたまれて"
+    ],
+    "explanation": "「慕」訓讀「した-う」，受身形「慕われて」→ したわれて。「うやまわれて」是「敬われて」（被尊敬，近義字但不同字）；「おそれられて」是「恐れられて」（被畏懼，意思相反）；「ねたまれて」是「妬まれて」（被嫉妒，意思相反）。"
+  },
+  {
+    "id": "exam-kanji:reinforce-yomi-shitau-2",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to yearn for, long for",
+    "sentence": "故郷を「慕う」気持ちは、何年海外で暮らしても薄れなかった。",
+    "english": "The feeling of longing for one's hometown did not fade no matter how many years I lived abroad.",
+    "answers": [
+      "したう"
+    ],
+    "options": [
+      "したう",
+      "ねがう",
+      "うたう",
+      "さそう"
+    ],
+    "explanation": "「慕」訓讀「した-う」→ したう，亦可用於懷念故鄉或往昔。「ねがう」是「願う」（祈願）；「うたう」是「歌う／謳う」（歌詠，韻母近似的陷阱）；「さそう」是「誘う」（邀約），三者皆不同字。"
+  },
+  {
+    "id": "exam-kanji:issue79-yomi-shitatteiru-teacher",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to admire / hold dear",
+    "sentence": "卒業後も、多くの学生がその先生を「慕っている」。",
+    "english": "Even after graduating, many students still hold that teacher in admiration.",
+    "answers": [
+      "したっている"
+    ],
+    "options": [
+      "したっている",
+      "したがっている",
+      "うやまっている",
+      "あこがれている"
+    ],
+    "explanation": "「慕う」訓讀「した-う」，「慕っている」讀作「したっている」。「したがっている」是「従っている」（順從）；「うやまっている」是「敬っている」（尊敬）；「あこがれている」是「憧れている」（憧憬），三者皆為別字的讀音，唯「したっている」正確。"
+  },
+  {
+    "id": "exam-kanji:reinforce-stubborn-kanji-zengen",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "gradual decline",
+    "sentence": "人口は十年前をピークに「漸減」している。",
+    "english": "The population, peaking ten years ago, is gradually declining.",
+    "answers": [
+      "ぜんげん"
+    ],
+    "options": [
+      "ぜんげん",
+      "ざんげん",
+      "ぜんけん",
+      "ぜんしょう"
+    ],
+    "explanation": "「漸減」讀作「ぜんげん」，指一點一點地減少。「ざんげん」是把「漸」誤讀成「ざん」的語頭誤讀；「ぜんけん」是把後半「減（げん）」清濁讀錯；「ぜんしょう」是混入「減少（げんしょう）」等別的語形。唯「ぜんげん」正確。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-hakanai",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "fleeting and ephemeral, gone in an instant",
+    "sentence": "夜空に開いた花火の光は「儚い」からこそ、心に深く残るのだと思う。",
+    "english": "Looking up on a summer night at fireworks that bloom and vanish in an instant, moved that their beauty is so touching precisely because it is fleeting.",
+    "answers": [
+      "はかない"
+    ],
+    "options": [
+      "はかない",
+      "はがない",
+      "むなしい",
+      "せつない"
+    ],
+    "explanation": "「儚い」讀作「はかない」,意為短暫虛幻、轉瞬即逝。「はがない」把第二音節濁化,並非此字的讀法;「むなしい」是近義形容詞「虚しい」的讀音、「せつない」是近義形容詞「切ない」的讀音,語感相近但都不是「儚い」的讀法,故唯一正解為「はかない」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-hisomu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to lurk, to lie hidden (concealed within, not showing)",
+    "sentence": "優しい言葉の裏に「潜む」執着に、彼女はようやく気づいた。",
+    "english": "She finally noticed the obsession lurking behind those gentle words.",
+    "answers": [
+      "ひそむ"
+    ],
+    "options": [
+      "ひそむ",
+      "しずむ",
+      "せんむ",
+      "もぐる"
+    ],
+    "explanation": "「潜む」讀作「ひそむ」,指某種事物隱藏、潛藏於內部不外顯,此處形容執著潛伏在溫柔背後。「しずむ」是近形漢字「沈む」(下沉)的讀音,語境不成立;「せんむ」是把音讀「せん」(如「潜入」)誤套進訓讀;「もぐる」是同一個「潜」字的另一訓讀,但那是「潜る」的讀法,送假名「む」已寫明,在此不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-norou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to curse, to damn (to bear a grudge against a person or fate)",
+    "sentence": "彼を奪った運命を「呪う」ほど、その想いは深く濁っていった。",
+    "english": "So deep that it made her want to curse the fate that took him away—this feeling grew ever more clouded.",
+    "answers": [
+      "のろう"
+    ],
+    "options": [
+      "のろう",
+      "じゅう",
+      "いわう",
+      "とむらう"
+    ],
+    "explanation": "「呪う」讀作「のろう」,意為詛咒、對命運懷恨,符合此處對奪走戀人之命運的怨恨。「じゅう」是把音讀「じゅ」(如「呪文」)誤接上送假名的錯讀;「いわう」是形近字「祝う」的讀音,「呪」與「祝」偏旁相近但意思正相反,語境也不成立;「とむらう」是「弔う」的讀音,同屬生死場景的詞,但不是「呪」字的訓讀。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kattou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "(inner) conflict, contradiction and struggle",
+    "sentence": "離れたいのに離れられない「葛藤」に、夜ごと胸を締めつけられた。",
+    "english": "Wanting to leave but unable to—this inner conflict tightens the chest every night.",
+    "answers": [
+      "かっとう"
+    ],
+    "options": [
+      "かっとう",
+      "かつとう",
+      "がっとう",
+      "かつどう"
+    ],
+    "explanation": "「葛藤」讀作「かっとう」,指內心相反欲求並存而難以取捨的矛盾,此處正是想離開卻離不開的心理糾葛。「かつとう」漏掉促音;「がっとう」首音誤加濁音;「かつどう」是近形熟語「活動」的讀音,語境不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-mujun",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "contradiction; inconsistency, self-contradiction",
+    "sentence": "天使でいたいのに堕ちたいと願う自分の「矛盾」を、誰にも見せないまま抱えている。",
+    "english": "A dark-themed inner monologue: wanting to be an angel yet yearning to fall, keeping this tension hidden deep in one's heart.",
+    "answers": [
+      "むじゅん"
+    ],
+    "options": [
+      "むじゅん",
+      "むしゅん",
+      "ぼうじゅん",
+      "むじゅう"
+    ],
+    "explanation": "「矛盾」讀作「むじゅん」。「矛」音讀為む、「盾」音讀為じゅん。干擾項「むしゅん」把濁音じゅ誤清化為しゅ;「ぼうじゅん」把「矛」誤讀成形近的「ぼう」;「むじゅう」把語尾ん誤拉成長音う,均非此詞讀法。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-shoudou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "impulse; a strong urge that can't be held back for a moment",
+    "sentence": "甘い言葉の奥に潜む毒へ手を伸ばしたくなる「衝動」を、夜ごと懸命に抑え込んでいる。",
+    "english": "A sweet-yet-poisonous dark atmosphere: night after night suppressing the urge to reach out and touch a dangerous temptation.",
+    "answers": [
+      "しょうどう"
+    ],
+    "options": [
+      "しょうどう",
+      "しょどう",
+      "しょうとう",
+      "じょうどう"
+    ],
+    "explanation": "「衝動」讀作「しょうどう」。「衝」音讀為「しょう」(含長音)、「動」音讀為「どう」。干擾項「しょどう」脫落了長音「う」;「しょうとう」把濁音「どう」誤清化為「とう」;「じょうどう」把「しょう」誤濁化為「じょう」,皆不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kirameku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to sparkle, to shine and glitter",
+    "sentence": "君のいない夜空に「煌めく」星屑を、ただひとつの願いのように数えていたい。",
+    "english": "In a night sky without you, counting the sparkling stardust as if it were your one and only wish.",
+    "answers": [
+      "きらめく"
+    ],
+    "options": [
+      "きらめく",
+      "ひらめく",
+      "ざわめく",
+      "うごめく"
+    ],
+    "explanation": "「煌めく」讀作「きらめく」，正貼合星屑在夜空閃爍生輝的意象。其餘干擾項讀音相近、字尾同為「めく」：「ひらめく」「ざわめく」「うごめく」皆與「煌」字無對應，代回句中唯有「きらめく」自然成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-nijimu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "(of liquid/light) to blur, to bleed, to become hazy",
+    "sentence": "涙で「滲む」プラネタリウムの光は、もう届かない夢のようだろうか。",
+    "english": "The planetarium's light, blurred by tears—is it perhaps like a dream that can no longer be reached?",
+    "answers": [
+      "にじむ"
+    ],
+    "options": [
+      "にじむ",
+      "ひそむ",
+      "うらむ",
+      "からむ"
+    ],
+    "explanation": "「滲む」讀作「にじむ」,指光因淚水而暈開、滲染顯得模糊,契合「涙で光が滲む」的抒情畫面。干擾項「ひそむ(潜む/潛藏)」表示隱匿不現,與光暈染開來的意象相反;「うらむ(恨む/怨恨)」是情緒動詞,主語不可為光;「からむ(絡む/纏繞、糾纏)」指交纏,光線在此並非互相纏繞。逐一代回,僅「にじむ」描述光暈染成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-samayou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to wander, to roam, to drift",
+    "sentence": "行く先も知らぬまま銀河の果てを「彷徨う」流れ星に、わたしはなりたい。",
+    "english": "I want to become that shooting star drifting and wandering at the edge of the galaxy, its destination unknown.",
+    "answers": [
+      "さまよう"
+    ],
+    "options": [
+      "さまよう",
+      "ただよう",
+      "うるおう",
+      "つくろう"
+    ],
+    "explanation": "「彷徨う」讀作「さまよう」,意為無目的地徘徊、漂泊,正合「行く先も知らぬまま果てを彷徨う」的流浪意象。干擾項「ただよう(漂う/飄盪)」雖語意相近,卻是「漂」字的讀音,不能當「彷徨」的讀法(且本句強調無目的遊走而非隨波飄浮);「うるおう(潤う/滋潤)」與漂泊無關;「つくろう(繕う/修補、掩飾)」意思完全不同。唯有「さまよう」為「彷徨う」之正讀。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-matataku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to twinkle; to blink",
+    "sentence": "遠い夜空で「瞬く」星のように、あなたの名を呼びたい。",
+    "english": "Gazing at the night sky, entrusting one's wish to the twinkling starlight.",
+    "answers": [
+      "またたく"
+    ],
+    "options": [
+      "またたく",
+      "まだたく",
+      "しゅんく",
+      "きらめく"
+    ],
+    "explanation": "「瞬く」在此意為星光忽明忽暗地閃爍,讀作「またたく」。干擾項「まだたく」是第二音誤濁;「しゅんく」是把音讀「しゅん」(如「一瞬」)誤接上送假名;「きらめく」是近義動詞「煌めく」的讀音,同樣形容星光閃耀,但不是「瞬」字的讀法,故唯一正解為「またたく」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-furuu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to rouse, to summon up (courage, etc.), to wield (strength)",
+    "sentence": "今日のライブは仲間が見てる、ここで勇気を「奮う」しかないと、汗まみれの僕は前を向いた。",
+    "english": "At the concert, with his bandmates watching, the protagonist summons up his last bit of courage and gives it his all.",
+    "answers": [
+      "ふるう"
+    ],
+    "options": [
+      "ふるう",
+      "うばう",
+      "ふるまう",
+      "ふるえる"
+    ],
+    "explanation": "「奮う」讀作「ふるう」,意為振奮、鼓起、發揮。「うばう」是形近字「奪う」的讀音,「奮」與「奪」字形極近但語意相反;「ふるまう」是「振る舞う」的讀音、「ふるえる」是「震える」的讀音,同屬「ふる」語感的詞卻各有其字,皆非「奮う」的讀法。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-idomu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to challenge, to take on (difficulties, etc.)",
+    "sentence": "あの夢の頂きに、もう一度本気で「挑む」と決めたあの夜、僕らは駆け上がる覚悟を交わした。",
+    "english": "That night, the protagonist and his companions resolved to earnestly race once more toward the summit of their dream.",
+    "answers": [
+      "いどむ"
+    ],
+    "options": [
+      "いどむ",
+      "いとむ",
+      "のぞむ",
+      "ちょうむ"
+    ],
+    "explanation": "「挑む」讀作「いどむ」,意為挑戰、發起進攻。「いとむ」清音化;「のぞむ」是近義動詞「臨む」的讀音,「頂に臨む」與「頂に挑む」語意相近但字不同;「ちょうむ」是把音讀「ちょう」(如「挑戦」)誤接上送假名,均非正確讀音。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kidou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "orbit; the right track, a course of motion",
+    "sentence": "幾度も崩れては立ち上がり、わたしたちはようやく自分の「軌道」へと帰っていく。",
+    "english": "After crumbling and being reborn again and again, they finally return to the path that belongs to them.",
+    "answers": [
+      "きどう"
+    ],
+    "options": [
+      "きどう",
+      "きとう",
+      "ぎどう",
+      "けいどう"
+    ],
+    "explanation": "「軌道」讀作「きどう」,指運行的路線、正軌。干擾「きとう」少了濁音(且為「祈祷」之音)、「ぎどう」首音誤濁、「けいどう」誤把「軌」當「径」類字音,在此語境皆不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-senkou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "flash of light; a burst of intense light in an instant",
+    "sentence": "灰の底から跳ね上がった瞬間、夜明けを切り裂く一筋の「閃光」になりたかった。",
+    "english": "At the moment of springing up from the depths of the ashes, wanting only to become a single ray of light tearing through the dawn.",
+    "answers": [
+      "せんこう"
+    ],
+    "options": [
+      "せんこう",
+      "せんごう",
+      "ぜんこう",
+      "せんこ"
+    ],
+    "explanation": "「閃光」讀作「せんこう」。干擾項「せんごう」尾音誤濁、「ぜんこう」首音誤濁、「せんこ」缺長音,皆不成立,只有「せんこう」正確。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-tsubasa",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "wings; pinions",
+    "sentence": "焦げついた過去さえ風に変えて、わたしは新しい「翼」を広げて空へ駆け上がる。",
+    "english": "Turning even the scorched past into wind, spreading brand-new wings and racing up into the sky.",
+    "answers": [
+      "つばさ"
+    ],
+    "options": [
+      "つばさ",
+      "つばめ",
+      "つるぎ",
+      "つぼみ"
+    ],
+    "explanation": "「翼」訓讀作「つばさ」,意為翅膀。干擾「つばめ」為「燕」、「つるぎ」為「剣」、「つぼみ」為「蕾」,皆是近形或同氛圍的別字之讀,在「展開飛向天空」的語境下唯有「つばさ」成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-hitomi",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "pupil; eyes",
+    "sentence": "涙をぬぐったその「瞳」には、もう迷いはなく、闇を貫くほどの強い光が宿っていた。",
+    "english": "After she wiped away her tears, her eyes held no more hesitation—only a firm light strong enough to pierce the darkness.",
+    "answers": [
+      "ひとみ"
+    ],
+    "options": [
+      "ひとみ",
+      "ひどみ",
+      "ひとめ",
+      "ひだみ"
+    ],
+    "explanation": "「瞳」訓讀為「ひとみ」，指眼眸、瞳孔。「ひどみ」是濁音化的誤讀；「ひとめ」是「一目」的讀音，意思與字形不符；「ひだみ」為近形捏造讀音，均不成立。語境描述拭淚後眼中的光芒，唯有「ひとみ」成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-chikau",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to swear; to vow",
+    "sentence": "大切な人を必ず守り抜くと、星空の下で彼女は静かに「誓う」のだった。",
+    "english": "Under the starry sky she quietly made a vow to protect, no matter what, the person she cherishes most.",
+    "answers": [
+      "ちかう"
+    ],
+    "options": [
+      "ちかう",
+      "ちがう",
+      "ちこう",
+      "ちかる"
+    ],
+    "explanation": "「誓う」訓讀為「ちかう」。「ちがう」是「違う」的讀音（濁音之差）；「ちこう」為長音化的誤讀；「ちかる」為近形捏造讀音，皆非「誓う」的正確讀法，唯「ちかう」成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kuyamu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to regret; to feel remorse",
+    "sentence": "転んで遅れたあの日を「悔やむ」より、今すぐ立ち上がって走り出したい。",
+    "english": "After tripping and arriving late, rather than dwelling on regret you'd rather get right back up and start running.",
+    "answers": [
+      "くやむ"
+    ],
+    "options": [
+      "くやむ",
+      "くゆむ",
+      "くいやむ",
+      "かいやむ"
+    ],
+    "explanation": "「悔やむ」讀作「くやむ」,意為懊悔、後悔。干擾項中「くゆむ」是把第二音節誤讀為近形假名、「くいやむ」是與同字動詞「悔いる(くいる)」混淆拼出的形、「かいやむ」是把音讀「かい」(如「後悔」)誤混進訓讀;三者皆非該字讀音,語境裡只有「くやむ」成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-sasayaku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to speak softly; to whisper",
+    "sentence": "このままでいいじゃないかと、怠けたいわたしの内側で誰かが甘く「囁く」夜は長い。",
+    "english": "On a conflicted night of feeling that life is fine yet wanting to slack off, it's as if a voice inside is gently egging you on.",
+    "answers": [
+      "ささやく"
+    ],
+    "options": [
+      "ささやく",
+      "さざやく",
+      "つぶやく",
+      "ささめく"
+    ],
+    "explanation": "「囁く」讀作「ささやく」,意為低聲耳語。「さざやく」清濁有誤;「つぶやく」是近義動詞「呟く」的讀音,指低聲自語;「ささめく」是文語感的近義詞(一般寫作「私語く」),兩者都不是「囁く」的讀法,故唯一正解為「ささやく」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kodou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "(the) heartbeat; a throbbing",
+    "sentence": "誰かの先入観に揺さぶられそうになるたび、胸の奥で確かに刻まれ続ける「鼓動」に手を当て、これだけは本物だと信じ直した。",
+    "english": "Whenever I'm about to be swayed by others' preconceptions, I place my hand on the heartbeat that keeps beating steadily deep in my chest, and once again convince myself: this, at least, is real.",
+    "answers": [
+      "こどう"
+    ],
+    "options": [
+      "こどう",
+      "ごどう",
+      "ことう",
+      "こどお"
+    ],
+    "explanation": "「鼓動」讀作「こどう」,指心臟的跳動。干擾項「ごどう」是首音濁化錯誤;「ことう」未將第二字濁化(「動」此處讀どう非とう);「こどお」是長音寫法錯誤(應為どう非どお)。語境「胸の奥で刻まれ続ける」明確指心跳,唯有こどう成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-tsumugu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to spin (thread); to weave (words, memories)",
+    "sentence": "遠い星にだけ届くようにと、過ぎた日々の記憶を一つずつ言葉に「紡ぐ」夜があった。",
+    "english": "Alone, turning bygone days into words and sending them toward a distant, unreachable star.",
+    "answers": [
+      "つむぐ"
+    ],
+    "options": [
+      "つむぐ",
+      "つもぐ",
+      "つぐむ",
+      "つむる"
+    ],
+    "explanation": "「紡ぐ」讀作「つむぐ」，本義為把纖維捻成線，引申為將語言、回憶細細編織起來，呼應把思念化作話語寄向遠星的情境。「つぐむ」是「噤む」（閉口不言）、「つむる」是「瞑る」（閉眼）、「つもぐ」是把中間的「む」誤讀成母音相近的「も」，皆與此語境不符，故唯一正解為「つむぐ」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-itoshii",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "beloved; dear and precious",
+    "sentence": "何光年も隔てた先にいる人を、それでも「愛しい」と呼べることだけが救いだった。",
+    "english": "Even separated by light-years, still thinking of that distant person and treating this feeling as one's only comfort.",
+    "answers": [
+      "いとしい"
+    ],
+    "options": [
+      "いとしい",
+      "いやしい",
+      "いどしい",
+      "おしい"
+    ],
+    "explanation": "「愛しい」讀作「いとしい」，表示對某人深切的憐愛與珍重，契合相隔遙遠仍滿懷思念的情境。「いやしい」是「卑しい」（卑賤、貪婪）為反義語感、「おしい」是「惜しい」（可惜）、「いどしい」把清音「と」誤濁化成「ど」，皆不成立，故唯一正解為「いとしい」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-uzumaku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to swirl like a whirlpool; to surge and spiral",
+    "sentence": "台風の影響で、川の水が激しく「渦巻く」のが見えた。",
+    "english": "Because of the typhoon, you could see the river water surging and swirling violently in whirlpools.",
+    "answers": [
+      "うずまく"
+    ],
+    "options": [
+      "うずまく",
+      "うずめく",
+      "うすまく",
+      "うずわく"
+    ],
+    "explanation": "「渦巻く」讀作「うずまく」,意為如漩渦般翻騰、盤旋洶湧。「渦」訓讀為「うず」,「巻く」為「まく」。干擾項「うずめく」「うすまく」「うずわく」皆非此詞的正確語形:「うずめく」尾音作「めく」、「うすまく」少了濁音、「うずわく」中段作「わく」,三者在語境中皆不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kakeru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to run; to dash",
+    "sentence": "始業のチャイムが鳴り終えた今、後悔より先に脚が動き、息を切らしながら教室へ「駆ける」自分が、不思議と誇らしかった。",
+    "english": "The class bell has only just finished ringing, and rather than regret, my legs move first; running toward the classroom out of breath, I feel strangely proud of myself.",
+    "answers": [
+      "かける"
+    ],
+    "options": [
+      "かける",
+      "ぬける",
+      "かげる",
+      "かかる"
+    ],
+    "explanation": "「駆ける」讀作「かける」，意為奔跑、疾馳。干擾項:「ぬける」對應「抜ける」(穿過/脫落);「かげる」對應「陰る」(轉暗/蒙上陰影);「かかる」對應「掛かる」等(花費/掛上);三者皆為他字之讀音，於本句語境不成立。只有「かける」在此語境成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-saku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to tear apart; to drive a wedge between",
+    "sentence": "二人の仲を「裂く」ような根も葉もない噂が、いつの間にか広まっていた。",
+    "english": "A baseless rumor, one strong enough to drive the two apart, had spread before anyone knew it.",
+    "answers": [
+      "さく"
+    ],
+    "options": [
+      "さく",
+      "ぬく",
+      "わく",
+      "はく"
+    ],
+    "explanation": "「裂く」讀作「さく」，原意為撕開、撕裂，「二人の仲を裂く」是慣用表現，指離間、拆散兩人的關係。干擾「ぬく」是「抜く」、「わく」是「湧く／沸く」、「はく」是「履く／吐く」的讀音，皆非「裂」字的讀法，在此語境也不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-hajikeru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to burst; to snap open; (of light or a smile) to burst forth and bloom",
+    "sentence": "夜空に打ち上がった光が一斉に「弾ける」その一瞬、胸の高鳴りも溢れ出した。",
+    "english": "In the instant the brilliant lights burst forth all at once in the night sky, the pounding in my heart overflowed as well.",
+    "answers": [
+      "はじける"
+    ],
+    "options": [
+      "はじける",
+      "はぜける",
+      "ほどける",
+      "くだける"
+    ],
+    "explanation": "「弾ける」讀作「はじける」，意為迸開、綻放迸發，呼應光芒在夜空一齊炸開的絢爛瞬間。「はぜける」混用了近義詞「爆ぜる（はぜる）」的讀法，並非「弾ける」的讀音；「ほどける」是「解ける」（鬆開）；「くだける」是「砕ける」（粉碎），語境皆不成立，唯一正解為「はじける」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-sumu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "(of air, water, light) to be clear, limpid and transparent",
+    "sentence": "流れ星が消えたあと、夜空が果てしなく「澄む」ほど、願いだけが胸に残った。",
+    "english": "After the shooting star vanished, the night sky grew endlessly clear, leaving only that wish behind.",
+    "answers": [
+      "すむ"
+    ],
+    "options": [
+      "すむ",
+      "にじむ",
+      "かすむ",
+      "ひずむ"
+    ],
+    "explanation": "「澄む」讀作「すむ」，意為澄澈透明，呼應流星劃過後一片清澈的夜空。「にじむ」是「滲む」（暈染滲開）、「かすむ」是「霞む」（朦朧），二者與「澄澈」語意相反；「ひずむ」是「歪む」（扭曲變形），皆不成立。四個選項皆為辭書形、互異，唯一正解為「すむ」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-seijaku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "silence; utter stillness",
+    "sentence": "深夜、ひとり夜空を見上げると、銀色の月の光が地面に降りそそぎ、街の音が消えた「静寂」の中で胸の奥がそっとほどけていった。",
+    "english": "Late at night, gazing up alone at the sky, the silvery moonlight pours down onto the ground, and in the silence where the city's sounds have vanished, something deep in my chest quietly unwinds.",
+    "answers": [
+      "せいじゃく"
+    ],
+    "options": [
+      "せいじゃく",
+      "せいせき",
+      "しずじゃく",
+      "せいじゃか"
+    ],
+    "explanation": "「静寂」唸作「せいじゃく」,指萬籟俱寂的寂靜。「せいせき」清音化錯讀且非此義;「しずじゃく」誤把「静」當訓讀;「せいじゃか」末尾濁音/清音與長音皆錯。四者僅「せいじゃく」於此夜空靜謐之境成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-iyasu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to heal; to soothe (pain)",
+    "sentence": "見えない鎖でつながった君を思いながら、こぼれ落ちた月光のかけらを拾い集めれば、ばらばらだった記憶の痛みを少しずつ「癒す」ことができる気がした。",
+    "english": "Thinking of the person bound to me by an invisible chain, I gather up the fragments of moonlight scattered on the ground, and feel I can little by little soothe the pain in my scattered memories.",
+    "answers": [
+      "いやす"
+    ],
+    "options": [
+      "いやす",
+      "いえす",
+      "ゆやす",
+      "くやす"
+    ],
+    "explanation": "「癒す」唸作「いやす」,意為療癒、撫平傷痛。「いえす」「ゆやす」「くやす」皆非「癒す」的正確讀音:「いえす」混淆相關自動詞「癒える(いえる)」且尾音錯;「ゆやす」首音誤讀;「くやす」為形近的胡亂讀法。在撫平記憶之痛的語境中,唯「いやす」成立且活用形相符。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-tadayou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to drift; to float; to waft",
+    "sentence": "終わりの見えない旅路の途中、私の周りには香の煙が静かに「漂って」いて、移ろい続ける世界の中で変わらぬ祈りだけを探していた。",
+    "english": "Midway through a journey with no visible end, incense smoke drifts quietly around me, while in this world of constant flux I search only for the one prayer that never changes.",
+    "answers": [
+      "ただよって"
+    ],
+    "options": [
+      "ただよって",
+      "とどこおって",
+      "うるおって",
+      "つくろって"
+    ],
+    "explanation": "「漂う」讀作「ただよう」,意為飄盪、漂浮、瀰漫,此處描寫香煙在空中靜靜飄散的意象,活用為「漂って(ただよって)」。干擾項:「滞って(とどこおって)」意為停滯、淤積,與煙裊裊飄散的流動感矛盾;「潤って(うるおって)」意為濕潤、滋潤,語境不成立;「繕って(つくろって)」意為修補、掩飾,與此景無關。四者活用形一致,僅「ただよって」符合香煙瀰漫的語境,為唯一正解。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-fuujiru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to seal; to shut away; to suppress (so it can't act or show)",
+    "sentence": "悪夢から目を覚ました明け方、僕は震える弱さを胸の奥に固く「封じて」、白く光る空へ一歩を踏み出した。",
+    "english": "At daybreak as the dark night ends, the protagonist wakes from a nightmare, locks his trembling weakness deep in his heart, and takes a step toward the whitening sky.",
+    "answers": [
+      "ふうじて"
+    ],
+    "options": [
+      "ふうじて",
+      "ほうじて",
+      "ふうして",
+      "ぶうじて"
+    ],
+    "explanation": "「封じる」唸作「ふうじる」,此處活用為「封じて」即「ふうじて」,意為把脆弱壓制、封鎖在心底。四個選項都保留相同的送假名「〜て」,只在「封」字的音上設陷阱:「ほうじて」把首音「ふ」誤讀成「ほ」;「ふうして」把濁音「じ」清音化成「し」;「ぶうじて」把首音濁化成「ぶ」。三者皆非「封じる」的正確讀音,唯一正解為「ふうじて」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-sasageru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to offer up; to devote, dedicate",
+    "sentence": "嘘をつく大人にはなりたくないから、まっすぐな気持ちをそのまま君に「捧げる」と決めた。",
+    "english": "Because I don't want to become an adult who lies, I've decided to dedicate my honest feelings to you just as they are.",
+    "answers": [
+      "ささげる"
+    ],
+    "options": [
+      "ささげる",
+      "さざげる",
+      "ささける",
+      "しさげる"
+    ],
+    "explanation": "「捧げる」讀作「ささげる」,意為「獻上、奉獻」,此處指把真誠的心意奉獻交付給對方。四個選項都保留相同的送假名「〜げる」,只在前段設陷阱:「さざげる」把第二音「さ」誤濁化成「ざ」;「ささける」把濁音「げ」清音化成「け」;「しさげる」把首音「さ」誤讀成「し」。三者皆非「捧げる」的正確讀音,唯一正解為「ささげる」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kirihiraku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to open up, pioneer, carve out (a path)",
+    "sentence": "目の前の高い壁に体当たりした俺は、誰も通ったことのない荒れ地に、自分の手で一本の道を「切り開く」と決めた。",
+    "english": "Having thrown myself against the high wall before me, I resolved to carve out a path with my own hands across barren ground where no one had ever walked.",
+    "answers": [
+      "きりひらく"
+    ],
+    "options": [
+      "きりひらく",
+      "きりびらく",
+      "きりはらく",
+      "ぎりひらく"
+    ],
+    "explanation": "「切り開く」讀作「きりひらく」,意為開闢、闖出一條路。四個選項都保留相同的「きり〜く」骨架,只在中段與首音設陷阱:「きりびらく」把「ひ」誤濁化成「び」;「きりはらく」把「ひら」誤讀成近形的「はら」;「ぎりひらく」把首音「き」誤濁化成「ぎ」。三者皆非此字的正確讀音,唯有「きりひらく」在此「在荒地硬闢出一條路」的語境下成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-gyakkyou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "adversity; difficult, unfavorable circumstances",
+    "sentence": "どんな「逆境」に置かれても、君なら必ず光をつかめると信じている。",
+    "english": "Companions at their lowest point encourage one another, firmly believing the other will pull through.",
+    "answers": [
+      "ぎゃっきょう"
+    ],
+    "options": [
+      "ぎゃっきょう",
+      "げっきょう",
+      "ぎゃくきょう",
+      "きゃっきょう"
+    ],
+    "explanation": "「逆境」讀作「ぎゃっきょう」。「逆」在此為促音化的「ぎゃっ」,「境」讀「きょう」。其餘三個只改了「逆」的音(長音化、無促音、清音化),送假名相同但讀法不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-shiren",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "trial; ordeal, test",
+    "sentence": "仲間と分け合った「試練」の日々が、今の自分を主役にしてくれた。",
+    "english": "Looking back on the hard times endured together with companions, they finally stand on a stage that is truly their own.",
+    "answers": [
+      "しれん"
+    ],
+    "options": [
+      "しれん",
+      "しえん",
+      "じれん",
+      "しれい"
+    ],
+    "explanation": "「試練」讀作「しれん」。「試」讀「し」,「練」讀「れん」。其餘三個分別把「試」濁音化、把「練」改成別的音(し→じ、れん→えん/れい),送假名一致但讀法不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-maishin",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to forge ahead, press forward boldly",
+    "sentence": "見えない明日が怖くても、君となら刺激にできる。だから僕は夢へ「邁進」する。",
+    "english": "Taking the unseen tomorrow as a thrill, pressing forward wholeheartedly toward one's dream.",
+    "answers": [
+      "まいしん"
+    ],
+    "options": [
+      "まいしん",
+      "ばいしん",
+      "まいじん",
+      "めいしん"
+    ],
+    "explanation": "「邁進」讀作「まいしん」,意為奮力向前、勇往直前。「邁」音讀為「まい」,「進」音讀為「しん」。干擾項「ばいしん」把「邁」誤讀成濁音、「まいじん」把「進」誤讀成濁音、「めいしん」則把「邁」的「まい」誤讀為母音相近的「めい」,皆非正確讀音。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-aogu",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to look up at, gaze upward",
+    "sentence": "傘を投げ捨て、紺碧の空を「仰ぐ」と、不安も少し軽くなった。",
+    "english": "Throwing aside the umbrella and looking up at the deep-blue sky, my unease eased just a little.",
+    "answers": [
+      "あおぐ"
+    ],
+    "options": [
+      "あおぐ",
+      "あうぐ",
+      "ぎょうぐ",
+      "こうぐ"
+    ],
+    "explanation": "「仰ぐ」讀作「あおぐ」,意為仰望、抬頭看。其餘三項皆保留送假名「ぐ」:「あうぐ」把「お」誤拉成「う」段音、「ぎょうぐ」是把音讀「ぎょう」(如「仰天」)誤套進訓讀、「こうぐ」是把另一個音讀「こう」(如「信仰」)誤套進訓讀,三者作為「仰ぐ」的讀音皆不成立。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-irodoru",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to color, add color to; to brighten with color, to adorn",
+    "sentence": "相談に乗っているうちに、春の日差しが部屋を「彩る」ように、わたしの胸も明るくなった。",
+    "english": "While giving someone love advice, just as spring sunlight adds color to a room, my own heart was lit up too.",
+    "answers": [
+      "いろどる"
+    ],
+    "options": [
+      "いろどる",
+      "いろとる",
+      "さいどる",
+      "あやどる"
+    ],
+    "explanation": "「彩る」讀作「いろどる」，意為點綴、增添色彩。其餘三項皆保留送假名「る」：「いろとる」把濁音「ど」誤成清音「と」、「さいどる」是把音讀「さい」（如「色彩」）誤混進訓讀、「あやどる」是借人名裡常見的「彩（あや）」拼出的常見誤讀，但辭典上「彩る」只讀「いろどる」，故唯一正解為「いろどる」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-ikizuku",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "to be alive (with vitality), to quietly live on; to breathe",
+    "sentence": "放課後の窓辺で、芽生えたばかりの気持ちが静かに「息づく」のを感じた。",
+    "english": "By the window after school, I felt a newly sprouted feeling quietly come to life within me.",
+    "answers": [
+      "いきづく"
+    ],
+    "options": [
+      "いきづく",
+      "いきずく",
+      "いぎづく",
+      "いきぢく"
+    ],
+    "explanation": "「息づく」讀作「いきづく」，意為（如生命般）生氣勃勃地存在、呼吸。其餘三項皆保留送假名形式（〜づく/ずく），只更動漢字部分的讀音：「いきずく」把「づ」誤成同音近形的「ず」、「いぎづく」把清音「き」誤成濁音「ぎ」、「いきぢく」把「づ」誤成同行近形的「ぢ」，皆不成立，故唯一正解為「いきづく」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-eigou",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "eternity; endless time",
+    "sentence": "この惑星が「永劫」の昔から繰り返してきた営みを、彼は静かに語り続けた。",
+    "english": "He quietly went on recounting the activity this planet has repeated since the eternally distant past.",
+    "answers": [
+      "えいごう"
+    ],
+    "options": [
+      "えいごう",
+      "えきごう",
+      "えいごお",
+      "えいこう"
+    ],
+    "explanation": "「永劫」讀作「えいごう」。「えきごう」誤把「永(えい)」讀成入聲式的「えき」;「えいごお」把長音的假名拼錯(應作「ごう」非「ごお」);「えいこう」把「劫(ごう)」清音化讀成「こう」。四者皆全平假名且互異,只有「えいごう」在此語境成立,為唯一正解。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-komorebi",
+    "category": "exam-kanji",
+    "level": "N1",
+    "pattern": "漢字読み",
+    "meaning": "sunlight filtering through the leaves of trees",
+    "sentence": "森の中を歩くと、「木漏れ日」がとてもきれいだった。",
+    "english": "Walking through the forest, the 木漏れ日 (sunlight streaming through the leaves) was beautiful.",
+    "answers": [
+      "こもれび"
+    ],
+    "options": [
+      "こもれび",
+      "きもれび",
+      "こもれひ",
+      "こぼれび"
+    ],
+    "explanation": "「木漏れ日」是熟字訓：木＝こ、漏れ＝もれ、日濁化＝び，讀「こもれび」。「きもれび」誤把木讀成き；「こもれひ」漏掉日的濁音；「こぼれび」把漏れ(もれ)誤成こぼれ(零れ)。"
+  },
+  {
+    "id": "exam-kanji:n2-read-kaizen",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "improvement",
+    "sentence": "業務の流れを徹底的に「改善」する必要がある。",
+    "english": "We need to thoroughly improve the workflow.",
+    "answers": [
+      "かいぜん"
+    ],
+    "options": [
+      "かいぜん",
+      "かいせん",
+      "がいぜん",
+      "こうぜん"
+    ],
+    "explanation": "「改」音讀「かい」，「善」音讀「ぜん」→ かいぜん。「かいせん」是「回線／改選」（清濁混淆）；「がいぜん」是「蓋然」（首字濁音化）；「こうぜん」是「公然」（首字錯讀）。"
+  },
+  {
+    "id": "exam-kanji:n2-read-kentou",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "consideration; review, examination",
+    "sentence": "提案の内容を慎重に「検討」します。",
+    "english": "We will carefully review the content of the proposal.",
+    "answers": [
+      "けんとう"
+    ],
+    "options": [
+      "けんとう",
+      "けんどう",
+      "げんとう",
+      "けんと"
+    ],
+    "explanation": "「検」音讀「けん」，「討」音讀「とう」→ けんとう。「けんどう」是「剣道」（次字濁音）；「げんとう」是「幻灯」（首字濁音）；「けんと」是缺長音（長音脫落）。"
+  },
+  {
+    "id": "exam-kanji:n2-read-osaeru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to suppress; to hold back",
+    "sentence": "怒りを「抑える」のは大変な努力が必要だ。",
+    "english": "Holding back one's anger takes tremendous effort.",
+    "answers": [
+      "おさえる"
+    ],
+    "options": [
+      "おさえる",
+      "おしえる",
+      "つかえる",
+      "おそえる"
+    ],
+    "explanation": "「抑」訓讀「おさ-える」→ おさえる。「おしえる」是「教える」（同形不同字混淆）；「つかえる」是「仕える／使える」；「おそえる」是錯誤的母音變體（無此單字）。"
+  },
+  {
+    "id": "exam-kanji:n2-read-awateru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to panic; to be flustered",
+    "sentence": "予期せぬ事態にも「慌てる」ことなく対応した。",
+    "english": "He handled the unexpected situation without any panic.",
+    "answers": [
+      "あわてる"
+    ],
+    "options": [
+      "あわてる",
+      "あばれる",
+      "あれてる",
+      "こうてる"
+    ],
+    "explanation": "「慌」訓讀「あわ-てる」→ あわてる。「あばれる」是「暴れる」（同義場景但字不同）；「あれてる」是把「慌」的聲旁「荒（あ-れる）」直接讀出來的誤讀；「こうてる」是把音讀「こう」（如「恐慌」）誤套進訓讀。"
+  },
+  {
+    "id": "exam-kanji:n2-read-magirawashii",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "easily confused; misleading",
+    "sentence": "この二つの表現は意味が「紛らわしい」。",
+    "english": "These two expressions are easy to mix up in meaning.",
+    "answers": [
+      "まぎらわしい"
+    ],
+    "options": [
+      "まぎらわしい",
+      "まきらわしい",
+      "まずらわしい",
+      "みぎらわしい"
+    ],
+    "explanation": "「紛」訓讀「まぎ-らわしい」→ まぎらわしい。「まきらわしい」是清濁混淆；「まずらわしい」是子音錯誤；「みぎらわしい」是首音母音錯誤。"
+  },
+  {
+    "id": "exam-kanji:n2-read-shousai",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "details; particulars",
+    "sentence": "事件の「詳細」については明日発表される。",
+    "english": "Details of the incident will be announced tomorrow.",
+    "answers": [
+      "しょうさい"
+    ],
+    "options": [
+      "しょうさい",
+      "しょさい",
+      "しゅうさい",
+      "しょうざい"
+    ],
+    "explanation": "「詳」音讀「しょう」，「細」音讀「さい」→ しょうさい。「しょさい」是「書斎」（長音脫落 → 撞到另一個詞）；「しゅうさい」是「秀才」（拗音換成 ゅう）；「しょうざい」是「商材」（次字濁音）。"
+  },
+  {
+    "id": "exam-kanji:n2-vocab-katayotte-cdx",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "be lopsided; be unbalanced",
+    "sentence": "栄養が「偏って」いると、体調を崩しやすくなる。",
+    "english": "When your nutrition is out of balance, you become more prone to falling ill.",
+    "answers": [
+      "かたよって"
+    ],
+    "options": [
+      "かたよって",
+      "かたまって",
+      "へだたって",
+      "かたどって"
+    ],
+    "explanation": "「偏」訓讀「かたよ-る」→ て形「かたよって」。「かたまって」是「固まって」（凝固、聚成一塊，訓讀相近但不同字）；「へだたって」是「隔たって」（相隔、有距離，不同字）；「かたどって」是「象って／模って」（仿照外形，發音近似的陷阱）。表「營養失衡」的「偏って」讀作 かたよって。"
+  },
+  {
+    "id": "exam-kanji:reinforce-yomi-magirawashii-2",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "easily confused; misleading",
+    "sentence": "説明書の図が「紛らわしく」、初心者には組み立て手順が分かりにくい。",
+    "english": "The diagrams in the manual are easily confused, making the assembly steps hard for beginners to follow.",
+    "answers": [
+      "まぎらわしく"
+    ],
+    "options": [
+      "まぎらわしく",
+      "まじらわしく",
+      "まぎれわしく",
+      "まぐらわしく"
+    ],
+    "explanation": "「紛」訓讀「まぎ-らわしい」，連用形「紛らわしく」→ まぎらわしく。「まじらわしく」是「ぎ→じ」的子音錯誤；「まぎれわしく」是把語幹誤拆成「紛れ（まぎれ）」；「まぐらわしく」是「ぎ→ぐ」的母音錯誤。"
+  },
+  {
+    "id": "exam-kanji:reinforce-v2-yomi-katayoru-2",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "biased, unfair",
+    "sentence": "「偏った」情報だけをもとに判断すると、結論を誤るおそれがある。",
+    "english": "If you make a judgment based only on biased information, you risk drawing the wrong conclusion.",
+    "answers": [
+      "かたよった"
+    ],
+    "options": [
+      "かたよった",
+      "かたむいた",
+      "へだたった",
+      "かたまった"
+    ],
+    "explanation": "「偏」訓讀「かたよ-る」，た形「偏った」→ かたよった，指資訊或想法失衡、不公正。「かたむいた」是「傾いた」（傾斜，近義字但不同字）；「へだたった」是「隔たった」（相隔）；「かたまった」是「固まった」（凝固，訓讀相近的陷阱）。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-joukyou",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "situation, circumstances",
+    "sentence": "現在の「状況」を詳しく説明してください。",
+    "english": "Please explain the current situation in detail.",
+    "answers": [
+      "じょうきょう"
+    ],
+    "options": [
+      "じょうきょう",
+      "しょうきょう",
+      "じょうこう",
+      "じょきょう"
+    ],
+    "explanation": "「状」音讀「じょう」，「況」音讀「きょう」→ じょうきょう。「しょうきょう」是首字清濁混淆（じょう→しょう）；「じょうこう」是次字長音/拗音脫落（きょう→こう，撞「条項」）；「じょきょう」是首字長音脫落（じょう→じょ）。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-shikyuu",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to pay out, to provide",
+    "sentence": "交通費は来月まとめて「支給」される。",
+    "english": "Transportation costs will be paid out together next month.",
+    "answers": [
+      "しきゅう"
+    ],
+    "options": [
+      "しきゅう",
+      "じきゅう",
+      "しきょう",
+      "しきゅ"
+    ],
+    "explanation": "「支」音讀「し」，「給」音讀「きゅう」→ しきゅう。「じきゅう」是首字濁音（し→じ，撞「時給/自給」）；「しきょう」是次字拗音誤（きゅう→きょう）；「しきゅ」是長音脫落（きゅう→きゅ）。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-kisoku",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "rules, regulations",
+    "sentence": "会社の「規則」を守って行動してください。",
+    "english": "Please act in accordance with the company's rules.",
+    "answers": [
+      "きそく"
+    ],
+    "options": [
+      "きそく",
+      "ぎそく",
+      "きぞく",
+      "きさい"
+    ],
+    "explanation": "「規」音讀「き」，「則」音讀「そく」→ きそく。「ぎそく」是首字濁音（き→ぎ，撞「義足」）；「きぞく」是次字濁音（そく→ぞく，撞「貴族」）；「きさい」是次字誤讀（そく→さい，撞「記載」）。"
+  },
+  {
+    "id": "exam-kanji:reinforce-round2-kanji-joukyou",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "situation, circumstances",
+    "sentence": "現場の「状況」を確認してから判断しましょう。",
+    "english": "Let's confirm the situation on the ground before deciding.",
+    "answers": [
+      "じょうきょう"
+    ],
+    "options": [
+      "じょうきょう",
+      "しょうきょう",
+      "じょうこう",
+      "じょうぎょう"
+    ],
+    "explanation": "「状況」讀作「じょうきょう」。「しょうきょう」是語頭清濁誤讀；「じょうこう」是漏掉後半拗音的誤讀；「じょうぎょう」是後半清濁與讀音的混淆。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-fukumu",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to include; to contain",
+    "sentence": "この料金には税金も「含む」ので、追加で払う必要はありません。",
+    "english": "Explaining that the price already has a certain charge factored in.",
+    "answers": [
+      "ふくむ"
+    ],
+    "options": [
+      "ふくむ",
+      "ふぐむ",
+      "ふくらむ",
+      "がんむ"
+    ],
+    "explanation": "正解「ふくむ」是「含む」的正確訓讀，表示包含、含有。「ふぐむ」把「く」濁化，並非實際存在的讀法；「ふくらむ」是「膨らむ」（膨脹）的讀音，詞形相近但是別的詞；「がんむ」是把音讀「がん」（如「含有」）誤套進訓讀，故唯一正解為「ふくむ」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-azukeru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to check (luggage); to entrust; to deposit",
+    "sentence": "旅行の間、荷物を駅のロッカーに「預ける」つもりです。",
+    "english": "During a trip, handing your luggage over to some place for safekeeping.",
+    "answers": [
+      "あずける"
+    ],
+    "options": [
+      "あずける",
+      "あすける",
+      "あづける",
+      "あつける"
+    ],
+    "explanation": "正解「あずける」是「預ける」的正確訓讀，表示把東西交給他人或某處保管。「あすける」把「ず」清音化、「あつける」把「ず」變成清音「つ」、「あづける」用了現代假名遣已不使用的「づ」寫法，三者都不是這個動詞的正確讀音，故唯一正解為「あずける」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-houmon",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to visit; to call on",
+    "sentence": "来週、取引先の会社を「訪問」する予定が入っています。",
+    "english": "Mentioning a plan to call on a certain company next week.",
+    "answers": [
+      "ほうもん"
+    ],
+    "options": [
+      "ほうもん",
+      "ぼうもん",
+      "ほおもん",
+      "ほうも"
+    ],
+    "explanation": "正解「ほうもん」是「訪問」的正確音讀。「ぼうもん」把字首濁化、「ほおもん」用「お」拉長取代正確的長音「う」、「ほうも」漏掉了後半的「ん」，三者都不是「訪問」的讀音，故唯一正解為「ほうもん」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-nenryou",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "fuel",
+    "sentence": "この発電所は、石炭を「燃料」として使っています。",
+    "english": "Explaining what this power plant uses to run.",
+    "answers": [
+      "ねんりょう"
+    ],
+    "options": [
+      "ねんりょう",
+      "ねんりょく",
+      "ねんりゅう",
+      "れんりょう"
+    ],
+    "explanation": "正解「ねんりょう」是「燃料」的正確音讀：「燃」音讀「ねん」、「料」音讀「りょう」。「ねんりょく」把「料（りょう）」誤讀成「りょく」（撞「念力」的尾音感），「料」並無「りょく」的讀法；「ねんりゅう」把拗音「りょう」誤成「りゅう」；「れんりょう」把字首「燃（ねん）」清音化成「れん」。三個干擾都不是「燃料」實際存在的讀音，母語者不會接受，故唯一正解為「ねんりょう」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-boueki",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "trade, import-export commerce",
+    "sentence": "この国は外国との「貿易」で経済を支えています。",
+    "english": "Noting what kind of activity with foreign countries keeps a nation's economy going.",
+    "answers": [
+      "ぼうえき"
+    ],
+    "options": [
+      "ぼうえき",
+      "ほうえき",
+      "ぼうえぎ",
+      "ぼえき"
+    ],
+    "explanation": "正解「ぼうえき」是「貿易」的正確音讀：「貿」音讀「ぼう」、「易」此處音讀「えき」。「ほうえき」把字首「貿（ぼう）」清音化成「ほう」；「ぼうえぎ」把「易（えき）」尾音濁化成「えぎ」；「ぼえき」漏掉了字首的長音「う」（ぼう→ぼ）。三個干擾都不是「貿易」的正確讀音，發音也不自然，母語者不會接受，故唯一正解為「ぼうえき」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-samatageru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to hinder, to obstruct",
+    "sentence": "大きな音は子どもの睡眠を「妨げる」ことがあります。",
+    "english": "Explaining the effect a loud noise can have on a child's sleep.",
+    "answers": [
+      "さまたげる"
+    ],
+    "options": [
+      "さまたげる",
+      "さまたける",
+      "さまだげる",
+      "さまてげる"
+    ],
+    "explanation": "正解「さまたげる」是「妨げる」的正確訓讀。「さまたける」把語尾的濁音「げ」清音化成「け」；「さまだげる」把中間的「た」誤濁化成「だ」；「さまてげる」把中間的「た」母音誤讀成「て」（た→て 母音混淆）。三個干擾都不是這個動詞實際存在的讀法，母語者不會接受，故唯一正解為「さまたげる」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-saigetsu",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "years and months, the passage of time, a long stretch of time",
+    "sentence": "あの坂道を上らなくなってから長い「歳月」が過ぎ、気づけば景色のほうが先に変わっていた。",
+    "english": "Since I stopped climbing that slope, long years have passed, and by the time I noticed, it was the scenery that had changed first.",
+    "answers": [
+      "さいげつ"
+    ],
+    "options": [
+      "さいげつ",
+      "ざいげつ",
+      "さいけつ",
+      "せいげつ"
+    ],
+    "explanation": "「歳」音讀為「さい」(濁音「ざい」不成立),「月」在此熟語讀「げつ」。「さいけつ」缺濁音、「ざいげつ」首音誤濁、「せいげつ」首母音誤作え段,皆非此詞讀音,故唯一正解為「さいげつ」。"
+  },
+  {
+    "id": "exam-kanji:n1-kanji-kogasu",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to scorch; to burn (something)",
+    "sentence": "真上から照りつける正午の日差しが、僕の素肌をじりじりと「焦がす」ほど、夏の鼓動が熱く高鳴っていた。",
+    "english": "The midday sun beating straight down all but scorched my bare skin with a sizzle, while summer's pulse throbbed hot and loud.",
+    "answers": [
+      "こがす"
+    ],
+    "options": [
+      "こがす",
+      "しょうがす",
+      "こげす",
+      "あせがす"
+    ],
+    "explanation": "「焦がす」讀作「こがす」,意為燒焦、烤焦。此處描寫正午烈日把肌膚曬得發燙的夏日意象。「しょうがす」是把音讀「しょう」(如「焦点」)誤套進訓讀動詞;「こげす」是與自動詞「焦げる(こげる)」混淆、把語幹「こげ」誤接上「す」;「あせがす」是把同字另一訓讀「焦る(あせる)」的語幹誤搬過來。三者皆非此字的正確讀法,故唯一正解為「こがす」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-aseri",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "impatience, agitation, an anxious feeling",
+    "sentence": "周りが先へ進んでいく音だけが耳に残り、誰にも言えない「焦り」が静かに胸を満たしていった。",
+    "english": "Only the sound of everyone around me pressing on ahead lingered in my ears, and an impatience I couldn't tell anyone about quietly filled my chest.",
+    "answers": [
+      "あせり"
+    ],
+    "options": [
+      "あせり",
+      "あぜり",
+      "しょうり",
+      "こげり"
+    ],
+    "explanation": "動詞「焦る」的名詞形為「あせり」。「あぜり」中間誤濁;「しょうり」是把音讀「しょう」(如「焦点」)誤套進訓讀名詞;「こげり」是與同字訓讀「焦げる(こげる)」混淆拼出的形,皆不成立,故唯一正解為「あせり」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-mabushii",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "dazzling; blindingly bright",
+    "sentence": "流れ星があまりに「眩しい」から、願いごとも忘れてしまうのだろう。",
+    "english": "It must be because the shooting star was so dazzling that I even forgot to make my wish.",
+    "answers": [
+      "まぶしい"
+    ],
+    "options": [
+      "まぶしい",
+      "まずしい",
+      "まふしい",
+      "まぼしい"
+    ],
+    "explanation": "「眩しい」形容光芒耀眼刺目,讀作「まぶしい」。干擾項「まずしい」是「貧しい」(貧窮),語意與耀眼星光相反、不成立;「まふしい」為清音化近形、「まぼしい」為母音偏移近形,二者均非實際讀音。流星發光的語境下唯有「まぶしい」成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-awai",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "faint; soft and pale",
+    "sentence": "プラネタリウムの「淡い」光に包まれて、永遠を信じていたい。",
+    "english": "Wrapped in the planetarium's soft, faint light, I want to believe in eternity.",
+    "answers": [
+      "あわい"
+    ],
+    "options": [
+      "あわい",
+      "あさい",
+      "うすい",
+      "あらい"
+    ],
+    "explanation": "「淡い」形容光線淡薄柔和,讀作「あわい」。干擾項「あさい」是「浅い」(淺)、「あらい」是「荒い／粗い」(粗糙),皆非此字讀音且語意不合;「うすい」是「薄い」的讀音、非「淡」字,亦不成立。籠罩般的微光只接受「あわい」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-koboreru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to spill; to overflow",
+    "sentence": "銀河から「零れる」ひとしずくの光を、この手に受けとめたい。",
+    "english": "I want to catch in these hands a single drop of light spilling down from the galaxy.",
+    "answers": [
+      "こぼれる"
+    ],
+    "options": [
+      "こぼれる",
+      "こぼせる",
+      "こもれる",
+      "こおれる"
+    ],
+    "explanation": "「零れる」是自動詞,意為(光點)自然地灑落溢出,讀作「こぼれる」。干擾項「こぼせる」為他動詞「零す」的可能形、語感不符自然灑落;「こもれる」「こおれる」均非此字讀音,屬促音/長音近形干擾。從銀河灑落的語境下唯有「こぼれる」成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-tsuranuku",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to see through; to hold firm to the end",
+    "sentence": "何度こけても、最初に仲間と決めたあの夢だけは「貫く」って、汗まみれの手をぎゅっと握りしめた。",
+    "english": "After falling again and again, she clenched her sweat-soaked hand and told herself she would, no matter what, see through to the end that dream she and her friends had first decided on together.",
+    "answers": [
+      "つらぬく"
+    ],
+    "options": [
+      "つらぬく",
+      "つなぬく",
+      "つらめく",
+      "つらぬぐ"
+    ],
+    "explanation": "「貫く」讀作「つらぬく」,意為把某個信念或目標堅持貫徹到底。促音/濁音的「つらぬぐ」、把ら誤成な的「つなぬく」、把ぬ誤成め的「つらめく」皆非此字讀音,語境中只有貫徹夢想的「つらぬく」成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-kagayakashii",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "brilliant; radiantly dazzling",
+    "sentence": "笑顔で困難を越えてきた俺たちには、きっとこの先も「輝かしい」明日が待ってるって、前を向いて走り出した。",
+    "english": "Believing that we, who overcame hardships with smiles all along, surely still have a brilliant tomorrow waiting ahead, we faced forward and broke into a run.",
+    "answers": [
+      "かがやかしい"
+    ],
+    "options": [
+      "かがやかしい",
+      "かかやかしい",
+      "かがやがしい",
+      "かがやくしい"
+    ],
+    "explanation": "「輝かしい」讀作「かがやかしい」,形容前途或成果光輝燦爛。清音的「かかやかしい」、第三拍濁化的「かがやがしい」、把か誤成く的「かがやくしい」都不是正確讀音,語境中只有形容燦爛明天的「かがやかしい」成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-fureru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to touch; to make contact",
+    "sentence": "車窓に流れる景色の中で、指先がそっとあなたの手に「触れる」だけで、心が未来へ走り出す。",
+    "english": "Likening the heart to a train, amid the scenery streaming past the window, just a fingertip lightly touching your hand sends the heart racing toward the future.",
+    "answers": [
+      "ふれる"
+    ],
+    "options": [
+      "ふれる",
+      "ぶれる",
+      "ほれる",
+      "もれる"
+    ],
+    "explanation": "「触れる」讀作「ふれる」,意為輕輕接觸、碰觸。「ぶれる」是晃動、模糊;「ほれる(惚れる)」是迷戀;「もれる(漏れる)」是洩漏。三者在此語境皆不成立,只有「ふれる」符合指尖碰觸對方的手這一情境。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-kanau",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "(a wish) to come true, be fulfilled, be realized",
+    "sentence": "だれかを支えるために費やした日々の果てに、ずっと胸に抱いてきた願いがようやく「叶う」予感がした。",
+    "english": "Having spent years giving of herself to support others, she now finally senses that the wish held deep in her heart is about to come true.",
+    "answers": [
+      "かなう"
+    ],
+    "options": [
+      "かなう",
+      "かのう",
+      "かなふ",
+      "かまう"
+    ],
+    "explanation": "「叶う」讀作「かなう」,意為願望實現、如願。此處主語是「願い(願望)」自動實現,用自動詞「叶う(かなう)」。干擾項:「かのう」尾音作「のう」、「かなふ」尾音作「ふ」、「かまう」中段作「ま」,三者皆非「叶う」的正確讀音,清濁、音節皆與正解相近但錯誤,在此語境皆明確不成立,正解唯一。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-midareru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to be disturbed, disordered, in turmoil",
+    "sentence": "鏡の前に立つと、誰かの言葉に「乱れる」心がやっと静まって、生きている自分をそっと肯定できた。",
+    "english": "Standing before the mirror and facing herself, she gradually lets the heart stirred up by others' words settle down.",
+    "answers": [
+      "みだれる"
+    ],
+    "options": [
+      "みだれる",
+      "みなれる",
+      "みたれる",
+      "みだける"
+    ],
+    "explanation": "「乱れる」讀作「みだれる」，意為紊亂、散亂、慌亂。此處指因他人言語而動搖紊亂的心緒；在鏡前慢慢平復、肯定活著的自己。干擾項「みなれる(見慣れる/看慣)」語境上指習慣某景象，與被擾動的心緒矛盾；「みたれる」「みだける」皆非實際存在的讀法，清濁與字形相近但不成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-tobu",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to jump, leap",
+    "sentence": "灰になっても、また光をめざして「跳ぶ」と決めた。",
+    "english": "Even reduced to ashes, he resolves once again to leap toward the light.",
+    "answers": [
+      "とぶ"
+    ],
+    "options": [
+      "とぶ",
+      "とむ",
+      "どぶ",
+      "とおぶ"
+    ],
+    "explanation": "「跳ぶ」讀作「とぶ」,意為跳、跳躍。干擾項中「とむ」「どぶ」「とおぶ」皆非此字的正確訓讀,清濁與長音皆不符,故唯一正解為「とぶ」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-hibiku",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to resound, echo",
+    "sentence": "寒い冬の朝、新しいメロディーが街じゅうに「響く」と、昨日までの悲しみが少しずつ溶けていった。",
+    "english": "On a cold winter morning, a brand-new melody echoes throughout the town, and yesterday's sorrow gradually melts away.",
+    "answers": [
+      "ひびく"
+    ],
+    "options": [
+      "ひびく",
+      "ひらく",
+      "うごく",
+      "かがやく"
+    ],
+    "explanation": "「響く」讀作「ひびく」，意為聲音傳開、迴盪。干擾項中:「ひらく」是「開く」(打開)，旋律不會「打開街道」，語境不成立;「うごく」是「動く」(移動)，「街じゅうに動く」不合;「かがやく」是「輝く」(閃耀)屬視覺，主語為「旋律」應為聲音傳播，皆不成立。故唯一正解為「ひびく」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-mezameru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to wake up; to awaken, to become aware",
+    "sentence": "悪夢にうなされていた長い夜がようやく明け、白み始めた空の下でわたしは「目覚め」、もう弱い自分を心の奥に閉じこめはしないと静かに決めた。",
+    "english": "As the long night ends and the light of dawn breaks through, the moment of opening one's eyes from a nightmare comes with a resolve never to shut the fragile self away again.",
+    "answers": [
+      "めざめ"
+    ],
+    "options": [
+      "めざめ",
+      "めさめ",
+      "まざめ",
+      "もくざめ"
+    ],
+    "explanation": "「目覚める」讀作「めざめる」,此處活用為「目覚め」,讀作「めざめ」。「め」濁音為「ざ」非清音「さ」,故「めさめ」清濁有誤;「まざめ」是把「目」誤用只出現在複合詞裡的訓讀「ま」(如「目の当たり」);「もくざめ」是把音讀「もく」(如「注目」)誤套進訓讀。語境為破曉中從惡夢睜眼覺醒,唯有表「醒來」的「めざめ」成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-hazumu",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to bounce; (of emotions) to soar, to be exhilarated",
+    "sentence": "真上から照りつける真昼の光の下、足元の影が一番短くなる時間、汗ばむ肌とリズムに、僕の心は跳ねるように「弾む」。",
+    "english": "At noon when the sun beats straight down and shadows are at their shortest, the sweat and the rhythm make \"my\" heart leap with joy.",
+    "answers": [
+      "はずむ"
+    ],
+    "options": [
+      "はずむ",
+      "はずぶ",
+      "はづむ",
+      "はすむ"
+    ],
+    "explanation": "「弾む」訓讀為「はずむ」,表示彈跳、(情緒)高漲。四個選項都保留「は〜む／ぶ」近形外觀,只在中段與結尾設陷阱:「はずぶ」把結尾「む」誤讀成「ぶ」;「はづむ」把「ず」誤寫成同音近形的「づ」(此字正規寫法為「ず」);「はすむ」把濁音「ず」清音化成「す」。三者皆非「弾む」的正確讀音,正解唯一為「はずむ」。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-furueru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to tremble, to shake",
+    "sentence": "頭で考えるのをやめて熱い胸の高鳴りに従うと決めた瞬間、私の指先は期待で「震える」のを止められなかった。",
+    "english": "The protagonist decides to stop relying on the head and instead follow the burning pounding of the heart; in the moment of making that choice, the inner heat makes the body respond.",
+    "answers": [
+      "ふるえる"
+    ],
+    "options": [
+      "ふるえる",
+      "ふりえる",
+      "ふろえる",
+      "ぶるえる"
+    ],
+    "explanation": "「震える」唸作「ふるえる」,意為顫抖、發抖。干擾項「ふりえる」(母音 i 取代 u)、「ふろえる」(母音 o)、「ぶるえる」(濁音 ぶ)在此皆非該字的正確讀音,語境中只有「ふるえる」成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-chuu",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "the air, midair (often used for something unsettled or up in the air)",
+    "sentence": "放課後の相談に乗っていたのに、いつのまにか自分の気持ちが「宙」に浮いていた。",
+    "english": "While giving someone love advice after school, one realizes one's own feelings have been left hanging in midair.",
+    "answers": [
+      "ちゅう"
+    ],
+    "options": [
+      "ちゅう",
+      "ちゅ",
+      "じゅう",
+      "ちょう"
+    ],
+    "explanation": "「宙」讀作「ちゅう」。「宙に浮く」表示心意懸而未決、吊在半空的狀態。干擾項「ちゅ」脫落了長音;「じゅう」誤濁音化;「ちょう」是母音錯位的近形誤讀,皆非「宙」的讀音。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-michibiku",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to guide, to lead",
+    "sentence": "銀色の月の光が、暗い夜道を歩く私を静かに「導く」ように感じた。",
+    "english": "Walking alone on the road late at night, one feels as if the moonlight is quietly showing the way ahead.",
+    "answers": [
+      "みちびく"
+    ],
+    "options": [
+      "みちびく",
+      "みちひく",
+      "みちべく",
+      "みちぶく"
+    ],
+    "explanation": "「導く」讀作「みちびく」,意為引導、帶領。選項保留送假名「く」,只改漢字部分的音:「みちひく」把濁音「び」誤讀為清音「ひ」、「みちべく」把「び」的母音誤讀作「べ」、「みちぶく」誤讀母音作「ぶ」,均非正解。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-meguru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to cycle, to circle around, to come round again",
+    "sentence": "季節が「巡る」たびに、夜空の月を見上げてあの約束を思い出す。",
+    "english": "Each time the seasons come round and the same time of year returns, one looks up at the moon and remembers that old promise.",
+    "answers": [
+      "めぐる"
+    ],
+    "options": [
+      "めぐる",
+      "めくる",
+      "まわる",
+      "たどる"
+    ],
+    "explanation": "「巡る」讀作「めぐる」,意為循環、輪轉。「めくる」誤把「ぐ」清音化(且與『捲る』混淆);「まわる」是近義動詞「回る」的讀音,「季節が回る」語意雖通,但「巡る」這個寫法不讀「まわる」;「たどる」是「辿る」(沿路而行)的讀音,同樣不是「巡」字的訓讀,均非正解。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-shibaru",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "to tie up; to bind, to constrain",
+    "sentence": "細かい規則が私たちを「縛る」のは、本当に自由のためなのだろうか。",
+    "english": "Caught between the reasonable and the unreasonable, one questions the meaning of the rules.",
+    "answers": [
+      "しばる"
+    ],
+    "options": [
+      "しばる",
+      "しまる",
+      "ばくる",
+      "くくる"
+    ],
+    "explanation": "「縛る」讀作「しばる」,意為綑綁、束縛。「しまる」是近形詞「締まる」的讀音;「ばくる」是把音讀「ばく」(如「束縛」)誤接上送假名;「くくる」是近義動詞「括る」(綑紮)的讀音,但「縛る」這個字不讀「くくる」,在此語境均不成立。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-mujaki",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "innocent; artless",
+    "sentence": "子どもの「無邪気」な笑顔に、思わずこちらも笑ってしまった。",
+    "english": "Seeing the child's innocent smile, I couldn't help smiling too.",
+    "answers": [
+      "むじゃき"
+    ],
+    "options": [
+      "むじゃき",
+      "ぶじゃき",
+      "むじゃけ",
+      "むしゃき"
+    ],
+    "explanation": "無＝む、邪＝じゃ、気＝き，讀「むじゃき」。「ぶじゃき」誤把無讀成ぶ；「むじゃけ」誤把気讀成け；「むしゃき」漏掉邪的濁音(じゃ→しゃ)。"
+  },
+  {
+    "id": "exam-kanji:n2-kanji-kiseki",
+    "category": "exam-kanji",
+    "level": "N2",
+    "pattern": "漢字読み",
+    "meaning": "miracle",
+    "sentence": "全員が無事だったのは「奇跡」としか言いようがない。",
+    "english": "That everyone came out unharmed can only be called a miracle.",
+    "answers": [
+      "きせき"
+    ],
+    "options": [
+      "きせき",
+      "ぎせき",
+      "きぜき",
+      "きせつ"
+    ],
+    "explanation": "奇＝き、跡＝せき，讀「きせき」。「ぎせき」誤把奇讀成濁音ぎ；「きぜき」誤把跡讀成濁音ぜき；「きせつ」把跡誤讀成つ(易與「季節」きせつ混淆)。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-tsugou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "circumstances; convenience",
+    "sentence": "今日はちょっと「都合」が悪いので、また今度にしてください。",
+    "english": "Today isn't very convenient for me, so please make it another time.",
+    "answers": [
+      "つごう"
+    ],
+    "options": [
+      "つごう",
+      "とごう",
+      "つこう",
+      "とこう"
+    ],
+    "explanation": "「都」在此讀「つ」、「合」濁化讀「ごう」，故「都合」＝つごう（情況、方便與否）。「とごう」誤把「都」讀成「と」；「つこう」漏掉「合」的濁音；「とこう」兩處都錯。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kufuu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "devising a way; ingenuity",
+    "sentence": "問題を解決するために、いろいろな「工夫」をした。",
+    "english": "To solve the problem, I tried all sorts of clever ideas.",
+    "answers": [
+      "くふう"
+    ],
+    "options": [
+      "くふう",
+      "こうふう",
+      "くぶう",
+      "こうぶう"
+    ],
+    "explanation": "「工」讀短音「く」、「夫」讀「ふ」（不濁化），故「工夫」＝くふう（設法、巧思）。「こうふう」誤把「工」讀成長音「こう」；「くぶう」把「夫」誤濁成「ぶ」；「こうぶう」兩處都錯。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-housou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "broadcast",
+    "sentence": "台風の最新情報がテレビで「放送」された。",
+    "english": "The latest typhoon information was broadcast on TV.",
+    "answers": [
+      "ほうそう"
+    ],
+    "options": [
+      "ほうそう",
+      "ぼうそう",
+      "ほそう",
+      "ほうぞう"
+    ],
+    "explanation": "「放」讀長音「ほう」、「送」讀「そう」，故「放送」＝ほうそう（播送）。「ぼうそう」把「放」誤濁成「ぼう」（會變成「暴走」）；「ほそう」漏掉長音；「ほうぞう」把「送」誤濁成「ぞう」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-keiken",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "experience",
+    "sentence": "海外で働いた「経験」が、今の仕事に役立っている。",
+    "english": "My experience working abroad is helping in my current job.",
+    "answers": [
+      "けいけん"
+    ],
+    "options": [
+      "けいけん",
+      "けいげん",
+      "けえけん",
+      "きけん"
+    ],
+    "explanation": "「経」讀長音「けい」、「験」讀「けん」，故「経験」＝けいけん（經驗）。「けいげん」把「験」誤濁成「げん」；「けえけん」把長音誤寫成「けえ」；「きけん」音節錯誤（近「危険」）。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-shinsetsu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "kind",
+    "sentence": "道に迷ったとき、「親切」な人が駅まで案内してくれた。",
+    "english": "When I got lost, a kind person walked me to the station.",
+    "answers": [
+      "しんせつ"
+    ],
+    "options": [
+      "しんせつ",
+      "じんせつ",
+      "しんぜつ",
+      "じんぜつ"
+    ],
+    "explanation": "「親」讀「しん」、「切」讀「せつ」，故「親切」＝しんせつ（親切）。「じんせつ」把「親」誤濁成「じん」；「しんぜつ」把「切」誤濁成「ぜつ」；「じんぜつ」兩處都錯。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-genin",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "cause",
+    "sentence": "事故の「原因」を調べるため、現場を確認した。",
+    "english": "To investigate the cause of the accident, they checked the scene.",
+    "answers": [
+      "げんいん"
+    ],
+    "options": [
+      "げんいん",
+      "げいいん",
+      "げんにん",
+      "がんいん"
+    ],
+    "explanation": "「原」讀「げん」、「因」讀「いん」，故「原因」＝げんいん。「げいいん」是把「ん」音脫落的誤讀；「げんにん」與「現任／原人」等別語混同；「がんいん」是語頭母音的誤讀。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-koutsuu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "traffic, transportation",
+    "sentence": "雪のため、「交通」が大きく乱れている。",
+    "english": "Because of the snow, traffic is badly disrupted.",
+    "answers": [
+      "こうつう"
+    ],
+    "options": [
+      "こうつう",
+      "こうずう",
+      "こつう",
+      "こうとう"
+    ],
+    "explanation": "「交」讀長音「こう」、「通」讀「つう」，故「交通」＝こうつう。「こうずう」是把「つ」誤濁成「ず」；「こつう」是長音脫落；「こうとう」是把「通」誤讀成別音（近「高等」）。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-shippai",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "failure",
+    "sentence": "一度の「失敗」であきらめず、もう一度挑戦した。",
+    "english": "Without giving up after one failure, they tried once more.",
+    "answers": [
+      "しっぱい"
+    ],
+    "options": [
+      "しっぱい",
+      "しつばい",
+      "しはい",
+      "しっぺい"
+    ],
+    "explanation": "「失」促音化讀「しっ」、「敗」讀「ぱい」，故「失敗」＝しっぱい。「しつばい」是促音與清濁皆誤；「しはい」是音脫落（近「支配」）；「しっぺい」是「疾病」等別語的讀音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-yakusoku",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "promise, appointment",
+    "sentence": "友達との「約束」を忘れてしまった。",
+    "english": "I forgot my promise with a friend.",
+    "answers": [
+      "やくそく"
+    ],
+    "options": [
+      "やくそく",
+      "やくぞく",
+      "よくそく",
+      "やっそく"
+    ],
+    "explanation": "「約」讀「やく」、「束」讀「そく」，故「約束」＝やくそく。「やくぞく」是把「そ」誤濁成「ぞ」；「よくそく」是語頭母音的誤讀；「やっそく」是把「く」誤促音化。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kouka",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "effect, efficacy",
+    "sentence": "この薬は飲んですぐに「効果」が出た。",
+    "english": "This medicine took effect right after taking it.",
+    "answers": [
+      "こうか"
+    ],
+    "options": [
+      "こうか",
+      "ごうか",
+      "こうが",
+      "きょうか"
+    ],
+    "explanation": "「効果」讀「こうか」（効＝こう、果＝か）。「ごうか」誤把効濁化（豪華是別詞）；「こうが」誤把果濁化；「きょうか」是強化的讀音，非此詞。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kouji",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "construction, roadwork",
+    "sentence": "駅の前で道路の「工事」をしている。",
+    "english": "Roadwork is being done in front of the station.",
+    "answers": [
+      "こうじ"
+    ],
+    "options": [
+      "こうじ",
+      "ごうじ",
+      "こうし",
+      "くじ"
+    ],
+    "explanation": "「工事」讀「こうじ」（工＝こう、事＝じ）。「ごうじ」誤濁工；「こうし」誤清事；「くじ」用了工的另一讀「く」（如工夫くふう），但此詞讀こう。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kouryuu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "exchange, interaction",
+    "sentence": "両国の文化「交流」がさかんになった。",
+    "english": "Cultural exchange between the two countries has flourished.",
+    "answers": [
+      "こうりゅう"
+    ],
+    "options": [
+      "こうりゅう",
+      "ごうりゅう",
+      "こうりゅ",
+      "きょうりゅう"
+    ],
+    "explanation": "「交流」讀「こうりゅう」。「ごうりゅう」是合流（匯流）；「こうりゅ」漏長音；「きょうりゅう」非此詞。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-shouhi",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "consumption, spending",
+    "sentence": "若者の「消費」のしかたが変わってきた。",
+    "english": "The way young people spend has gradually changed.",
+    "answers": [
+      "しょうひ"
+    ],
+    "options": [
+      "しょうひ",
+      "しょうび",
+      "しょひ",
+      "じょうひ"
+    ],
+    "explanation": "「消費」讀「しょうひ」。「しょうび」誤濁費；「しょひ」漏長音；「じょうひ」誤濁消。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-shoutai",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "invitation",
+    "sentence": "友だちを誕生日会に「招待」した。",
+    "english": "Invited a friend to the birthday party.",
+    "answers": [
+      "しょうたい"
+    ],
+    "options": [
+      "しょうたい",
+      "しょうだい",
+      "しょたい",
+      "じょうたい"
+    ],
+    "explanation": "「招待」讀「しょうたい」。「しょうだい」誤濁待；「しょたい」漏長音（世帯しょたい是別詞）；「じょうたい」是状態（狀態），非此詞。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-shoumei",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "proof, certification",
+    "sentence": "事故のとき、身分を「証明」する物が要る。",
+    "english": "In an accident, you need something that proves your identity.",
+    "answers": [
+      "しょうめい"
+    ],
+    "options": [
+      "しょうめい",
+      "じょうめい",
+      "しょめい",
+      "しょうみょう"
+    ],
+    "explanation": "「証明」讀「しょうめい」。「じょうめい」誤濁証；「しょめい」是署名（簽名），非此詞；「しょうみょう」非此詞。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kyouiku",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "education",
+    "sentence": "子どもの「教育」について話し合った。",
+    "english": "Discussed the child's education.",
+    "answers": [
+      "きょういく"
+    ],
+    "options": [
+      "きょういく",
+      "きょいく",
+      "ぎょういく",
+      "こういく"
+    ],
+    "explanation": "「教育」讀「きょういく」。「きょいく」漏長音；「ぎょういく」誤濁教；「こういく」誤把教讀成こう。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kyousou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "competition, rivalry",
+    "sentence": "二つの会社は激しい「競争」を続けている。",
+    "english": "The two companies keep up fierce competition.",
+    "answers": [
+      "きょうそう"
+    ],
+    "options": [
+      "きょうそう",
+      "きょそう",
+      "けいそう",
+      "ぎょうそう"
+    ],
+    "explanation": "「競争」讀「きょうそう」。「きょそう」漏長音；「けいそう」用了競的另一讀「けい」（如競馬けいば），但此詞讀きょう；「ぎょうそう」誤濁。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kyouchou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "emphasis",
+    "sentence": "先生は安全の大切さを「強調」した。",
+    "english": "The teacher emphasized the importance of safety.",
+    "answers": [
+      "きょうちょう"
+    ],
+    "options": [
+      "きょうちょう",
+      "ごうちょう",
+      "きょうじょう",
+      "きょちょう"
+    ],
+    "explanation": "「強調」讀「きょうちょう」。「ごうちょう」用了強的另一讀「ごう」（如強引ごういん），但此詞讀きょう；「きょうじょう」誤濁調；「きょちょう」漏長音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-bunka",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "culture",
+    "sentence": "日本の「文化」に強い興味がある。",
+    "english": "Strongly interested in Japanese culture.",
+    "answers": [
+      "ぶんか"
+    ],
+    "options": [
+      "ぶんか",
+      "ぶんが",
+      "ふんか",
+      "ぶか"
+    ],
+    "explanation": "「文化」讀「ぶんか」。「ぶんが」誤濁化；「ふんか」是噴火（火山噴發），非此詞；「ぶか」漏ん。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-zouka",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "increase",
+    "sentence": "この町の人口は年々「増加」している。",
+    "english": "This town's population increases year by year.",
+    "answers": [
+      "ぞうか"
+    ],
+    "options": [
+      "ぞうか",
+      "そうか",
+      "ぞうが",
+      "じょうか"
+    ],
+    "explanation": "「増加」讀「ぞうか」。「そうか」誤清増；「ぞうが」誤濁加；「じょうか」非此詞（浄化じょうか是別詞）。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kakaku",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "price",
+    "sentence": "原料が上がり、商品の「価格」も上がった。",
+    "english": "Raw materials went up in price, so the product's price rose too.",
+    "answers": [
+      "かかく"
+    ],
+    "options": [
+      "かかく",
+      "がかく",
+      "かがく",
+      "かく"
+    ],
+    "explanation": "「価格」讀「かかく」。「がかく」誤濁価；「かがく」是科学／化学（科學／化學），非此詞；「かく」漏一拍。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kanou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "possible",
+    "sentence": "予約すれば、当日でも入場「可能」です。",
+    "english": "As long as you book ahead, you can even enter on the same day.",
+    "answers": [
+      "かのう"
+    ],
+    "options": [
+      "かのう",
+      "がのう",
+      "かの",
+      "かんのう"
+    ],
+    "explanation": "「可能」讀「かのう」。「がのう」誤濁可；「かの」漏長音；「かんのう」是官能（感官），非此詞。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-genshou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "decrease",
+    "sentence": "去年から客の数が「減少」している。",
+    "english": "Since last year the number of customers has been decreasing.",
+    "answers": [
+      "げんしょう"
+    ],
+    "options": [
+      "げんしょう",
+      "けんしょう",
+      "げんじょう",
+      "げんしょ"
+    ],
+    "explanation": "「減少」讀「げんしょう」。「けんしょう」誤清減（検証是別詞）；「げんじょう」是現状（現狀），非此詞；「げんしょ」漏長音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-genzai",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "now; at present",
+    "sentence": "「現在」の時刻は午後三時です。",
+    "english": "The current time is 3:00 p.m.",
+    "answers": [
+      "げんざい"
+    ],
+    "options": [
+      "げんざい",
+      "けんざい",
+      "げんさい",
+      "げんざ"
+    ],
+    "explanation": "「現在」讀「げんざい」。「けんざい」誤清現；「げんさい」誤清在；「げんざ」漏一拍。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-keizai",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "economy",
+    "sentence": "新聞で日本の「経済」のニュースを毎朝チェックしている。",
+    "english": "Every morning I check the news about Japan's economy in the newspaper.",
+    "answers": [
+      "けいざい"
+    ],
+    "options": [
+      "けいざい",
+      "けいさい",
+      "げいざい",
+      "けいざん"
+    ],
+    "explanation": "正解=「けいざい」。「経」音読み「けい」、「済」音読み「ざい」，合成為複合詞「けいざい」。干擾「けいさい」＝把濁音「ざ」誤讀成清音「さ」（清濁混淆，意義不成立）；「げいざい」＝首音清音「け」誤讀成濁音「げ」（清濁混淆）；「けいざん」＝把尾音長音「い」誤讀成撥音「ん」（撥音混淆，無此讀法）。語境「経済のニュース」只接受「けいざい」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kisoku",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "rule, regulation",
+    "sentence": "この学校には守らなければならない「規則」がたくさんある。",
+    "english": "This school has many rules that must be followed.",
+    "answers": [
+      "きそく"
+    ],
+    "options": [
+      "きそく",
+      "ぎそく",
+      "きぞく",
+      "きょそく"
+    ],
+    "explanation": "正解=「きそく」。「規」讀「き」＋「則」讀「そく」＝「きそく」。干擾「ぎそく」＝首音「き」誤濁化成「ぎ」（清濁混淆）；「きぞく」＝把「そく」的「そ」誤讀成濁音「ぞ」（清濁混淆，且易與同音的「貴族」混淆）；「きょそく」＝把「き」誤加拗音變「きょ」（拗音混淆，無此讀法）。四個選項皆為平假名且互異，正解唯一。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kaiketsu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "solution, resolution",
+    "sentence": "その問題はみんなで話し合って「解決」した。",
+    "english": "After everyone discussed it together, that problem was solved.",
+    "answers": [
+      "かいけつ"
+    ],
+    "options": [
+      "かいけつ",
+      "がいけつ",
+      "かいげつ",
+      "かいけす"
+    ],
+    "explanation": "正解=「かいけつ」。「解」讀「かい」＋「決」讀「けつ」＝「かいけつ」。干擾「がいけつ」＝首音「か」誤讀成濁音「が」（清濁混淆）；「かいげつ」＝把「けつ」的「け」誤讀成濁音「げ」，會偏向「海月」方向，語境不通（清濁混淆）；「かいけす」＝把尾音「つ」誤讀成「す」（近形假名混淆，無此讀法）。語境「問題を～した」只接受「かいけつ」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-reigi",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "etiquette, manners",
+    "sentence": "年上の人には「礼儀」を忘れないようにしている。",
+    "english": "I make sure not to forget my manners toward my elders.",
+    "answers": [
+      "れいぎ"
+    ],
+    "options": [
+      "れいぎ",
+      "れいき",
+      "れえぎ",
+      "れいび"
+    ],
+    "explanation": "正解=「れいぎ」。「礼」讀「れい」＋「儀」讀「ぎ」＝「れいぎ」。干擾「れいき」＝把濁音「ぎ」誤讀成清音「き」（清濁混淆，意義不成立）；「れえぎ」＝把長音「れい」寫成「れえ」（長音表記混淆，標準假名為「れい」）；「れいび」＝把「ぎ」誤讀成形近的「び」（近形假名混淆，無此讀法）。語境「年上の人には～を忘れない」只接受「れいぎ」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-inshou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "impression",
+    "sentence": "彼女の明るい笑顔がとても強く「印象」に残った。",
+    "english": "Her bright smile left a very strong impression on me.",
+    "answers": [
+      "いんしょう"
+    ],
+    "options": [
+      "いんしょう",
+      "いんじょう",
+      "いんしょ",
+      "いんしょお"
+    ],
+    "explanation": "正解=「いんしょう」。「印」讀「いん」＋「象」讀「しょう」＝「いんしょう」。干擾「いんじょう」＝把「しょう」的「し」誤讀成濁音「じ」（清濁混淆）；「いんしょ」＝漏掉長音「う」變成「しょ」（長音脫落，無此讀法）；「いんしょお」＝把長音「しょう」的尾音「う」寫成「お」（長音表記混淆，標準假名為「しょう」）。語境「強い～に残った」只接受「いんしょう」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kankou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "sightseeing, tourism",
+    "sentence": "京都は外国人に人気のある「観光」の町だ。",
+    "english": "Kyoto is a sightseeing city that is very popular with foreigners.",
+    "answers": [
+      "かんこう"
+    ],
+    "options": [
+      "かんこう",
+      "かんごう",
+      "がんこう",
+      "かんこ"
+    ],
+    "explanation": "正解=「かんこう」。「観」讀「かん」＋「光」讀「こう」＝「かんこう」。干擾「かんごう」＝把「こう」的「こ」誤讀成濁音「ご」（清濁混淆，非「観光」之讀法）；「がんこう」＝首音「か」誤讀成濁音「が」（清濁混淆）；「かんこ」＝漏掉長音「う」變「こ」（長音脫落，無此讀法）。語境「人気のある～の町」只接受「かんこう」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-suzushii",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "cool, refreshing",
+    "sentence": "夏でも朝はとても「涼しい」風がふいて気持ちがいい。",
+    "english": "Even in summer, a very cool breeze blows in the morning and it feels nice.",
+    "answers": [
+      "すずしい"
+    ],
+    "options": [
+      "すずしい",
+      "すすしい",
+      "すずじい",
+      "すづしい"
+    ],
+    "explanation": "正解=「すずしい」。訓読み「すず-しい」。干擾「すすしい」＝把第二拍濁音「ず」誤讀成清音「す」（清濁混淆，無此語）；「すずじい」＝把「し」誤讀成濁音「じ」（清濁混淆，無此語）；「すづしい」＝把「ず」寫成同音近形的「づ」（近形假名混淆，現代假名遣標準為「ず」）。語境「朝はとても～風」只接受「すずしい」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-abura",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "oil",
+    "sentence": "フライパンに「油」を少し入れてから野菜をいためた。",
+    "english": "I put a little oil in the frying pan, then stir-fried the vegetables.",
+    "answers": [
+      "あぶら"
+    ],
+    "options": [
+      "あぶら",
+      "あふら",
+      "ゆ",
+      "あぶり"
+    ],
+    "explanation": "正解=「あぶら」。訓読み「あぶら」。干擾「あふら」＝把濁音「ぶ」誤讀成清音「ふ」（清濁混淆，無此語）；「ゆ」＝誤套音読み（只用於「石油」「醤油」等複合詞，單獨的「油」不讀「ゆ」）；「あぶり」＝混入烹調詞「炙り」的讀音（真詞，但「油」不讀「あぶり」）。語境「フライパンに～を入れて」只接受「あぶら」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-maneku",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to invite",
+    "sentence": "今度のパーティーに、友だちを「招く」つもりです。",
+    "english": "For my birthday this time, I'm planning to invite friends over to my place.",
+    "answers": [
+      "まねく"
+    ],
+    "options": [
+      "まねく",
+      "しょうく",
+      "さそう",
+      "まねぐ"
+    ],
+    "explanation": "正解「まねく」＝招く（邀請）。干擾「しょうく」＝把「招」誤套音読み「しょう」（如「招待」）再接送假名「く」，日語並無此動詞；「さそう」＝近義動詞「誘う」的訓読み混入（真詞、也接得上「つもり」，但「招」不讀「さそう」）；「まねぐ」把く濁化成ぐ，動詞語尾錯誤、不成立。三者皆非「招く」的另一合法讀音，語境只接受「まねく」。陷阱類型＝音読み誤套＋近義動詞讀音混淆＋語尾濁化。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-yokin",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "savings, bank deposit",
+    "sentence": "毎月、給料の一部を銀行の「預金」に回しています。",
+    "english": "Every month, I put part of my salary into my bank savings.",
+    "answers": [
+      "よきん"
+    ],
+    "options": [
+      "よきん",
+      "よぎん",
+      "ようきん",
+      "よっきん"
+    ],
+    "explanation": "正解「よきん」＝預金（存款）。干擾「よぎん」把き濁化成ぎ，不成詞；「ようきん」多了長音よう，讀音錯誤；「よっきん」插入促音っ，不成立。四者中只有よきん是「預金」的讀音，其餘皆非另一合法讀音。陷阱類型＝清濁、長音、促音誤植。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-teishutsu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to submit, to hand in",
+    "sentence": "レポートはあした、先生に「提出」してください。",
+    "english": "Please hand the report in to the teacher tomorrow.",
+    "answers": [
+      "ていしゅつ"
+    ],
+    "options": [
+      "ていしゅつ",
+      "ていしゅす",
+      "でいしゅつ",
+      "ていしゅう"
+    ],
+    "explanation": "正解「ていしゅつ」＝提出（提交）。干擾「ていしゅす」把尾音つ誤成形近的す，讀音錯誤；「でいしゅつ」把て濁化成で，不成詞；「ていしゅう」把つ誤成長音しゅう，讀音錯誤。皆非「提出」的另一合法讀音，語境只接受ていしゅつ。陷阱類型＝近形假名、清濁、長音混淆。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-hyougen",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to express; expression",
+    "sentence": "この言葉は、感謝の気持ちを「表現」するときに使います。",
+    "english": "This word is used when expressing feelings of gratitude.",
+    "answers": [
+      "ひょうげん"
+    ],
+    "options": [
+      "ひょうげん",
+      "ひょうけん",
+      "ひょげん",
+      "ひゅうげん"
+    ],
+    "explanation": "正解「ひょうげん」＝表現（表達）。干擾「ひょうけん」把げ清音化成け，不成詞；「ひょげん」少了長音、變ひょ，讀音錯誤；「ひゅうげん」把ょ誤成ゅ，拗音錯誤。皆非「表現」的另一合法讀音，只接受ひょうげん。陷阱類型＝清濁、長音、拗音混淆。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-shouhin",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "goods, merchandise",
+    "sentence": "この店では、新しい「商品」が毎週入ってきます。",
+    "english": "This shop gets new merchandise in every week.",
+    "answers": [
+      "しょうひん"
+    ],
+    "options": [
+      "しょうひん",
+      "しょうびん",
+      "しょひん",
+      "しょうぴん"
+    ],
+    "explanation": "正解「しょうひん」＝商品（商品）。干擾「しょうびん」把ひ濁化成び，不成詞；「しょひん」少了長音しょう，讀音錯誤；「しょうぴん」把ひ半濁化成ぴ，不成立。皆非「商品」的另一合法讀音，語境只接受しょうひん。陷阱類型＝清濁、半濁、長音誤植。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kiroku",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "record, log",
+    "sentence": "彼は毎日の練習を「記録」している。",
+    "english": "He records how his practice goes every day.",
+    "answers": [
+      "きろく"
+    ],
+    "options": [
+      "きろく",
+      "ぎろく",
+      "きりょく",
+      "きおく"
+    ],
+    "explanation": "「記録」讀「きろく」（記＝き、録＝ろく）。「ぎろく」誤把記濁化（議録不是常用詞，語境也指紀錄練習，不成立）；「きりょく」把「録」誤讀成形近字「緑」的音「りょく」（「気力」雖是真詞，但「記録」不讀此音，代入句中也不成立）；「きおく」＝與近形真詞「記憶」混淆（「憶」不是「録」，「記録」不讀「きおく」）。故只有「きろく」成立。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kansatsu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "observation",
+    "sentence": "子どもたちは虫を「観察」して絵をかいた。",
+    "english": "The children observed the insects and then drew pictures.",
+    "answers": [
+      "かんさつ"
+    ],
+    "options": [
+      "かんさつ",
+      "がんさつ",
+      "かんざつ",
+      "かんさち"
+    ],
+    "explanation": "「観察」讀「かんさつ」（観＝かん、察＝さつ）。「がんさつ」誤把観濁化（偽札がんさつ＝偽鈔是別詞，孩子觀察昆蟲的語境不成立）；「かんざつ」誤把察濁化，是不存在的讀音；「かんさち」誤把察讀成さち，亦非此詞。故只有「かんさつ」成立。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-keiei",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "management, running a business",
+    "sentence": "父は小さなパン屋を「経営」している。",
+    "english": "My father runs a small bakery.",
+    "answers": [
+      "けいえい"
+    ],
+    "options": [
+      "けいえい",
+      "げいえい",
+      "けいえん",
+      "けえい"
+    ],
+    "explanation": "「経営」讀「けいえい」（経＝けい、営＝えい）。「げいえい」誤把経濁化，是不存在的讀音；「けいえん」誤把営讀成えん（敬遠けいえん是別詞，經營店舖的語境不成立）；「けえい」漏掉い的長音，亦非此詞。故只有「けいえい」成立。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-yunyuu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "import",
+    "sentence": "この店は外国から果物を「輸入」している。",
+    "english": "This shop imports fruit from abroad.",
+    "answers": [
+      "ゆにゅう"
+    ],
+    "options": [
+      "ゆにゅう",
+      "ゆうにゅう",
+      "ゆにゅ",
+      "しゅにゅう"
+    ],
+    "explanation": "「輸入」讀「ゆにゅう」（輸＝ゆ、入＝にゅう）。「ゆうにゅう」在輸後多加長音（牛乳ぎゅうにゅう類的誤推），是不存在的讀音；「ゆにゅ」漏掉入的長音；「しゅにゅう」誤把輸讀成しゅ（收入しゅうにゅう是別詞，從國外進口商品的語境不成立）。故只有「ゆにゅう」成立。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-keiyu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to go via, to pass through",
+    "sentence": "東京へ行くとき、私はいつも大阪を「経由」します。",
+    "english": "Naming the city the speaker always passes through on the way to Tokyo.",
+    "answers": [
+      "けいゆ"
+    ],
+    "options": [
+      "けいゆ",
+      "けいゆう",
+      "げいゆ",
+      "けいよ"
+    ],
+    "explanation": "経由唸「けいゆ」，表示中途經過某地。「けいゆう」多了長音不對；「げいゆ」把清音け錯讀成濁音げ；「けいよ」把ゆ錯成よ、字音不符，三者皆非此詞讀音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kakunin",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to confirm, to check",
+    "sentence": "出かける前に、戸じまりをもう一度「確認」します。",
+    "english": "The check the speaker does one more time before leaving the house.",
+    "answers": [
+      "かくにん"
+    ],
+    "options": [
+      "かくにん",
+      "がくにん",
+      "かくしん",
+      "かくねん"
+    ],
+    "explanation": "確認唸「かくにん」，指核對使其無誤。「がくにん」把清音か錯成濁音が；「かくしん」＝與近形真詞「確信」混淆（「認」與「信」都含「言」，但「確認」不讀「かくしん」）；「かくねん」＝把「認」的聲旁「忍」誤看成形近的「念」而讀成「ねん」，皆非此詞讀音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-teian",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "a proposal, a suggestion",
+    "sentence": "会議で部長が新しい「提案」をしました。",
+    "english": "Describing what the manager did at the meeting.",
+    "answers": [
+      "ていあん"
+    ],
+    "options": [
+      "ていあん",
+      "でいあん",
+      "ていえん",
+      "ていはん"
+    ],
+    "explanation": "提案唸「ていあん」，指提出方案。「でいあん」把清音て錯成濁音で；「ていえん」把あん錯成えん、會變成別的字音；「ていはん」把あ錯成は，皆非此詞正確讀音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-hyoumen",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "surface, exterior",
+    "sentence": "このテーブルは「表面」がとてもなめらかです。",
+    "english": "Describing how a table feels to the touch.",
+    "answers": [
+      "ひょうめん"
+    ],
+    "options": [
+      "ひょうめん",
+      "ひょめん",
+      "びょうめん",
+      "ひょうべん"
+    ],
+    "explanation": "表面唸「ひょうめん」，指物體的外層。「ひょめん」少了長音；「びょうめん」把清音ひ錯成濁音び；「ひょうべん」把め錯成べ，皆非此詞讀音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-idou",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to move, to relocate",
+    "sentence": "次の部屋へみんなで「移動」しましょう。",
+    "english": "Inviting everyone to move together to a different room.",
+    "answers": [
+      "いどう"
+    ],
+    "options": [
+      "いどう",
+      "いとう",
+      "いっどう",
+      "いどお"
+    ],
+    "explanation": "移動唸「いどう」，指從一處移到另一處。「いとう」把濁音ど錯成清音と；「いっどう」多了促音っ；「いどお」把う錯寫成お，皆非此詞正確讀音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-tokeru",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to melt, to dissolve",
+    "sentence": "君に触れられると、心の奥の冷たさまで「溶ける」気がして怖い。",
+    "english": "An intense, almost dependent confessional tone, describing the unease of your inner defenses dissolving when the other person touches you.",
+    "answers": [
+      "とける"
+    ],
+    "options": [
+      "とける",
+      "どける",
+      "とおける",
+      "とっける"
+    ],
+    "explanation": "「溶ける」讀作「とける」,表示固體化開、融化或情感、隔閡消融。干擾項:「どける」是濁音化,實為「退ける(どける)」的讀法,語意為挪開,在此句不成立;「とおける」加了長音,並非實際存在的讀法;「とっける」混入促音,亦非正確讀音。只有「とける」符合句中「冷たさが溶ける(冰冷感融化)」的語境。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-mayoi",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "hesitation, indecision, being unable to make up one's mind",
+    "sentence": "改札の前で足を止めたまま、行くべきか戻るべきかという「迷い」を、彼女はまだ手放せずにいた。",
+    "english": "Standing before a crossroads-like threshold, unable to decide which way to go.",
+    "answers": [
+      "まよい"
+    ],
+    "options": [
+      "まよい",
+      "まどい",
+      "まよひ",
+      "めい"
+    ],
+    "explanation": "動詞「迷う」的名詞形(連用形)為「まよい」。干擾項「まどい」是近義真詞「惑い」的讀音(「迷」的常用訓読只有「まよう」,「迷い」不讀「まどい」);「まよひ」是歷史假名遣的舊寫法、現代不讀此音;「めい」誤套音読み(如「迷惑」「迷路」)且漏看送假名「い」,皆非此處讀音,故唯一正解為「まよい」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kagayaku",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to shine, to sparkle",
+    "sentence": "君がくれた小さな星が、今も胸の奥で「輝く」のだろう。",
+    "english": "Treasuring the starlight someone gave you deep in your heart, whispering into the night that it still shines even now.",
+    "answers": [
+      "かがやく"
+    ],
+    "options": [
+      "かがやく",
+      "きらめく",
+      "かがやぐ",
+      "かかやく"
+    ],
+    "explanation": "「輝く」読作「かがやく」，意為閃耀、發光。干擾項「きらめく」是近義動詞「煌めく」的讀音（真詞、也接得上「～のだろう」，但「輝」不讀「きらめく」）；「かがやぐ」把語尾「く」濁化成「ぐ」，並無此動詞；「かかやく」第二音未濁化，母語者都不會接受，故唯一正解為「かがやく」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-eien",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "eternity, forever",
+    "sentence": "流れ星のように消えても、この願いだけは「永遠」でありたい。",
+    "english": "Under the night sky, watching a shooting star that vanishes in an instant, making a wish that this one hope might last forever.",
+    "answers": [
+      "えいえん"
+    ],
+    "options": [
+      "えいえん",
+      "えいおん",
+      "えいねん",
+      "えんえん"
+    ],
+    "explanation": "「永遠」読作「えいえん」，意為永恆。干擾項「えいおん」「えいねん」均為「遠」字的錯誤讀音；「えんえん」首字讀音錯誤（且易與「延々」混淆），在此語境母語者都不會接受，故唯一正解為「えいえん」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-sakebu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to shout, to cry out",
+    "sentence": "涙をこらえ、暗闇に向かって「叫ぶ」その声が、仲間を守る力になる。",
+    "english": "Holding back tears and crying out into the darkness, turning that voice into the strength to protect your friends.",
+    "answers": [
+      "さけぶ"
+    ],
+    "options": [
+      "さけぶ",
+      "さげぶ",
+      "さげる",
+      "さがす"
+    ],
+    "explanation": "「叫ぶ」讀作「さけぶ」,意為呼喊、吶喊。「さげぶ」是清濁錯誤的混淆;「さげる(下げる)」意為放下/降低,語境不成立;「さがす(探す)」意為尋找,與「向暗處吶喊」的語境不符。故唯一正解為「さけぶ」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-tatakau",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to fight, to battle",
+    "sentence": "守りたいものがあるから、私は逃げずに最後まで「戦う」と心に決めた。",
+    "english": "Because there is something you want to protect, you resolve not to run away but to fight to the very end.",
+    "answers": [
+      "たたかう"
+    ],
+    "options": [
+      "たたかう",
+      "たたがう",
+      "あらそう",
+      "たたく"
+    ],
+    "explanation": "「戦う」讀作「たたかう」,意為戰鬥、奮戰。「たたがう」是清濁錯誤;「あらそう」是近義動詞「争う」的讀音(真詞、也接得上「～と心に決めた」,但「戦」不讀「あらそう」);「たたく」是「叩く」的讀音混入(開頭同為「たた」,但少一拍,「戦う」不讀「たたく」),均非「戦う」的實際讀音。故唯一正解為「たたかう」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-korobu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to fall, to tumble down",
+    "sentence": "何度「転ぶ」ことがあっても、泥だらけの膝で立ち上がって、夢へ走り続ける。",
+    "english": "Depicting the struggle of youth: getting up on mud-caked knees and running on toward a dream, no matter how many times you fall.",
+    "answers": [
+      "ころぶ"
+    ],
+    "options": [
+      "ころぶ",
+      "ころがる",
+      "てんぶ",
+      "たおれる"
+    ],
+    "explanation": "「転ぶ」讀作「ころぶ」,意為跌倒、摔倒,與句中「何度~ことがあっても、立ち上がって」(即使一再~也爬起來)的語境吻合;「ころがる」是同字動詞「転がる」的讀音(語意雖通,但題目送假名印的是「ぶ」,「転ぶ」只能讀「ころぶ」);「てんぶ」誤套音読み「てん」(如「転倒」)再接送假名,並無此動詞;「たおれる」是近義動詞「倒れる」的讀音(「転」不讀「たおれる」,送假名也對不上),三者皆非「転ぶ」的讀音。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-inoru",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to pray; to wish for",
+    "sentence": "地平線にひとつだけ光る星を見上げて、遠く離れた人の幸せを「祈る」夜だった。",
+    "english": "A night of looking up at the one star shining on the horizon and praying for the happiness of someone far away.",
+    "answers": [
+      "いのる"
+    ],
+    "options": [
+      "いのる",
+      "いわう",
+      "きる",
+      "ねがう"
+    ],
+    "explanation": "「祈る」讀作「いのる」,意為祈禱、祈求。干擾項:「いわう」是形近字「祝う」的訓読み(「祈」「祝」同為「礻」旁,但「祈」不讀「いわう」);「きる」誤套音読み「き」(如「祈願」)再接送假名「る」,「祈る」不讀「きる」;「ねがう」是近義動詞「願う」的讀音(「祈願」正是「祈」加「願」,但「祈」不讀「ねがう」)。三者皆非此字讀音,只有「いのる」正確。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-utsuru",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to be reflected, to be mirrored, to appear (as an image)",
+    "sentence": "信号が青に変わる瞬間、濡れたアスファルトに朝の光が「映る」のを見て、胸が少しだけ高鳴った。",
+    "english": "On the early-morning way to school, standing at an intersection waiting for the light, the moment your heart stirs at the sight of light reflected on the ground.",
+    "answers": [
+      "うつる"
+    ],
+    "options": [
+      "うつる",
+      "うつす",
+      "うする",
+      "はえる"
+    ],
+    "explanation": "「映る」訓讀為「うつる」，意為映照、倒映，此處指晨光映在濕潤的路面上，為自動詞。干擾項「うつす」是同字他動詞「映す」的讀音（真詞，但送假名印的是「る」，且主語「光が」後接他動詞不成句）；「うする」並非實際存在的讀音，屬子音替換的造假讀；「はえる」是同字動詞「映える」的讀音（該詞須寫成「映える」，「映る」不讀「はえる」）。故唯一正解為「うつる」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-noboru",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "(of the sun) to rise, to climb",
+    "sentence": "大人になる季節へ続く長い階段の向こうで、まっすぐな朝日がゆっくり「昇る」のを、私は嘘をつかない心のままに見つめていた。",
+    "english": "At the far end of the long staircase leading toward the season of becoming an adult, with a heart that tells no lies, I gaze at the straight morning sun slowly rising.",
+    "answers": [
+      "のぼる"
+    ],
+    "options": [
+      "のぼる",
+      "しょうる",
+      "のぼせる",
+      "のばる"
+    ],
+    "explanation": "「昇る」讀作「のぼる」,指太陽升起或往上攀升;在「朝日が昇る」這個語境中只有「のぼる」成立。「しょうる」誤套音読み「しょう」(如「上昇」)再接送假名,並無此動詞;「のぼせる」是同族動詞「のぼせる(上せる)」的讀音混入(真詞,但送假名對不上,「昇る」不讀「のぼせる」);「のばる」把「ぼ」母音誤讀成「ば」。三者皆非「昇る」的正確讀音,故唯一正解為「のぼる」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-sawagu",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "to make noise, to be rowdy, to whoop it up",
+    "sentence": "誰かと比べる声なんていらない、胸に応援歌を抱いて思いきり「騒ぐ」夜が、いちばん自分らしい。",
+    "english": "Holding your very own cheer song close to your chest and comparing yourself to no one, whooping it up with all your heart through this night.",
+    "answers": [
+      "さわぐ"
+    ],
+    "options": [
+      "さわぐ",
+      "さわく",
+      "ざわぐ",
+      "さばぐ"
+    ],
+    "explanation": "「騒ぐ」讀作「さわぐ」,意為吵鬧、起鬨。語境是放聲喧鬧地度過自己的夜晚,動詞需要濁音的辭書形「さわぐ」。「さわく」缺了結尾的濁音、「ざわぐ」開頭多了濁音、「さばぐ」中間假名錯成「ば」,三者皆非此字的正確讀音,故唯一正解為「さわぐ」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-kage",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "shadow",
+    "sentence": "真上の太陽が照りつけて、足もとの「影」がいちばん短くなった。",
+    "english": "At noon, with the sun directly overhead, the dark shape that shifts along beside your feet shrinks to its shortest at this very moment.",
+    "answers": [
+      "かげ"
+    ],
+    "options": [
+      "かげ",
+      "がけ",
+      "かべ",
+      "かさ"
+    ],
+    "explanation": "「影」訓讀為「かげ」,指影子。正午太陽在正上方時,影子最短,呼應高掛中天的烈日意象。干擾項「がけ」「かべ」「かさ」皆非「影」的讀音,且在此語境中(腳邊變短的東西)語意不成立,故唯一正解為「かげ」。"
+  },
+  {
+    "id": "exam-kanji:n3-kanji-natsukashii",
+    "category": "exam-kanji",
+    "level": "N3",
+    "pattern": "漢字読み",
+    "meaning": "nostalgic; making one long for something",
+    "sentence": "古いアルバムを開くと、「懐かしい」気持ちになった。",
+    "english": "Opening the old album, I was flooded with nostalgia.",
+    "answers": [
+      "なつかしい"
+    ],
+    "options": [
+      "なつかしい",
+      "かいかしい",
+      "なつがしい",
+      "なづかしい"
+    ],
+    "explanation": "懐＝なつ(訓讀)，讀「なつかしい」。「かいかしい」誤用音讀かい；「なつがしい」「なづかしい」都多了不該有的濁音。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-keizai",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "economy",
+    "sentence": "毎朝、新聞で「経済」のニュースを読みます。",
+    "english": "Every morning I read the economics news in the newspaper.",
+    "answers": [
+      "けいざい"
+    ],
+    "options": [
+      "けいざい",
+      "けいさい",
+      "きょうざい",
+      "けえざい"
+    ],
+    "explanation": "「経」讀長音「けい」、「済」濁化讀「ざい」，故「経済」＝けいざい。「けいさい」沒把「済」讀濁音；「きょうざい」誤把「経」讀「きょう」；「けえざい」把長音誤寫成「けえ」。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-setsumei",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "explanation",
+    "sentence": "先生が 使い方を ていねいに「説明」して くれた。",
+    "english": "The teacher carefully explained how to use it.",
+    "answers": [
+      "せつめい"
+    ],
+    "options": [
+      "せつめい",
+      "せつめえ",
+      "せきめい",
+      "ぜつめい"
+    ],
+    "explanation": "「説」讀「せつ」、「明」讀長音「めい」，故「説明」＝せつめい。「せつめえ」把長音「めい」誤寫成「めえ」；「せきめい」把「説（せつ）」誤讀成「せき」；「ぜつめい」把語頭「せ」誤濁成「ぜ」（近「絶命」）。唯「せつめい」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-riyou",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "use",
+    "sentence": "図書館は だれでも 無料で「利用」できます。",
+    "english": "Anyone can use the library for free.",
+    "answers": [
+      "りよう"
+    ],
+    "options": [
+      "りよう",
+      "りょう",
+      "りゆう",
+      "りようう"
+    ],
+    "explanation": "「利」讀「り」、「用」讀「よう」，故「利用」＝りよう（三拍：り・よ・う）。「りょう」把「りよ」誤拼成拗音一拍「りょ」（少一拍，近「量／料」）；「りゆう」把「用（よう）」誤讀成「ゆう」（近「理由」）；「りようう」多加一個「う」。唯「りよう」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-seiji",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "politics",
+    "sentence": "若い 人も もっと「政治」に 関心を 持った ほうが いい。",
+    "english": "Young people would do well to take more interest in politics.",
+    "answers": [
+      "せいじ"
+    ],
+    "options": [
+      "せいじ",
+      "せいち",
+      "せえじ",
+      "しょうじ"
+    ],
+    "explanation": "「政」讀長音「せい」、「治」在此濁化讀「じ」，故「政治」＝せいじ。「せいち」沒把「治」讀濁音（清音「ち」）；「せえじ」把長音「せい」誤寫成「せえ」；「しょうじ」把「政（せい）」誤讀成「しょう」。唯「せいじ」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-yotei",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "plan; schedule",
+    "sentence": "来月の 旅行の「予定」は もう 決まりました。",
+    "english": "Next month's travel plans are already settled.",
+    "answers": [
+      "よてい"
+    ],
+    "options": [
+      "よてい",
+      "ようてい",
+      "よてえ",
+      "よでい"
+    ],
+    "explanation": "「予」讀短音「よ」、「定」讀長音「てい」，故「予定」＝よてい。「ようてい」把「予（よ）」誤讀成長音「よう」；「よてえ」把長音「てい」誤寫成「てえ」；「よでい」把「定（てい）」誤濁成「でい」。唯「よてい」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-ryokou",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "travel; trip",
+    "sentence": "夏休みに 家族で 沖縄へ「旅行」に 行きます。",
+    "english": "Over summer break, I'm going to Okinawa with my family for a trip.",
+    "answers": [
+      "りょこう"
+    ],
+    "options": [
+      "りょこう",
+      "りょうこう",
+      "りょこ",
+      "りこう"
+    ],
+    "explanation": "「旅」讀拗音「りょ」（一拍）、「行」讀長音「こう」，故「旅行」＝りょこう。「りょうこう」把「旅（りょ）」誤讀成長音「りょう」；「りょこ」漏掉「行」的長音尾「う」（少一拍）；「りこう」把拗音「りょ」誤讀成直音「り」（近「利口」）。唯「りょこう」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-undou",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "exercise; movement",
+    "sentence": "健康の ために、毎朝 公園で 軽い「運動」を して います。",
+    "english": "For my health, I do a bit of light exercise in the park every morning.",
+    "answers": [
+      "うんどう"
+    ],
+    "options": [
+      "うんどう",
+      "うんとう",
+      "うんど",
+      "うどう"
+    ],
+    "explanation": "「運」讀「うん」、「動」濁化讀長音「どう」，故「運動」＝うんどう。「うんとう」沒把「動」讀濁音（清音「とう」）；「うんど」漏掉「動」的長音尾「う」（少一拍）；「うどう」漏掉「運（うん）」的撥音「ん」。唯「うんどう」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-aji",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "taste; flavor",
+    "sentence": "この スープは すこし うすいので、もう 少し「味」を つけましょう。",
+    "english": "This soup is a bit bland, so let's add a little more flavor.",
+    "answers": [
+      "あじ"
+    ],
+    "options": [
+      "あじ",
+      "あぢ",
+      "み",
+      "あい"
+    ],
+    "explanation": "「味」單獨作名詞用訓讀「あじ」，本句指食物的味道。「あぢ」是把「じ」誤寫成現代假名遣已不用的「ぢ」；「み」是「味」的音讀，多用於「意味（いみ）／興味（きょうみ）」等詞，單獨指食物滋味要用訓讀「あじ」；「あい」與「味」的讀音無關。指食物味道唯「あじ」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-kazoku",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "family",
+    "sentence": "日曜日は「家族」と いっしょに 公園で お弁当を 食べました。",
+    "english": "On Sunday, I ate a bento in the park together with my family.",
+    "answers": [
+      "かぞく"
+    ],
+    "options": [
+      "かぞく",
+      "かそく",
+      "けぞく",
+      "かずく"
+    ],
+    "explanation": "「家」讀「か」、「族」濁化讀「ぞく」，故「家族」＝かぞく。「かそく」沒把「族」讀濁音（清音「そく」，近「加速」）；「けぞく」把「家（か）」誤讀成「け」；「かずく」把「ぞ」誤讀成「ず」。唯「かぞく」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-unten",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "driving, to drive",
+    "sentence": "兄は毎朝、車を「運転」して会社へ行きます。",
+    "english": "My older brother drives to work every morning.",
+    "answers": [
+      "うんてん"
+    ],
+    "options": [
+      "うんてん",
+      "うんでん",
+      "うってん",
+      "うんてい"
+    ],
+    "explanation": "正解「うんてん」：運=うん、転=てん，無濁音、無促音。干擾「うんでん」把第二字濁化成「でん」（清濁陷阱），不存在此讀法。「うってん」多插促音「っ」（促音陷阱），讀法不成立。「うんてい」把「てん」誤聽成「てい」（近形/撥音與長音混淆），不是此詞讀音。四選只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-shinsetsu",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "kind, friendly",
+    "sentence": "道に迷ったとき、駅員さんがとても「親切」でした。",
+    "english": "When I got lost, the station attendant was very kind.",
+    "answers": [
+      "しんせつ"
+    ],
+    "options": [
+      "しんせつ",
+      "しんぜつ",
+      "じんせつ",
+      "しんせい"
+    ],
+    "explanation": "正解「しんせつ」：親=しん、切=せつ。干擾「しんぜつ」把「せつ」濁化（清濁陷阱），無此讀法。「じんせつ」把首音「しん」誤作「じん」（雖然親有じん的音讀，但「親切」固定讀しん；此處給的是錯誤組合，並非另一個合法讀音的整詞），語感不成立。「しんせい」把「せつ」改成「せい」（促音脫落＋長音混淆，近形假名陷阱），不是此詞讀音。只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-bunka",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "culture",
+    "sentence": "日本の「文化」について、もっと勉強したいです。",
+    "english": "I want to study Japanese culture in more depth.",
+    "answers": [
+      "ぶんか"
+    ],
+    "options": [
+      "ぶんか",
+      "ぶんが",
+      "ぷんか",
+      "ぼんか"
+    ],
+    "explanation": "正解「ぶんか」：文=ぶん、化=か。干擾「ぶんが」把「か」濁化成「が」（清濁陷阱），無此讀法。「ぷんか」把首音「ぶ」誤作半濁「ぷ」（近形假名陷阱），不成立。「ぼんか」把「ぶん」誤作「ぼん」（母音混淆），不是此詞讀音。只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-ryori",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "cooking, dish (food)",
+    "sentence": "母が作る「料理」は、世界で一番おいしいです。",
+    "english": "The food my mother makes is the most delicious in the world.",
+    "answers": [
+      "りょうり"
+    ],
+    "options": [
+      "りょうり",
+      "りょり",
+      "りゅうり",
+      "りょうりょ"
+    ],
+    "explanation": "正解「りょうり」：料=りょう（含長音）、理=り。干擾「りょり」漏掉長音「う」（長音脫落陷阱），讀法不成立。「りゅうり」把拗音「りょ」誤作「りゅう」（近形拗音陷阱），不是此詞讀音。「りょうりょ」把第二字「り」誤作拗音「りょ」（多餘拗音），不成立。只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-sewa",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "care, looking after",
+    "sentence": "毎日、犬の「世話」をするのは私の仕事です。",
+    "english": "Looking after the dog every day is my job.",
+    "answers": [
+      "せわ"
+    ],
+    "options": [
+      "せわ",
+      "せいわ",
+      "ぜわ",
+      "せば"
+    ],
+    "explanation": "正解「せわ」：世=せ、話=わ（世＝せ、話＝わ，皆為音讀）。干擾「せいわ」多加長音「い」（長音陷阱），讀法不成立。「ぜわ」把首音「せ」濁化（清濁陷阱），無此讀法。「せば」把「わ」誤作「ば」（近形假名わ／ば混淆），不是此詞讀音。只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-chizu",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "map",
+    "sentence": "知らない町では、「地図」を見ながら歩きます。",
+    "english": "In an unfamiliar town, I walk while looking at a map.",
+    "answers": [
+      "ちず"
+    ],
+    "options": [
+      "ちず",
+      "ちす",
+      "じず",
+      "ちづ"
+    ],
+    "explanation": "正解「ちず」：地=ち、図=ず。干擾「ちす」把「ず」清音化成「す」（清濁陷阱），讀法不成立。「じず」把首音「ち」濁化成「じ」（清濁陷阱），無此讀法。「ちづ」用近形假名「づ」取代「ず」（同音近形假名陷阱，標準寫法為ず），不是此詞正確假名。只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-kuukou",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "airport",
+    "sentence": "飛行機が遅れて、「空港」で三時間も待ちました。",
+    "english": "The plane was delayed, and I waited three whole hours at the airport.",
+    "answers": [
+      "くうこう"
+    ],
+    "options": [
+      "くうこう",
+      "くこう",
+      "くうごう",
+      "くうこ"
+    ],
+    "explanation": "正解「くうこう」：空=くう（長音）、港=こう（長音）。干擾「くこう」漏掉第一個長音「う」（長音脫落陷阱），讀法不成立。「くうごう」把「こう」濁化成「ごう」（清濁陷阱），無此讀法。「くうこ」漏掉第二個長音（長音脫落），不是此詞讀音。只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-koujou",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "factory",
+    "sentence": "父はあの大きな「工場」で長く働いています。",
+    "english": "My father has worked at that big factory for a long time.",
+    "answers": [
+      "こうじょう"
+    ],
+    "options": [
+      "こうじょう",
+      "こうじょ",
+      "こじょう",
+      "こうしょう"
+    ],
+    "explanation": "正解「こうじょう」：工=こう（長音）、場=じょう（拗音＋長音）。干擾「こうじょ」漏掉第二字長音「う」（長音脫落陷阱），讀法不成立。「こじょう」漏掉第一個長音（長音脫落），不成立。「こうしょう」把「じょう」清音化成「しょう」（清濁陷阱），不是此詞讀音。只有一個成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-ginkou",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "bank",
+    "sentence": "お金を おろす ために、駅前の「銀行」へ 行きました。",
+    "english": "To withdraw money, I went to the bank in front of the station.",
+    "answers": [
+      "ぎんこう"
+    ],
+    "options": [
+      "ぎんこう",
+      "きんこう",
+      "ぎんごう",
+      "ぎんこ"
+    ],
+    "explanation": "「銀」讀濁音「ぎん」、「行」讀長音「こう」，故「銀行」＝ぎんこう。「きんこう」把語頭「銀（ぎん）」誤讀成清音「きん」（近「均衡／近郊」）；「ぎんごう」把「行（こう）」誤濁成「ごう」；「ぎんこ」漏掉「行」的長音尾「う」（少一拍，近「銀庫」）。唯「ぎんこう」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-shitsumon",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "to ask a question; question",
+    "sentence": "わからない ことが あったら、いつでも「質問」して ください。",
+    "english": "Whenever there's something you don't understand, please feel free to ask.",
+    "answers": [
+      "しつもん"
+    ],
+    "options": [
+      "しつもん",
+      "しづもん",
+      "じつもん",
+      "しつぼん"
+    ],
+    "explanation": "「質」讀「しつ」、「問」讀「もん」，故「質問」＝しつもん。「しづもん」把「つ」誤濁成「づ」（清濁混淆，無此讀法）；「じつもん」把語頭「し」誤濁成「じ」（近「実問」）；「しつぼん」把「問（もん）」誤濁成「ぼん」。唯「しつもん」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-shippai",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "failure",
+    "sentence": "一度「失敗」しても、もう 一度 やって みれば いい。",
+    "english": "Even if you fail once, you can just try again.",
+    "answers": [
+      "しっぱい"
+    ],
+    "options": [
+      "しっぱい",
+      "しつばい",
+      "しっぱつ",
+      "しゅっぱい"
+    ],
+    "explanation": "「失敗」＝しっぱい：「失」接「敗」時音便為促音「しっ」，「敗」讀半濁音「ぱい」。干擾排除：「しつばい」未起促音、且「ぱ」誤作濁音「ば」；「しっぱつ」末尾誤作「つ」（與「出発＝しゅっぱつ」混淆）；「しゅっぱい」誤把「し」拗音化成「しゅ」。唯「しっぱい」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-sanpo",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "a walk; stroll",
+    "sentence": "天気が いい 日は、犬と いっしょに 公園を「散歩」します。",
+    "english": "On nice days, I take a walk in the park together with my dog.",
+    "answers": [
+      "さんぽ"
+    ],
+    "options": [
+      "さんぽ",
+      "さんぼ",
+      "さんほ",
+      "さんぽう"
+    ],
+    "explanation": "「散」讀撥音「さん」、「歩」在此讀半濁音「ぽ」，故「散歩」＝さんぽ。「さんぼ」把半濁音「ぽ」誤讀成濁音「ぼ」；「さんほ」把半濁音「ぽ」誤讀成清音「ほ」；「さんぽう」多加長音尾「う」（多一拍，近「三方」）。唯「さんぽ」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-atsumeru",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "to collect; to gather",
+    "sentence": "弟は 小さい ころから、外国の 切手を「集める」のが 好きだ。",
+    "english": "My younger brother has loved collecting foreign stamps since he was little.",
+    "answers": [
+      "あつめる"
+    ],
+    "options": [
+      "あつめる",
+      "あづめる",
+      "あつまる",
+      "あづまる"
+    ],
+    "explanation": "「集める」是他動詞，訓讀「あつめる」，本句「外国の切手を集める」是弟弟主動『把郵票收集起來』。「あつまる」是自動詞「集まる」的讀音（東西自己聚集），與本句用「を」的他動詞語意不合；「あづめる」「あづまる」把「つ」誤寫成現代假名遣已不用的濁音「づ」。唯「あつめる」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-oya",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "parents",
+    "sentence": "私の「親」は今、田舎に住んでいます。",
+    "english": "A situation talking about where one's own family lives.",
+    "answers": [
+      "おや"
+    ],
+    "options": [
+      "おや",
+      "しん",
+      "した",
+      "ちち"
+    ],
+    "explanation": "正解「おや」是「親（父母）」當名詞時的訓讀。干擾「しん」是「親」的音讀，只用於複合詞（如 しんせつ 親切），單獨當名詞的「親」不這樣讀；「した」來自「親しい（したしい）」的詞幹，只出現在帶送假名的形容詞中，單獨的「親」不能讀「した」；「ちち」是「父」的讀音，意思相近、容易混淆，但並非「親」的讀音。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-kyuukou",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "express train",
+    "sentence": "駅に着いたら、ちょうど「急行」が来ました。",
+    "english": "A situation of catching a train at the station.",
+    "answers": [
+      "きゅうこう"
+    ],
+    "options": [
+      "きゅうこう",
+      "きゅこう",
+      "きゅうごう",
+      "ぎゅうこう"
+    ],
+    "explanation": "正解「きゅうこう」是「急行（快車）」的標準音讀。干擾「きゅこう」少了「きゅう」的長音；「きゅうごう」把「こう」錯讀成濁音「ごう」；「ぎゅうこう」把「きゅう」錯讀成「ぎゅう」。三者都不是「急行」的合法讀音。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-majime",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "serious, conscientious",
+    "sentence": "彼はとても「真面目」な学生です。",
+    "english": "A scene describing a student's personality.",
+    "answers": [
+      "まじめ"
+    ],
+    "options": [
+      "まじめ",
+      "まじめい",
+      "まめじ",
+      "ましめ"
+    ],
+    "explanation": "正解「まじめ」是「真面目」的固定讀音（熟字訓）。干擾「まじめい」多加了「い」的長音；「まめじ」把「じ」「め」順序顛倒；「ましめ」把濁音「じ」錯讀成清音「し」。三者皆非「真面目」的讀法。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-toshi",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "city, metropolis",
+    "sentence": "大きな「都市」には人がたくさん集まります。",
+    "english": "A scene talking about a city's population.",
+    "answers": [
+      "とし"
+    ],
+    "options": [
+      "とし",
+      "とうし",
+      "とじ",
+      "どし"
+    ],
+    "explanation": "正解「とし」是「都市」的音讀。干擾「とうし」在「と」後多加了長音；「とじ」把「し」錯讀成濁音「じ」；「どし」把「と」錯讀成濁音「ど」。三者都不是「都市」的合法讀音。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-keikaku",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "plan, planning",
+    "sentence": "夏休みの「計画」をみんなで考えました。",
+    "english": "A scene where everyone discusses plans for the holidays.",
+    "answers": [
+      "けいかく"
+    ],
+    "options": [
+      "けいかく",
+      "けいがく",
+      "けかく",
+      "けいかぐ"
+    ],
+    "explanation": "正解「けいかく」是「計画」的音讀。干擾「けいがく」把「か」錯讀成濁音「が」；「けかく」少了「けい」的長音；「けいかぐ」把「く」錯讀成濁音「ぐ」。三者皆非「計画」的讀法。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-gyuunyuu",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "milk",
+    "sentence": "毎朝、コップ一杯の「牛乳」を飲みます。",
+    "english": "Drinking a glass of milk every morning.",
+    "answers": [
+      "ぎゅうにゅう"
+    ],
+    "options": [
+      "ぎゅうにゅう",
+      "きゅうにゅう",
+      "ぎゅうにゅ",
+      "ぎゅにゅう"
+    ],
+    "explanation": "「牛」濁音拗長音讀「ぎゅう」、「乳」讀「にゅう」，故「牛乳」＝ぎゅうにゅう。「きゅうにゅう」把「牛」誤讀成清音「きゅう」；「ぎゅうにゅ」漏了「乳」的長音；「ぎゅにゅう」漏了「牛」的長音。三個讀法都不被母語者接受，唯「ぎゅうにゅう」成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-daidokoro",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "kitchen",
+    "sentence": "母は「台所」で晩ご飯を作っています。",
+    "english": "Mom is making dinner in the kitchen.",
+    "answers": [
+      "だいどころ"
+    ],
+    "options": [
+      "だいどころ",
+      "たいどころ",
+      "だいところ",
+      "だいどごろ"
+    ],
+    "explanation": "「台所」是慣用讀法＝だいどころ（「台」だい、「所」連濁讀「どころ」）。「たいどころ」把「台」誤讀成清音「たい」；「だいところ」漏掉「所」的連濁；「だいどごろ」把濁音放錯位置。三者都不成立，唯「だいどころ」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-shinamono",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "goods, merchandise",
+    "sentence": "この店は「品物」がたくさんあって、選ぶのが楽しいです。",
+    "english": "This shop has lots of stuff, so browsing is fun.",
+    "answers": [
+      "しなもの"
+    ],
+    "options": [
+      "しなもの",
+      "ひんもの",
+      "しなぶつ",
+      "しなもん"
+    ],
+    "explanation": "「品物」用訓讀＝しなもの（「品」しな、「物」もの）。「ひんもの」把「品」誤讀成音讀「ひん」；「しなぶつ」把「物」誤讀成音讀「ぶつ」，訓音混搭不成立；「しなもん」是口語訛音，不是正規讀音。唯「しなもの」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-yuubinkyoku",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "post office",
+    "sentence": "手紙を出しに「郵便局」へ行きます。",
+    "english": "Going to the post office to mail a letter.",
+    "answers": [
+      "ゆうびんきょく"
+    ],
+    "options": [
+      "ゆうびんきょく",
+      "ゆうべんきょく",
+      "ゆうびんきょう",
+      "ゆびんきょく"
+    ],
+    "explanation": "「郵便局」＝ゆうびんきょく（郵ゆう、便びん、局きょく）。「ゆうべんきょく」把「便」誤讀成「べん」；「ゆうびんきょう」漏了「局」末尾的「く」；「ゆびんきょく」漏了「郵」的長音。三者都不成立，唯「ゆうびんきょく」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-fuben",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "inconvenient",
+    "sentence": "駅から遠いので、この町は少し「不便」です。",
+    "english": "It's far from the station, so this town is a bit inconvenient.",
+    "answers": [
+      "ふべん"
+    ],
+    "options": [
+      "ふべん",
+      "ぶべん",
+      "ふへん",
+      "ふうべん"
+    ],
+    "explanation": "「不便」＝ふべん（不ふ、便べん）。「ぶべん」把「不」誤讀成濁音「ぶ」；「ふへん」把「便」讀成清音，會變成另一個詞「不変（不變）」，與「離車站遠所以不方便」的語境不合；「ふうべん」多了不存在的長音。唯「ふべん」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-kokusai",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "international",
+    "sentence": "来月、大きな「国際」会議が開かれます。",
+    "english": "A large international conference will be held next month.",
+    "answers": [
+      "こくさい"
+    ],
+    "options": [
+      "こくさい",
+      "こうさい",
+      "ごくさい",
+      "こくざい"
+    ],
+    "explanation": "「国際」＝こくさい（国こく、際さい）。「こうさい」會變成另一個詞「交際（交往）」，與「國際會議」的語境不合；「ごくさい」把「国」誤讀成濁音「ごく」；「こくざい」把「際」誤讀成濁音「ざい」。唯「こくさい」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-sekai",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "world",
+    "sentence": "わたしは「世界」のいろいろな国へ行ってみたいです。",
+    "english": "Talking about a wish to travel somewhere in the future.",
+    "answers": [
+      "せかい"
+    ],
+    "options": [
+      "せかい",
+      "せいかい",
+      "せっかい",
+      "せがい"
+    ],
+    "explanation": "正解「せかい」是「世界」的正確讀音，意為世界。「せいかい」誤把「せ」拉成長音；「せっかい」誤加促音；「せがい」把清音「か」誤讀成濁音「が」。三者都不是「世界」的合法讀音，只有「せかい」成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-kenkyuu",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "research",
+    "sentence": "兄は大学で日本語の「研究」をしています。",
+    "english": "Introducing to someone what one's older brother is currently doing at university.",
+    "answers": [
+      "けんきゅう"
+    ],
+    "options": [
+      "けんきゅう",
+      "けんきょう",
+      "げんきゅう",
+      "けんきゅ"
+    ],
+    "explanation": "正解「けんきゅう」是「研究」的正確讀音，意為研究。「けんきょう」把「きゅう」誤讀成「きょう」；「げんきゅう」把開頭清音「け」誤讀成濁音「げ」；「けんきゅ」漏掉長音「う」。三者都不是「研究」的合法讀音，只有「けんきゅう」成立。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-shigoto",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "work; job",
+    "sentence": "兄は 毎日 朝 早くから 夜 おそくまで「仕事」を して います。",
+    "english": "My older brother works from early morning until late at night every day.",
+    "answers": [
+      "しごと"
+    ],
+    "options": [
+      "しごと",
+      "しこと",
+      "じごと",
+      "しごど"
+    ],
+    "explanation": "「仕事」用訓讀，「仕」讀「し」、「事」連濁讀「ごと」，故「仕事」＝しごと。「しこと」沒把「事」連濁（清音「こと」）；「じごと」把語頭「し」誤濁成「じ」；「しごど」把詞尾「と」誤濁成「ど」。唯「しごと」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-tenki",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "weather",
+    "sentence": "明日は いい「天気」に なる そうなので、海へ 行こうと 思います。",
+    "english": "I hear it will be nice weather tomorrow, so I plan to go to the beach.",
+    "answers": [
+      "てんき"
+    ],
+    "options": [
+      "てんき",
+      "でんき",
+      "てんぎ",
+      "てき"
+    ],
+    "explanation": "「天」讀「てん」、「気」讀「き」，故「天気」＝てんき。「でんき」把語頭「て」誤濁成「で」（變成另一個詞「電気」的讀音）；「てんぎ」把詞尾「き」誤濁成「ぎ」；「てき」漏掉「天（てん）」的撥音「ん」。唯「てんき」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-genki",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "lively; healthy; full of energy",
+    "sentence": "ひさしぶりに 会った 祖母は、思った より ずっと「元気」でした。",
+    "english": "My grandmother, whom I hadn't seen in a long time, was far more energetic than I'd expected.",
+    "answers": [
+      "げんき"
+    ],
+    "options": [
+      "げんき",
+      "けんき",
+      "げんぎ",
+      "げき"
+    ],
+    "explanation": "「元」濁化讀「げん」、「気」讀「き」，故「元気」＝げんき。「けんき」沒把語頭讀濁音（清音「け」）；「げんぎ」把詞尾「き」誤濁成「ぎ」；「げき」漏掉「元（げん）」的撥音「ん」。唯「げんき」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-chuui",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "caution; care; watch out",
+    "sentence": "道が こおって いて すべりやすいので、歩く ときは「注意」して ください。",
+    "english": "The road is frozen and slippery, so please be careful when you walk.",
+    "answers": [
+      "ちゅうい"
+    ],
+    "options": [
+      "ちゅうい",
+      "じゅうい",
+      "ちゅい",
+      "ちょうい"
+    ],
+    "explanation": "「注意」＝ちゅうい（注ちゅう、意い）。「じゅうい」把語頭「ちゅ」誤讀成濁音「じゅ」，會變成另一個詞「獣医（獸醫）」，與提醒小心的語境不合；「ちゅい」漏掉了「注（ちゅう）」的長音；「ちょうい」把拗音「ちゅ」誤讀成「ちょ」，會變成另一個詞「弔意（弔唁之意）」，語意不合。三者皆不被母語者接受，唯「ちゅうい」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-shakai",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "society",
+    "sentence": "大学を 出て、来月から いよいよ「社会」に 出て 働きます。",
+    "english": "After graduating from university, next month I'll finally go out into society and start working.",
+    "answers": [
+      "しゃかい"
+    ],
+    "options": [
+      "しゃかい",
+      "じゃかい",
+      "しゃがい",
+      "しゃかいい"
+    ],
+    "explanation": "「社会」＝しゃかい（社しゃ、会かい）。「じゃかい」把語頭「しゃ」誤讀成濁音「じゃ」，不是正規讀音；「しゃがい」把「会（かい）」誤讀成濁音「がい」，會變成另一個詞「社外（公司外）」，與踏入社會工作的語境不合；「しゃかいい」在詞尾多了一個不存在的「い」。三者皆不成立，唯「しゃかい」正確。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-saku",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "to bloom, to blossom",
+    "sentence": "庭の花がまた「咲く」季節になったね。",
+    "english": "Looking at the buds that have appeared again this year, you remember that summer you promised to spend together last year.",
+    "answers": [
+      "さく"
+    ],
+    "options": [
+      "さく",
+      "さぐ",
+      "しく",
+      "せく"
+    ],
+    "explanation": "「咲く」讀作「さく」,意為花朵綻放。干擾項「さぐ」把清音濁化、「しく」「せく」都改了第一個假名,均非此字讀音,在此句也不成立,正解唯一為「さく」。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-namida",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "tears",
+    "sentence": "駅で手を振ると、「涙」が出た。",
+    "english": "At the moment of waving goodbye on the platform, you promised to meet again, yet the feelings welled up a step ahead of you.",
+    "answers": [
+      "なみだ"
+    ],
+    "options": [
+      "なみだ",
+      "なみた",
+      "なまだ",
+      "なびだ"
+    ],
+    "explanation": "「涙」讀作「なみだ」,意為眼淚。干擾項「なみた」把濁音清化、「なまだ」「なびだ」改了中間假名,皆非此字讀音,在此句也不成立,正解唯一為「なみだ」。"
+  },
+  {
+    "id": "exam-kanji:n4-kanji-senaka",
+    "category": "exam-kanji",
+    "level": "N4",
+    "pattern": "漢字読み",
+    "meaning": "back (of the body)",
+    "sentence": "信号が青に変わると、あの人の「背中」がどんどん遠くなっていく。",
+    "english": "At an early-morning intersection, the moment the light turns green the person you like walks off into the distance, and you watch their retreating figure.",
+    "answers": [
+      "せなか"
+    ],
+    "options": [
+      "せなか",
+      "せたか",
+      "せいなか",
+      "せなが"
+    ],
+    "explanation": "「背中」讀作「せなか」,指人的後背、背影。干擾項中「せたか」(濁音化)、「せいなか」(多了長音)、「せなが」(尾音濁音化)都不是「背中」的讀音,在此語境也無法成立,故唯一正解為「せなか」。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-gakkou",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "school",
+    "sentence": "毎日、自転車で「学校」へ行きます。",
+    "english": "Going to school by bicycle every day.",
+    "answers": [
+      "がっこう"
+    ],
+    "options": [
+      "がっこう",
+      "がくこう",
+      "がっこ",
+      "かっこう"
+    ],
+    "explanation": "「学」在「校（こう）」前促音化讀「がっ」、「校」讀長音「こう」，故「学校」＝がっこう。「がくこう」沒促音化；「がっこ」漏掉長音；「かっこう」沒把「学」讀濁音「がっ」（且 かっこう＝格好）。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-sensei",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "teacher",
+    "sentence": "山田「先生」は とても やさしいです。",
+    "english": "Mr. Yamada, the teacher, is very kind.",
+    "answers": [
+      "せんせい"
+    ],
+    "options": [
+      "せんせい",
+      "せんせ",
+      "ぜんせい",
+      "せいせい"
+    ],
+    "explanation": "「先」讀「せん」、「生」在此讀長音「せい」，故「先生」＝せんせい。「せんせ」漏掉長音；「ぜんせい」把「先」誤濁音化成「ぜん」；「せいせい」把「先」誤讀成「せい」。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-mainichi",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "every day",
+    "sentence": "わたしは「毎日」コーヒーを のみます。",
+    "english": "I drink coffee every day.",
+    "answers": [
+      "まいにち"
+    ],
+    "options": [
+      "まいにち",
+      "めいにち",
+      "まいひ",
+      "まいにつ"
+    ],
+    "explanation": "「毎」讀「まい」、「日」在此讀「にち」，故「毎日」＝まいにち。「めいにち」把「毎」誤讀成「めい」（那是「命日」的讀音）；「まいひ」把「日」讀成訓讀「ひ」；「まいにつ」把「にち」誤讀成促音「につ」。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-taberu",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "to eat",
+    "sentence": "あさ、くだものを「食べます」。",
+    "english": "Eating fruit in the morning.",
+    "answers": [
+      "たべます"
+    ],
+    "options": [
+      "たべます",
+      "だべます",
+      "たへます",
+      "ためます"
+    ],
+    "explanation": "「食」訓讀「た」、送りがな「べます」，故「食べます」＝たべます。「だべます」把「た」誤濁音成「だ」；「たへます」沒把「べ」讀濁音；「ためます」把「べ」誤讀成「め」。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-mizu",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "water",
+    "sentence": "あついので、つめたい「水」を のみます。",
+    "english": "Because it's hot, drinking cold water.",
+    "answers": [
+      "みず"
+    ],
+    "options": [
+      "みず",
+      "みす",
+      "すい",
+      "みづ"
+    ],
+    "explanation": "「水」單獨當名詞時用訓讀「みず」。「みす」漏掉濁音（ず→す）；「すい」是音讀（用於「水曜日」等複合詞）、單獨的『水』不這樣讀；「みづ」是歷史假名遣的舊寫法、現代標準寫作「みず」。此處單獨名詞唯「みず」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-tomodachi",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "friend",
+    "sentence": "あした「友達」と こうえんで あそびます。",
+    "english": "Playing with a friend at the park tomorrow.",
+    "answers": [
+      "ともだち"
+    ],
+    "options": [
+      "ともだち",
+      "ともたち",
+      "ゆうだち",
+      "とまだち"
+    ],
+    "explanation": "「友」訓讀「とも」、「達」在此讀濁音「だち」，故「友達」＝ともだち。「ともたち」沒把「達」讀濁音（たち→應為だち）；「ゆうだち」把「友」誤用音讀「ゆう」（且 ゆうだち＝夕立、午後雷陣雨）；「とまだち」把「とも」誤讀成「とま」。此處唯「ともだち」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-yasumu",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "to rest / take time off",
+    "sentence": "かぜを ひいたので、きょうは かいしゃを「休みます」。",
+    "english": "Because I caught a cold, I'm taking the day off work.",
+    "answers": [
+      "やすみます"
+    ],
+    "options": [
+      "やすみます",
+      "やしみます",
+      "きゅうみます",
+      "やすめます"
+    ],
+    "explanation": "「休」訓讀「やす」、送りがな「みます」，故「休みます」＝やすみます。「やしみます」把「やす」誤讀成「やし」；「きゅうみます」把「休」誤用音讀「きゅう」（用於「休日」等複合詞）；「やすめます」是可能形/別的活用、與辭書形「休む」的ます形不符。此處唯「やすみます」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-ame",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "rain",
+    "sentence": "そとは「雨」なので、かさを もって いきます。",
+    "english": "It's raining outside, so taking an umbrella out.",
+    "answers": [
+      "あめ"
+    ],
+    "options": [
+      "あめ",
+      "あま",
+      "う",
+      "あね"
+    ],
+    "explanation": "「雨」單獨當名詞時用訓讀「あめ」。「あま」是複合詞時的讀法（如「雨水＝あまみず」）、單獨的『雨』不這樣讀；「う」是音讀（用於「雨天」等）、此處非複合詞；「あね」與「雨」無關（あね＝姉、姊姊）。此處單獨名詞唯「あめ」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-kawa",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "river",
+    "sentence": "あの「川」で 魚が およいで います。",
+    "english": "There are fish swimming in that river.",
+    "answers": [
+      "かわ"
+    ],
+    "options": [
+      "かわ",
+      "がわ",
+      "せん",
+      "かは"
+    ],
+    "explanation": "正解「かわ」：「川」單獨當名詞時讀訓讀 かわ，句中是『那條河』，正確。干擾「がわ」：濁音化只在複合詞（例：かわ→がわ 如 みぎがわ 右側）才發生，單獨的「川」不濁音，此語境不成立。干擾「せん」：是音讀，只用於複合詞（如 かせん 河川），單獨的「川」要用訓讀「かわ」，不成立。干擾「かは」：是歷史假名遣的舊寫法，現代標準寫作「かわ」，現代讀音不採用。陷阱類型＝清濁混淆＋音訓混淆＋歷史假名遣干擾。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-yama",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "mountain",
+    "sentence": "なつ休みに たかい「山」に のぼりました。",
+    "english": "During summer vacation, I climbed a high mountain.",
+    "answers": [
+      "やま"
+    ],
+    "options": [
+      "やま",
+      "さん",
+      "ざん",
+      "かわ"
+    ],
+    "explanation": "正解「やま」：「山」單獨名詞讀訓讀 やま，句中『爬上高山』，正確。干擾「さん」：是音讀，只用於複合詞（如 ふじさん 富士山），此處 山 是單獨名詞、前面被『たかい』修飾，不讀音讀，明確不成立。干擾「ざん」：是音讀的連濁形，只出現在複合詞後半（如 かざん 火山、とざん 登山），單獨的「山」不這樣讀。干擾「かわ」：是「川」的讀音，山與川是成對學習的基本漢字、容易互相混淆，但並非「山」的讀音。陷阱類型＝音訓混淆＋連濁形干擾＋成對漢字混淆。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-asa",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "morning",
+    "sentence": "まいにち「朝」 六じに おきます。",
+    "english": "I get up at six every morning.",
+    "answers": [
+      "あさ"
+    ],
+    "options": [
+      "あさ",
+      "あざ",
+      "ちょう",
+      "けさ"
+    ],
+    "explanation": "正解「あさ」：「朝」單獨名詞讀訓讀 あさ，句中『每天早上六點』指時段，正確。干擾「あざ」：把 さ 濁化成 ざ，あざ 是別的詞（瘀青／痣），讀音與語意都不對。干擾「ちょう」：是音讀，只用於複合詞（如 ちょうしょく 朝食），單獨的「朝」要用訓讀「あさ」。干擾「けさ」：是「今朝」整個詞的特殊讀法（熟字訓），單獨一個「朝」字不能這樣讀，且與句中『每天』矛盾。陷阱類型＝清濁混淆（會變成別的詞）＋音訓混淆＋詞界混淆。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-namae",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "name",
+    "sentence": "ここに あなたの「名前」を かいて ください。",
+    "english": "Please write your name here.",
+    "answers": [
+      "なまえ"
+    ],
+    "options": [
+      "なまえ",
+      "なまへ",
+      "めいまえ",
+      "めいぜん"
+    ],
+    "explanation": "正解「なまえ」：「名前」讀 なまえ（名 な＋前 まえ），句意『請在這裡寫上你的名字』，正確。干擾「なまへ」：把 え 寫成近形假名 へ（讀音為 he），不成立。干擾「めいまえ」：把「名」誤套音讀「めい」（如 ゆうめい 有名）再接「まえ」的混讀形，「名前」是訓讀詞，不成立。干擾「めいぜん」：把兩字都誤套音讀（めい＋ぜん，如 有名、午前），並非此詞讀音。陷阱類型＝近形假名（え/へ）＋音訓混讀干擾。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-tatsu",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "to stand (te-form)",
+    "sentence": "せんせいが きょうしつの まえに「立って」います。",
+    "english": "The teacher is standing in front of the classroom.",
+    "answers": [
+      "たって"
+    ],
+    "options": [
+      "たって",
+      "だって",
+      "たて",
+      "たあって"
+    ],
+    "explanation": "正解「たって」：「立つ」的 て形是 たって（促音便），句中『老師站在前面』，正確。干擾「だって」：把 た 濁化成 だ，だって 是別的詞（接續助詞「可是」），讀音與意思都不對。干擾「たて」：少了促音變成 たて（另是『縱』或命令形語感），與『立って います』的 て形不符，發音也不同。干擾「たあって」：多了長音，發音不對。陷阱類型＝清濁混淆（變別詞）＋促音脫落＋長音干擾。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-takai",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "tall; high; expensive",
+    "sentence": "この ビルは とても「高い」です。",
+    "english": "This building is very tall.",
+    "answers": [
+      "たかい"
+    ],
+    "options": [
+      "たかい",
+      "だかい",
+      "たがい",
+      "たかあい"
+    ],
+    "explanation": "正解「たかい」：「高い」形容詞讀 たかい，句中『大樓非常高』，正確。干擾「だかい」：把開頭 た 濁化成 だ，無此讀法。干擾「たがい」：把 か 濁化成 が，たがい 會聯想到別詞（互い 互相），讀音與意思都不對。干擾「たかあい」：在 か 後加長音，發音不對。陷阱類型＝清濁混淆（兩處）＋長音干擾。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-hito",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "person",
+    "sentence": "あの「人」はわたしの となりに すんでいます。",
+    "english": "That person lives next door to me.",
+    "answers": [
+      "ひと"
+    ],
+    "options": [
+      "ひと",
+      "びと",
+      "じん",
+      "にん"
+    ],
+    "explanation": "單獨當「人」這個名詞時訓讀「ひと」。「びと」是錯誤地把詞頭濁化（旅人たびびと那種連濁只在複合詞後半才出現，句首單獨的「人」不濁）；「じん」「にん」都是音讀，只用在日本人にほんじん、三人さんにん這類複合詞，單獨指「那個人」不能用。故只有「ひと」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-ue",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "top, above",
+    "sentence": "つくえの「上」に ねこが います。",
+    "english": "There is a cat on top of the desk.",
+    "answers": [
+      "うえ"
+    ],
+    "options": [
+      "うえ",
+      "した",
+      "うへ",
+      "じょう"
+    ],
+    "explanation": "表示位置「上面」時訓讀「うえ」。「した」是「下」的讀音、意思相反（下面），語意明確不對；「うへ」把第二拍誤寫成へ，是錯讀；「じょう」是音讀，用在屋上おくじょう這類複合詞，單獨指「桌上」不能用。故只有「うえ」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-en",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "yen (Japanese currency)",
+    "sentence": "この りんごは ひゃく「円」です。",
+    "english": "This apple is one hundred yen.",
+    "answers": [
+      "えん"
+    ],
+    "options": [
+      "えん",
+      "けん",
+      "げん",
+      "まる"
+    ],
+    "explanation": "貨幣單位「円」讀「えん」。「けん」是「件」「軒」等別字的讀音；「げん」把えん誤濁化、也不是此字讀音；「まる」是圓圈符號「○」的訓讀，不用在金額。一百圓只能用「えん」，故唯一成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-deru",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "to go out, to come out, to leave",
+    "sentence": "まいあさ 七時に いえを 「出ます」。",
+    "english": "I leave the house at seven every morning.",
+    "answers": [
+      "でます"
+    ],
+    "options": [
+      "でます",
+      "てます",
+      "だします",
+      "ではます"
+    ],
+    "explanation": "自動詞「出る」的ます形是「でます」（出去、離開）。「てます」漏掉濁點是錯讀；「だします」是他動詞「出す」（拿出、交出）的讀音，需要受詞、和「いえを出る＝離開家」的自動詞用法不同（這裡的を是離開的起點）；「ではます」多塞了は是錯讀。故只有「でます」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-haha",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "(one's own) mother, mom",
+    "sentence": "わたしの 「母」は りょうりが じょうずです。",
+    "english": "My mother is good at cooking.",
+    "answers": [
+      "はは"
+    ],
+    "options": [
+      "はは",
+      "ばば",
+      "ちち",
+      "はわ"
+    ],
+    "explanation": "謙稱自己的母親時讀「はは」。「ばば」把詞頭濁化是錯讀（且語感粗俗）；「ちち」是「父」的讀音、指父親、語意相反；「はわ」把第二拍誤寫成わ是錯讀。提到自己的媽媽只能用「はは」，故唯一成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-iu",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "to say, to speak",
+    "sentence": "あさ あう とき、「おはよう」と 「言います」。",
+    "english": "When meeting in the morning, people say \"おはよう.\"",
+    "answers": [
+      "いいます"
+    ],
+    "options": [
+      "いいます",
+      "ゆうます",
+      "ゆいます",
+      "いえます"
+    ],
+    "explanation": "「言う」的ます形是「いいます」（說）。「ゆうます」是把口語發音「ゆう」直接接上ます、但ます形必須用連用形「いい」構成、不能拿字典形「ゆう」硬接ます、故不成立；「ゆいます」是錯讀（言う口語雖唸ゆう，但ます形寫成讀音時是いいます，ゆいます不成立）；「いえます」是可能形「言える」（能說）的讀音、和原句陳述習慣動作的「言います」不同。故只有「いいます」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-chichi",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "(one's own) father, dad",
+    "sentence": "わたしの「父」は かいしゃいんです。",
+    "english": "My dad is an office worker.",
+    "answers": [
+      "ちち"
+    ],
+    "options": [
+      "ちち",
+      "はは",
+      "じじ",
+      "だい"
+    ],
+    "explanation": "謙稱自己的父親時訓讀「ちち」。「はは」是「母」的讀音、指母親、語意相反；「じじ」把詞頭誤濁化（且語感是『老頭』、非父親）；「だい」是無關讀音，與「父」不符。提到自己的爸爸只能用「ちち」，故唯一成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-inu",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "dog",
+    "sentence": "にわで しろい「犬」が あそんで います。",
+    "english": "A white dog is playing in the yard.",
+    "answers": [
+      "いぬ"
+    ],
+    "options": [
+      "いぬ",
+      "いね",
+      "いの",
+      "えぬ"
+    ],
+    "explanation": "動物「犬」單獨當名詞時訓讀「いぬ」。「いね」（＝稲、稻子）語意不符；「いの」「えぬ」皆為音形錯讀。唯「いぬ」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-kuruma",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "car, automobile",
+    "sentence": "ちちは あたらしい「車」を かいました。",
+    "english": "Dad bought a new car.",
+    "answers": [
+      "くるま"
+    ],
+    "options": [
+      "くるま",
+      "くろま",
+      "しゃ",
+      "ぐるま"
+    ],
+    "explanation": "交通工具「車」單獨當名詞時訓讀「くるま」。「くろま」是把第二拍「る」誤看成形近假名「ろ」的誤讀，非此字讀音。「しゃ」是音讀，只用於複合詞（如 でんしゃ 電車），單獨的「車」不這樣讀。「ぐるま」是連濁形，只出現在複合詞後半（如 かざぐるま 風車），單獨的「車」不濁音。唯「くるま」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-shiroi",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "white",
+    "sentence": "そらに「白い」くもが あります。",
+    "english": "There are white clouds in the sky.",
+    "answers": [
+      "しろい"
+    ],
+    "options": [
+      "しろい",
+      "じろい",
+      "しるい",
+      "くろい"
+    ],
+    "explanation": "形容詞「白い」訓讀「しろい」。「じろい」把詞頭誤濁化、是錯讀；「しるい」把第二拍ろ誤讀成る、是近形錯讀；「くろい」是「黒い」（黑色的）的讀音、顏色相反、語意明確不對。形容白雲只能用「しろい」，故唯一成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-chiisai",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "small",
+    "sentence": "この「小さい」かばんは こどもの ものです。",
+    "english": "This small bag belongs to a child.",
+    "answers": [
+      "ちいさい"
+    ],
+    "options": [
+      "ちいさい",
+      "ちさい",
+      "ぢいさい",
+      "こいさい"
+    ],
+    "explanation": "形容詞「小さい」訓讀「ちいさい」（ち＋長音い）。「ちさい」漏掉長音、是錯讀；「ぢいさい」把詞頭誤寫成ぢ（現代標準假名遣寫作ち）、是錯讀；「こいさい」把詞頭誤讀成こ、是近形錯讀。形容包包小只能用「ちいさい」，故唯一成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-otoko",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "man, male",
+    "sentence": "あそこに せの たかい「男」の ひとが います。",
+    "english": "Over there is a tall man.",
+    "answers": [
+      "おとこ"
+    ],
+    "options": [
+      "おとこ",
+      "おんな",
+      "おとご",
+      "おどこ"
+    ],
+    "explanation": "「男」單獨指男性時訓讀「おとこ」。「おんな」是「女」的讀音、指女性、語意相反；「おとご」把第三拍こ誤濁化成ご、是錯讀；「おどこ」把第二拍と誤濁化成ど、是錯讀。形容那位男性只能用「おとこ」，故唯一成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-hidari",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "left; left side",
+    "sentence": "銀行は駅の「左」にあります。",
+    "english": "Telling someone where the bank is.",
+    "answers": [
+      "ひだり"
+    ],
+    "options": [
+      "ひだり",
+      "ひたり",
+      "みぎ",
+      "さ"
+    ],
+    "explanation": "「左」讀作「ひだり」，意為左邊，正解。「ひたり」把第二音「だ」誤讀成清音「た」，不成立。「みぎ」是「右」的讀音，左右方向是對詞、容易混淆，但並非「左」的讀音。「さ」是「左」的音讀，只用於複合詞（如 さゆう 左右），單獨的「左」要用訓讀「ひだり」。四選項只有「ひだり」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-kane",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "money",
+    "sentence": "財布に「お金」がありません。",
+    "english": "What you find after opening your wallet.",
+    "answers": [
+      "おかね"
+    ],
+    "options": [
+      "おかね",
+      "おがね",
+      "おかれ",
+      "おっかね"
+    ],
+    "explanation": "「お金」讀作「おかね」，意為錢，正解。「おがね」把「か」濁化成「が」，不是正確讀音。「おかれ」把詞尾「ね」誤成形近的「れ」，不成立。「おっかね」多了促音「っ」，並無此讀法。只有「おかね」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-ashita",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "tomorrow",
+    "sentence": "「明日」、図書館へ行きます。",
+    "english": "Explaining the plan for the next day.",
+    "answers": [
+      "あした"
+    ],
+    "options": [
+      "あした",
+      "あしだ",
+      "あった",
+      "あさた"
+    ],
+    "explanation": "「明日」在日常口語常讀作「あした」，意為明天，正解。「あしだ」把詞尾「た」濁化成「だ」，不成立。「あった」把「し」誤成促音「っ」，並非此詞讀音。「あさた」把「し」誤成形近的「さ」，亦不成立。四選項僅「あした」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-eki-no-mae",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "front; in front",
+    "sentence": "コンビニは駅の「前」にあります。",
+    "english": "Telling a friend where the convenience store is.",
+    "answers": [
+      "まえ"
+    ],
+    "options": [
+      "まえ",
+      "まへ",
+      "ぜん",
+      "うしろ"
+    ],
+    "explanation": "「前」讀作「まえ」，意為前面，正解。「まへ」把「え」寫成歷史假名「へ」，現代讀音不採用，不成立。「ぜん」是「前」的音讀，只用於複合詞（如 ごぜん 午前），單獨的「前」要用訓讀「まえ」。「うしろ」是「後ろ」的讀音，前後方向是對詞、容易混淆，但並非「前」的讀音。只有「まえ」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-hana",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "flower",
+    "sentence": "公園にきれいな「花」がたくさんさいています。",
+    "english": "You see lots of beautiful flowers blooming in the park.",
+    "answers": [
+      "はな"
+    ],
+    "options": [
+      "はな",
+      "ばな",
+      "はね",
+      "はま"
+    ],
+    "explanation": "正解「はな」是「花」的訓讀，指花朵，句中「きれいな花がさいています（漂亮的花正在開）」完全成立。干擾「ばな」是把開頭濁音化的錯誤讀音，「花」單獨讀時不濁音，母語者不接受。干擾「はね」是「羽（羽毛）」的讀音、字形相近但語意不對，不能放在「さいています（開花）」前。干擾「はま」是「浜（海濱）」的讀音，與「公園のきれいな○がさく」語境不搭，明確不成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-soto",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "outside",
+    "sentence": "さむいので、「外」であそびません。",
+    "english": "Because it's cold, we're not playing outside.",
+    "answers": [
+      "そと"
+    ],
+    "options": [
+      "そと",
+      "がい",
+      "うち",
+      "ゆう"
+    ],
+    "explanation": "正解「そと」是「外」的訓讀，指外面，句中「外であそびません（不在外面玩）」自然成立。干擾「がい」是音讀，只用於複合詞（如 がいこく），單獨的「外」要用訓讀「そと」。干擾「うち」是對詞「内」的讀音，內外相對、容易混淆，但並非「外」的讀音。干擾「ゆう」是形近字「夕」的讀音，「外」的左半正是「夕」，初學者容易看錯字，但「外」不讀「ゆう」。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-chikara",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "strength, power",
+    "sentence": "つかれて、もう「力」が ありません。",
+    "english": "I'm so tired that I have no strength left.",
+    "answers": [
+      "ちから"
+    ],
+    "options": [
+      "ちから",
+      "ぢから",
+      "ちがら",
+      "ちかり"
+    ],
+    "explanation": "正解「ちから」是「力」的訓讀，指力氣，句中「力が ありません（沒有力氣）」完全成立。干擾「ぢから」是用「ぢ」取代「ち」的錯誤假名，單獨的「力」開頭不濁，母語者不接受。干擾「ちがら」把第三音濁音化，並非「力」的讀音。干擾「ちかり」把詞尾「ら」誤成「り」，字形相近但不是正確讀法，明確不成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-gakusei",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "student",
+    "sentence": "わたしの あには だいがくの「学生」です。",
+    "english": "Introducing what your older brother currently is.",
+    "answers": [
+      "がくせい"
+    ],
+    "options": [
+      "がくせい",
+      "がくぜい",
+      "かくせい",
+      "がくせえ"
+    ],
+    "explanation": "「学生」唯一正讀為「がくせい」，指就學中的人，此句說哥哥是大學的學生，語境與讀音皆成立。「がくぜい」把第二音節錯成濁音「ぜ」，日語無此讀法；「かくせい」首音清化成「か」，「学」在此須讀濁音「が」，不成立；「がくせえ」把長音以「え」拼寫，「せい」的長音須寫「せい」，拼寫錯誤。三個干擾皆為清濁、長音或拼寫之誤，母語者均不接受。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-shigoto",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "work, job",
+    "sentence": "ちちは まいあさ「仕事」に 行きます。",
+    "english": "Describing the father's fixed routine every morning.",
+    "answers": [
+      "しごと"
+    ],
+    "options": [
+      "しごと",
+      "じごと",
+      "しこと",
+      "しごど"
+    ],
+    "explanation": "「仕事」唯一正讀為「しごと」，意為工作，此句說父親每天早上去工作，讀音與語境相符。「じごと」把首音「し」濁化成「じ」，不存在此讀；「しこと」把「ご」清化成「こ」，「事」在此須讀濁音「ご」，不成立；「しごど」把詞尾「と」濁化成「ど」，亦無此讀法。三個干擾都是清濁混淆的誤讀，母語者皆不接受。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-kyou",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "today",
+    "sentence": "「今日」は とても いい てんきですね。",
+    "english": "In the morning, looking out the window and chatting about the weather with the person beside you.",
+    "answers": [
+      "きょう"
+    ],
+    "options": [
+      "きょう",
+      "きょお",
+      "きよう",
+      "きゅう"
+    ],
+    "explanation": "「今日」唯一正讀為「きょう」，意為今天，此句聊到今天天氣很好，讀音與語境相符。「きょお」把長音以「お」拼寫，「きょう」的長音須寫「う」，拼寫錯誤；「きよう」少了拗音小字「ょ」，變成不同音節組合，並非此詞讀法；「きゅう」把拗音換成「ゅ」，讀成別的音，亦不成立。三個干擾分別為長音拼寫、拗音脫落與拗音換音之誤，母語者皆不接受。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-te",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "hand",
+    "sentence": "ごはんの まえに、せっけんで「手」を あらいます。",
+    "english": "Before eating, I wash my hands with soap.",
+    "answers": [
+      "て"
+    ],
+    "options": [
+      "て",
+      "で",
+      "た",
+      "ち"
+    ],
+    "explanation": "「手」單獨當名詞時用訓讀「て」，「手をあらいます」＝洗手。「で」是把「て」誤讀成濁音的干擾；「た」是把母音由え段誤讀成あ段的干擾；「ち」是假名字形/發音相近的干擾，皆非「手」單獨成詞時的讀音。此處唯「て」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-mise",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "shop; store",
+    "sentence": "この「店」では やすい くだものを うっています。",
+    "english": "This shop sells cheap fruit.",
+    "answers": [
+      "みせ"
+    ],
+    "options": [
+      "みせ",
+      "てん",
+      "でん",
+      "や"
+    ],
+    "explanation": "「店」單獨當名詞時用訓讀「みせ」，「この店」＝這家店。「てん」是音讀，只用於複合詞（如 きっさてん 喫茶店），單獨的「店」不這樣讀；「でん」是把音讀「てん」再誤加濁音的形（受 でんしゃ 等常見音影響），並非「店」的讀音；「や」是「屋」的讀音（如 ほんや 本屋），「屋」與「店」意思相近、容易混淆，但「店」不讀「や」。此處單獨名詞唯「みせ」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-sakana",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "fish",
+    "sentence": "ばんごはんに、おいしい「魚」を やいて たべました。",
+    "english": "For dinner, I grilled and ate some delicious fish.",
+    "answers": [
+      "さかな"
+    ],
+    "options": [
+      "さかな",
+      "さがな",
+      "ざかな",
+      "さなか"
+    ],
+    "explanation": "「魚」單獨當名詞時用訓讀「さかな」，「魚をやいて」＝烤魚。「さがな」把「か」誤讀成濁音（か→が）；「ざかな」把第一個假名「さ」誤讀成濁音（さ→ざ）；「さなか」把「か」「な」順序對調、不成讀音。此處單獨名詞唯「さかな」成立。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-migi",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "right, right side",
+    "sentence": "つぎの かどを 「右」に まがって ください。",
+    "english": "Please turn right at the next corner.",
+    "answers": [
+      "みぎ"
+    ],
+    "options": [
+      "みぎ",
+      "みき",
+      "にぎ",
+      "みぎり"
+    ],
+    "explanation": "「右」訓讀「みぎ」（後字濁音ぎ）。「みき」漏掉濁點，是「幹（みき）」的讀音，非此字；「にぎ」把首音み誤成に，是近形誤讀，不是右的讀音；「みぎり」多了一個り，非「右」單字的讀音，此語境也只能讀みぎ。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-ima",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "now, this moment",
+    "sentence": "「今」、なんじですか。",
+    "english": "What time is it now?",
+    "answers": [
+      "いま"
+    ],
+    "options": [
+      "いま",
+      "こん",
+      "きょう",
+      "きん"
+    ],
+    "explanation": "「今」單獨使用時讀訓讀「いま」。「こん」是「今」的音讀，只用於複合詞（如 こんしゅう 今週），單獨的「今」不這樣讀；「きょう」是「今日」整個詞的特殊讀法（熟字訓），單獨一個「今」字不能讀「きょう」；「きん」是別字「金」的音讀，與「今」無關。此語境問現在幾點，只能讀いま。"
+  },
+  {
+    "id": "exam-kanji:n5-kanji-mimi",
+    "category": "exam-kanji",
+    "level": "N5",
+    "pattern": "漢字読み",
+    "meaning": "ear",
+    "sentence": "さむいので 「耳」が あかく なった。",
+    "english": "It was so cold that my ears turned red.",
+    "answers": [
+      "みみ"
+    ],
+    "options": [
+      "みみ",
+      "じ",
+      "め",
+      "みめ"
+    ],
+    "explanation": "「耳」訓讀「みみ」（兩音皆清音み）。「じ」是「耳」的音讀，只用於複合詞（如 じびか 耳鼻科），單獨的「耳」不這樣讀；「め」是「目」的讀音，同為身體部位且字形相近、容易互相混淆，但「耳」不讀「め」；「みめ」是「見目（みめ／容貌）」的讀音，與身體部位「耳」無關。此語境講身體部位變紅，只能讀みみ。"
+  }
+]

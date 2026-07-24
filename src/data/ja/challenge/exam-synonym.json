@@ -1,0 +1,3023 @@
+[
+  {
+    "id": "exam-synonym:n1-syn-yamuwoezu",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "unavoidably / reluctantly",
+    "sentence": "その 計画は 「やむを得ず」 中止された。",
+    "english": "That plan was unavoidably called off.",
+    "answers": [
+      "仕方なく"
+    ],
+    "options": [
+      "仕方なく",
+      "思わず",
+      "何とか",
+      "急いで"
+    ],
+    "explanation": "「やむを得ず」= 無法選擇而被迫 ≒「仕方なく」。「思わず」是「不自覺、反射性」（沒經思考）；「何とか」是「設法、勉強撐過」（強調過程努力）；「急いで」是「匆忙地」（強調速度）。皆與「被迫的不情願」差一點。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-kotogotoku",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "every single one, without exception",
+    "sentence": "彼の 提案は 「ことごとく」 反対された。",
+    "english": "His proposal was rejected without exception.",
+    "answers": [
+      "すべて"
+    ],
+    "options": [
+      "すべて",
+      "ほとんど",
+      "強く",
+      "次々と"
+    ],
+    "explanation": "「ことごとく」= 一個不剩、全部 ≒「すべて」。「ほとんど」是「幾乎」（仍留有例外）；「強く」是強烈；「次々と」是接連不斷（強調連續而非全數）。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-omune",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "generally, on the whole",
+    "sentence": "試験の 結果は 「おおむね」 予想通りだった。",
+    "english": "The exam results were generally as expected.",
+    "answers": [
+      "だいたい"
+    ],
+    "options": [
+      "だいたい",
+      "ちょうど",
+      "結局",
+      "かなり"
+    ],
+    "explanation": "「おおむね」= 大致上、整體看來 ≒「だいたい」。「ちょうど」是「剛好（精確一致）」；「結局」是「結果是、終究」（強調最後）；「かなり」是「相當（程度大）」。皆與「整體上接近」之意有別。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-tegakete",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "to personally handle / work on",
+    "sentence": "彼は 新しい プロジェクトを 「手がけて」 いる。",
+    "english": "He is personally in charge of the new project.",
+    "answers": [
+      "担当して"
+    ],
+    "options": [
+      "担当して",
+      "検討して",
+      "計画して",
+      "観察して"
+    ],
+    "explanation": "「手がける」= 親自著手、實際操刀 ≒「担当する」。「検討する」是「研議、討論」（決策前階段）；「計画する」是「規劃」（執行前階段）；「観察する」是「觀察」（旁觀，未動手）。皆未到「親手執行」的程度。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-arakajime",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "beforehand, in advance",
+    "sentence": "会場が混むので、チケットは「あらかじめ」買っておいた。",
+    "english": "Because the venue would be crowded, I bought the tickets in advance.",
+    "answers": [
+      "前もって"
+    ],
+    "options": [
+      "前もって",
+      "すぐに",
+      "そのうち",
+      "ついでに"
+    ],
+    "explanation": "「あらかじめ」＝事前、預先，≒「前もって」。「すぐに」是馬上；「そのうち」是不久之後；「ついでに」是順便。唯「前もって」表「事前」最貼近。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-tossani",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "in an instant, without thinking",
+    "sentence": "子どもが飛び出してきて、「とっさに」ブレーキを踏んだ。",
+    "english": "A child suddenly ran out, and I hit the brakes on reflex.",
+    "answers": [
+      "反射的に"
+    ],
+    "options": [
+      "反射的に",
+      "ゆっくりと",
+      "わざと",
+      "しぶしぶ"
+    ],
+    "explanation": "「とっさに」＝瞬間、不假思索地，≒「反射的に」。「ゆっくりと」相反；「わざと」是故意；「しぶしぶ」是勉強。唯「反射的に」表瞬間反應最貼近。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-imasara",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "at this late stage (too late now)",
+    "sentence": "「いまさら」後悔しても、もう取り返しがつかない。",
+    "english": "There's no undoing it now, no matter how much you regret it at this late stage.",
+    "answers": [
+      "今になって"
+    ],
+    "options": [
+      "今になって",
+      "これから",
+      "すぐにでも",
+      "そろそろ"
+    ],
+    "explanation": "「いまさら」＝事到如今（為時已晚），≒「今になって」。「これから」是今後；「すぐにでも」是立刻；「そろそろ」是差不多該。唯「今になって」含「為時已晚」語感最貼近。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-hisokani",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "secretly, quietly",
+    "sentence": "彼は誰にも気づかれないよう、「ひそかに」準備を進めていた。",
+    "english": "So that no one would notice, he was quietly making his preparations.",
+    "answers": [
+      "こっそりと"
+    ],
+    "options": [
+      "こっそりと",
+      "堂々と",
+      "うっかり",
+      "さっさと"
+    ],
+    "explanation": "「ひそかに」＝暗中、悄悄地，≒「こっそりと」。「堂々と」相反（光明正大）；「うっかり」是不小心；「さっさと」是迅速。唯「こっそりと」表不為人知最貼近。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-ariarito",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "vividly and clearly (as if before one's eyes)",
+    "sentence": "事故の瞬間の光景が、今も「ありありと」目に浮かぶ。",
+    "english": "The scene at the moment of the accident still comes vividly to mind.",
+    "answers": [
+      "はっきりと"
+    ],
+    "options": [
+      "はっきりと",
+      "かすかに",
+      "突然",
+      "次第に"
+    ],
+    "explanation": "「ありありと」＝清晰鮮明地（如在眼前），≒「はっきりと」。「かすかに」相反（隱約）；「突然」是突然；「次第に」是逐漸。唯「はっきりと」表清晰最貼近。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-iyaiya",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "reluctantly, unwillingly",
+    "sentence": "気の進まない仕事だったが、「いやいや」引き受けた。",
+    "english": "It was work I didn't want to do, but I took it on reluctantly.",
+    "answers": [
+      "しぶしぶ"
+    ],
+    "options": [
+      "しぶしぶ",
+      "喜んで",
+      "自ら進んで",
+      "あっさり"
+    ],
+    "explanation": "「いやいや」＝心不甘情不願地，≒「しぶしぶ」。「喜んで」「自ら進んで」相反；「あっさり」是乾脆。唯「しぶしぶ」表勉強接受最貼近。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-toriwake",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "especially, particularly",
+    "sentence": "今年の夏は、「とりわけ」暑い日が続いている。",
+    "english": "This summer, particularly hot days have kept coming.",
+    "answers": [
+      "特に"
+    ],
+    "options": [
+      "特に",
+      "比較的",
+      "案外",
+      "それなりに"
+    ],
+    "explanation": "「とりわけ」＝尤其、格外，≒「特に」。「比較的」是相對地；「案外」是出乎意料；「それなりに」是還算。唯「特に」表程度突出最貼近。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-tekkiri",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "to assume with certainty (only to find out later it was a mistake)",
+    "sentence": "電気がついていたので、「てっきり」彼はもう帰宅したと思っていた。",
+    "english": "Because the lights were on, I was sure he had already gotten home.",
+    "answers": [
+      "すっかり…と思い込んで"
+    ],
+    "options": [
+      "すっかり…と思い込んで",
+      "もしかすると",
+      "どうやら",
+      "念のため"
+    ],
+    "explanation": "「てっきり」＝深信不疑地、一口咬定地以為（事後才發現是誤會），≒「すっかり…と思い込んで」。後文「と思っていた」配合此「篤定卻判斷錯」的語感最貼近。「もしかすると」是「或許」（表不確定的弱推測，與『篤定』方向相反）；「どうやら」是「看來似乎」（弱推測，保留太多，語氣比てっきり弱）；「念のため」是「以防萬一」（與『以為』無關）。唯「すっかり…と思い込んで」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-moppara",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "exclusively; focused on one single thing",
+    "sentence": "休日は外出せず、「もっぱら」家で読書をして過ごしている。",
+    "english": "On days off, I don't go out and spend almost all my time reading at home.",
+    "answers": [
+      "ひたすら…ばかり"
+    ],
+    "options": [
+      "ひたすら…ばかり",
+      "たまに",
+      "ついでに",
+      "しかたなく"
+    ],
+    "explanation": "「もっぱら」＝專一地、淨是（集中於某一件事），≒「ひたすら…ばかり」。句中「外出せず、家で読書をして過ごす」正是「淨做這一件」之意。「たまに」是「偶爾」（頻率低，與『淨是』相反）；「ついでに」是「順便」（非主要、附帶做，方向不對）；「しかたなく」是「不得已」（強調無奈，もっぱら不含此語感）。唯「ひたすら…ばかり」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-isso",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "just; might as well (do it outright)",
+    "sentence": "中途半端に直すくらいなら、「いっそ」新しく買い替えたほうがいい。",
+    "english": "Rather than fixing it halfway, you might as well just buy a new one.",
+    "answers": [
+      "むしろ思いきって"
+    ],
+    "options": [
+      "むしろ思いきって",
+      "ひとまず",
+      "どうにか",
+      "せいぜい"
+    ],
+    "explanation": "「いっそ」＝（與其半吊子，不如）乾脆、索性，≒「むしろ思いきって」。前文「中途半端に直すくらいなら」正是「與其…不如乾脆…」的句式。「ひとまず」是「暫且、先…」（臨時過渡，與『乾脆做到底』不同）；「どうにか」是「想辦法勉強」（程度與方向皆不符）；「せいぜい」是「頂多」（表上限，意思明顯不同）。唯「むしろ思いきって」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-karoujite",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "barely; just barely made it",
+    "sentence": "発車のベルが鳴る中、「かろうじて」電車に間に合った。",
+    "english": "As the departure bell rang, I only just barely made it onto the train.",
+    "answers": [
+      "なんとかぎりぎりで"
+    ],
+    "options": [
+      "なんとかぎりぎりで",
+      "余裕をもって",
+      "まんまと",
+      "あいにく"
+    ],
+    "explanation": "「かろうじて」＝勉勉強強、好不容易（差一點就不行），≒「なんとかぎりぎりで」。「発車のベルが鳴る中…間に合った」正是險些趕不上的情境。「余裕をもって」是「從容、有餘裕地」（與『勉強趕上』完全相反）；「まんまと」是「巧妙得手地」（用於計謀成功，語感不符）；「あいにく」是「不巧」（句子結果是趕上了，與『不巧』矛盾）。唯「なんとかぎりぎりで」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-shiite",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "if forced to say; if I really had to pick",
+    "sentence": "どちらも好きだが、「しいて」言えば和食のほうが好みだ。",
+    "english": "I like both, but if forced to pick one, I lean toward Japanese food.",
+    "answers": [
+      "あえて無理に"
+    ],
+    "options": [
+      "あえて無理に",
+      "当然ながら",
+      "紛れもなく",
+      "間違いなく"
+    ],
+    "explanation": "「しいて（言えば）」＝硬要勉強說的話。前文「どちらも好きだが」顯示本難取捨、後面勉強選一邊，≒「あえて無理に」。「当然ながら」＝理所當然、「紛れもなく」＝毫無疑問、「間違いなく」＝肯定確實，三者都表『斷定/理所當然』，與しいて『勉強硬選』的猶豫語感相反，皆不選。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-onozuto",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "naturally; as a matter of course",
+    "sentence": "基礎を地道に練習すれば、応用力は「おのずと」身につくものだ。",
+    "english": "As long as you diligently master the basics, your ability to apply them will develop as a matter of course.",
+    "answers": [
+      "自然に"
+    ],
+    "options": [
+      "自然に",
+      "かろうじて",
+      "否応なく",
+      "偶然に"
+    ],
+    "explanation": "「おのずと」＝自然而然地（不刻意而水到渠成），≒「自然に」。「基礎を練習すれば…身につくものだ」正是順理成章之意。「かろうじて」是「勉強、好不容易」（強調困難，與『自然而然』相反）；「否応なく」是「不由分說、被迫地」（帶外力強加、無從選擇的語感，與『不刻意而水到渠成』相反）；「偶然に」是「偶然、碰巧」（おのずと是必然結果，非碰巧）。唯「自然に」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-aete",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "to do something deliberately despite knowing the consequences",
+    "sentence": "反発を招くと分かっていて、彼は「あえて」その案に反対した。",
+    "english": "Knowing it would draw backlash, he deliberately voiced his opposition to that proposal.",
+    "answers": [
+      "承知のうえで思いきって"
+    ],
+    "options": [
+      "承知のうえで思いきって",
+      "うっかり",
+      "やむを得ず",
+      "ひそかに"
+    ],
+    "explanation": "「あえて」＝明知如此仍特意（敢於）去做，≒「承知のうえで思いきって」。「反発を招くと分かっていて」正點出『明知後果仍特意為之』。「うっかり」是「不小心」（無意之失，與『特意』相反）；「やむを得ず」是「不得已」（被動無奈，あえて是主動敢為）；「ひそかに」是「暗中、悄悄地」（強調隱密，與是否特意無關，且公開反對非『暗中』）。唯「承知のうえで思いきって」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-usuusu",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "to be faintly, vaguely aware",
+    "sentence": "確証はなかったが、彼が嘘をついていることに「うすうす」気づいていた。",
+    "english": "Though I had no solid proof, I had a vague, hazy sense that he was lying.",
+    "answers": [
+      "なんとなく"
+    ],
+    "options": [
+      "なんとなく",
+      "はっきりと",
+      "全く",
+      "今さら"
+    ],
+    "explanation": "「うすうす」＝隱約、模模糊糊地（有所察覺但不明確），≒「なんとなく」（不知為何就感覺得到、說不上明確）。前文「確証はなかったが」正呼應這種似有若無的察覺。「はっきりと」是「清楚明確地」（與『隱約』完全相反）；「全く」後接否定意為「完全（沒）」（語意相反，且與『気づいていた』矛盾）；「今さら」是「事到如今」（表時間/時機，與『隱約察覺』的程度語感無關）。唯「なんとなく」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-assari",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "cleanly, effortlessly",
+    "sentence": "難航すると思われた交渉は、双方が歩み寄って「あっさり」まとまった。",
+    "english": "The negotiation, expected to be difficult, was settled once both sides met each other halfway.",
+    "answers": [
+      "手間取らずに"
+    ],
+    "options": [
+      "手間取らずに",
+      "難航の末に",
+      "やっとのことで",
+      "渋りながら"
+    ],
+    "explanation": "「あっさり」在此＝乾脆、毫不費力地（事情輕易了結），≒「手間取らずに」（沒花功夫就…）。「難航の末に」是「歷經波折之後」（與『輕易』完全相反，且與後文『まとまった』的順利結果矛盾）；「やっとのことで」是「好不容易、千辛萬苦才」（強調費盡力氣，方向相反）；「渋りながら」是「不情願地、扭扭捏捏地」（帶抗拒語感，與『あっさり』的爽快相反）。唯「手間取らずに」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-imadani",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "still, even now",
+    "sentence": "事件から十年が過ぎたが、その原因は「いまだに」解明されていない。",
+    "english": "Ten years have passed since the incident, yet its cause has still not been uncovered.",
+    "answers": [
+      "今もなお"
+    ],
+    "options": [
+      "今もなお",
+      "とっくに",
+      "まもなく",
+      "すでに"
+    ],
+    "explanation": "「いまだに」＝到現在仍然（某狀態一直持續未變），≒「今もなお」，與句末「されていない」的持續未完成呼應。「とっくに」＝早就（動作很早完成，與『至今仍未』相反，且與『されていない』矛盾）；「まもなく」＝不久後、即將（指向未來，方向不符）；「すでに」＝已經（表已完成，與『仍未解明』相斥）。唯「今もなお」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-kanete",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "for a long time, all along beforehand",
+    "sentence": "「かねて」より計画していた海外への単身赴任に、ようやく踏み出した。",
+    "english": "He finally took the step of a solo overseas assignment that he had been planning all along.",
+    "answers": [
+      "以前から"
+    ],
+    "options": [
+      "以前から",
+      "急に",
+      "今になって",
+      "たまたま"
+    ],
+    "explanation": "「かねて（より）」＝老早就、事前一直（如此），起點落在過去並延續至今，≒「以前から」。「急に」是「突然」（強調事出倉促、無預兆，與『早先就一直計畫』相反）；「今になって」是「事到如今才」（時點落在現在，與『早就』相反）；「たまたま」是「碰巧、偶然」（強調非預期，與『計畫已久』矛盾）。唯「以前から」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-kotoniyoruto",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "perhaps, possibly",
+    "sentence": "この重苦しい空模様だと、「ことによると」午後から雪になるかもしれない。",
+    "english": "With this heavy, gloomy sky, it might turn to snow from the afternoon.",
+    "answers": [
+      "ひょっとすると"
+    ],
+    "options": [
+      "ひょっとすると",
+      "必ず",
+      "明らかに",
+      "決して"
+    ],
+    "explanation": "「ことによると」＝說不定、或許（依情況有此可能性的弱推測），≒「ひょっとすると」，與句末「かもしれない」呼應。「必ず」是「一定」（表斷定，與『不確定的推測』相反）；「明らかに」是「顯然、明擺著」（表確信無疑，方向相反）；「決して」後接否定意為「絕對不」（語意相反，且與『なるかもしれない』矛盾）。唯「ひょっとすると」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-sashiatari",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "for now, for the time being",
+    "sentence": "細かい段取りは後で詰めるとして、「さしあたり」必要な物だけ先に買っておこう。",
+    "english": "We'll nail down the details later; for now, let's just buy the essentials first.",
+    "answers": [
+      "今のところ"
+    ],
+    "options": [
+      "今のところ",
+      "将来的に",
+      "いずれ",
+      "永久に"
+    ],
+    "explanation": "「さしあたり」＝目前、眼下暫且（先應付當下，長遠的之後再說），≒「今のところ」，與前文「細かい段取りは後で」呼應。「将来的に」是「將來、未來」（時點指向遠處，與『眼下暫且』相反）；「いずれ」是「遲早、改天」（同樣指向未來，方向不符）；「永久に」是「永遠地」（表恆久，與『暫且』相反）。唯「今のところ」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-shikirini",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "repeatedly, incessantly",
+    "sentence": "彼は約束の時間が気になるのか、「しきりに」腕時計に目をやっていた。",
+    "english": "As if worried about the appointed time, he kept glancing at his wristwatch.",
+    "answers": [
+      "何度も"
+    ],
+    "options": [
+      "何度も",
+      "一度だけ",
+      "たまに",
+      "ぼんやりと"
+    ],
+    "explanation": "「しきりに」＝頻頻地、不停地（同一動作反覆多次），≒「何度も」。「一度だけ」是「只一次」（次數與『頻頻』完全相反）；「たまに」是「偶爾」（頻率低，與『不停地』相反）；「ぼんやりと」是「心不在焉地、發著呆」（與『因在意而頻頻看錶』的專注、焦躁語感不符）。唯「何度も」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-sunnari",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "smoothly, without any obstacle",
+    "sentence": "猛反発も予想された新制度だったが、現場の抵抗もなく「すんなり」導入された。",
+    "english": "The new system, expected to draw fierce pushback, was introduced without any resistance on the ground.",
+    "answers": [
+      "滞りなく"
+    ],
+    "options": [
+      "滞りなく",
+      "混乱の末に",
+      "反発を受けて",
+      "しぶしぶ"
+    ],
+    "explanation": "「すんなり」＝順順地、毫無阻礙地（沒遇到刁難或衝突就進行下去），≒「滞りなく」，與前文「抵抗もなく」呼應。「混乱の末に」是「一陣混亂之後」（過程不順，與『毫無阻礙』相反）；「反発を受けて」是「遭到反彈」（與句中『抵抗もなく』直接矛盾）；「しぶしぶ」是「心不甘情不願地」（帶抗拒，與『順順地』相反）。唯「滞りなく」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-tachimachi",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "in an instant, in no time",
+    "sentence": "発売初日、その限定チケットは販売開始から「たちまち」完売した。",
+    "english": "On the first day of sales, that batch of limited tickets sold out the moment they went on sale.",
+    "answers": [
+      "あっという間に"
+    ],
+    "options": [
+      "あっという間に",
+      "少しずつ",
+      "長い時間をかけて",
+      "ようやく"
+    ],
+    "explanation": "「たちまち」＝轉眼間、一下子（極短時間內就完成），≒「あっという間に」，與「完売した」的急速售罄相合。「少しずつ」是「一點一點地、漸漸地」（強調緩慢累積，與『瞬間』相反）；「長い時間をかけて」是「花很長時間」（耗時，方向相反）；「ようやく」是「好不容易、終於」（強調拖了很久才實現，與『一下子』相反）。唯「あっという間に」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-niwakani",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "suddenly, abruptly",
+    "sentence": "穏やかだった空が「にわかに」かき曇り、大粒の雨が降りだした。",
+    "english": "The formerly clear sky abruptly clouded over, and large raindrops began to fall.",
+    "answers": [
+      "急に"
+    ],
+    "options": [
+      "急に",
+      "徐々に",
+      "相変わらず",
+      "めったに"
+    ],
+    "explanation": "「にわかに」＝突然、驟然（毫無預兆地急速變化），≒「急に」，與「穏やかだった空が…かき曇り、大粒の雨が降りだした」的驟變相合。「徐々に」＝漸漸地（強調緩慢，與『驟然』相反）；「相変わらず」＝一如往常（表沒變化，與『天色驟變』矛盾）；「めったに」＝難得、罕有（頻率副詞，後多接否定，無法修飾此單次驟變事件）。唯「急に」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-obitadashii",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "extremely numerous; a huge quantity; countless",
+    "sentence": "倉庫には、まだ仕分けされていない「おびただしい」数の段ボール箱が積み上げられていた。",
+    "english": "The warehouse was piled high with a huge number of cardboard boxes that hadn't been sorted yet.",
+    "answers": [
+      "非常に多い"
+    ],
+    "options": [
+      "非常に多い",
+      "騒がしい",
+      "慌ただしい",
+      "微々たる"
+    ],
+    "explanation": "「おびただしい」表示數量極多，代回「非常に多い数の段ボール箱（非常多的紙箱）」自然成立，故正解為「非常に多い」。「騒がしい（吵鬧）」是聲音層面，箱子不會吵，語境不通。「慌ただしい（匆忙慌亂）」描述時間或氣氛上的忙亂，無法修飾箱子的數量。「微々たる（微不足道、極少）」與「數量極多」恰為相反，代回後語意完全顛倒，明確不成立。四者皆形容詞性質，僅「非常に多い」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-ojou",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "a heated back-and-forth exchange; rebutting each other; fierce verbal sparring",
+    "sentence": "討論会では、両者の激しい「応酬」が一時間以上も続いた。",
+    "english": "At the discussion, the two sides' fierce war of words went on for over an hour.",
+    "answers": [
+      "やり取り"
+    ],
+    "options": [
+      "やり取り",
+      "打ち合わせ",
+      "問い合わせ",
+      "話し合い"
+    ],
+    "explanation": "「応酬」指雙方針鋒相對地互相反駁、你來我往的激烈對答，最接近「やり取り」（你來我往的對答、往返交鋒），且搭「激しい」自然成立。「打ち合わせ」是事前的協商討論，氣氛是合作而非對立，語意明確不符；「問い合わせ」是向對方詢問、查詢，只有單向發問沒有互相往來，方向錯誤；「話し合い」是平和地商量、協商，缺乏「応酬」所含的激烈交鋒色彩，與「激しい」搭配時語意偏弱、不對等。故唯一正解為「やり取り」。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-kanyo",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "tolerant / lenient; able to tolerate others' faults or differences",
+    "sentence": "彼は部下のミスに対して非常に「寛容」な上司だ。",
+    "english": "He is a boss who is very tolerant of his subordinates' mistakes.",
+    "answers": [
+      "寛大"
+    ],
+    "options": [
+      "寛大",
+      "厳格",
+      "慎重",
+      "誠実"
+    ],
+    "explanation": "「寛容」指能容忍他人過失、不苛責的寬厚態度，最接近「寛大」（寬大、度量大）。「厳格」是嚴格、不留情面，與「寛容」正好相反，明確不成立；「慎重」是謹慎小心，描述的是做事態度而非對人過失的容忍度，語意不對應；「誠実」是誠實、真摯，講的是品格的正直，與「容忍他人錯誤」毫無關係。故唯一正解為「寛大」。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-zehi",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "the rights and wrongs of a matter; its merits; whether it is justified",
+    "sentence": "委員会では、この政策の「是非を問う」声が上がった。",
+    "english": "At the committee, voices arose questioning the rights and wrongs of this policy.",
+    "answers": [
+      "善し悪しを問う"
+    ],
+    "options": [
+      "善し悪しを問う",
+      "見通しを問う",
+      "手応えを問う",
+      "成り行きを問う"
+    ],
+    "explanation": "「是非を問う」是固定用法，指追究、質問某事的對錯與正當與否，最接近「善し悪しを問う」（追問好壞、是非）。「見通しを問う」是詢問對未來的預測、展望，講的是前景而非對錯判斷，語意不符；「手応えを問う」是問做某事後感受到的反應、回饋手感，與「對錯」無關；「成り行きを問う」是問事情自然發展的趨勢、結果走向，並非評斷其正當與否。把整個述部「を問う」放入選項後，唯一等義的是「善し悪しを問う」。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-izakoza",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "a dispute / squabble / quarrel",
+    "sentence": "隣の部署とは些細なことで「いざこざ」が絶えず、課長はその対応に追われている。",
+    "english": "There are constant squabbles with the neighboring department over trivial things, and the section chief is kept busy dealing with them.",
+    "answers": [
+      "もめごと"
+    ],
+    "options": [
+      "もめごと",
+      "うわさ",
+      "へだたり",
+      "ふけいき"
+    ],
+    "explanation": "「いざこざ」指小規模的爭執、糾紛，與「もめごと」(爭吵、紛爭) 意思最接近，代回「些細なことでもめごとが絶えず」完全自然。「うわさ」是傳聞、流言，部門之間傳聞不斷與「對應に追われる」搭不上，語意不同。「へだたり」是距離、隔閡，指的是差距而非衝突事件，無法說「へだたりが絶えず、その対応に追われる」。「ふけいき」是不景氣、生意蕭條，與部門間摩擦完全無關。四者只有「もめごと」成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-netsuzou",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "to fabricate / concoct (facts or data)",
+    "sentence": "その研究者は実験データを「でっち上げて」いたことが発覚し、学界を追放された。",
+    "english": "That researcher's fabrication of experimental data came to light, and he was expelled from academia.",
+    "answers": [
+      "ねつ造して"
+    ],
+    "options": [
+      "ねつ造して",
+      "言い訳して",
+      "思い込んで",
+      "勘違いして"
+    ],
+    "explanation": "「でっち上げる」指無中生有地編造假的事實或數據，與「ねつ造する（捏造、偽造）」意思最接近，代回「データをねつ造していた」完全成立且同為刻意造假。「言い訳して」是辯解、找藉口，研究者並非在辯解而是偽造數據，方向不對。「思い込んで」是主觀認定、先入為主，屬於誤判而非蓄意造假，語意不同。「勘違いして」是誤會、弄錯，是無意的失誤，與「発覚し追放された」所暗示的故意不當行為矛盾。只有「ねつ造して」與蓄意造假的語意一致。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-nyojitsuni",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "faithfully, truthfully (without concealing anything)",
+    "sentence": "この統計は、地方の人口減少という問題を「如実に」物語っている。",
+    "english": "This statistic faithfully tells the story of the problem of population decline in rural areas.",
+    "answers": [
+      "ありのままに"
+    ],
+    "options": [
+      "ありのままに",
+      "おおざっぱに",
+      "ひそかに",
+      "意外にも"
+    ],
+    "explanation": "「如実に」意為「如實地、毫不掩飾地反映真實樣貌」，與「ありのままに（照原樣、真實地）」最接近，正解成立。干擾一「おおざっぱに（粗略地、大致地）」語意相反，統計是精確反映而非粗略，明確不成立。干擾二「ひそかに（暗中地、偷偷地）」指隱密進行，與「如實呈現於眾」方向相反，不成立。干擾三「意外にも（出乎意料地）」帶有驚訝/反預期語感，原句只是客觀陳述資料真實反映現況，並無意外之意，不成立。四者皆為副詞、詞性一致。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-uttetsuke",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "perfectly suited, just right",
+    "sentence": "彼の冷静で几帳面な性格は、経理の仕事に「うってつけ」だ。",
+    "english": "His calm and meticulous personality makes him perfectly suited for accounting work.",
+    "answers": [
+      "最適"
+    ],
+    "options": [
+      "最適",
+      "不向き",
+      "無関心",
+      "見当違い"
+    ],
+    "explanation": "「うってつけ」意為「再適合不過、正好合適」，與「最適（最適合）」意思最接近，正解成立。干擾一「不向き（不合適、不適任）」語意完全相反，原句是稱讚他適合此工作，不成立。干擾二「無関心（漠不關心）」描述的是態度而非適合度，與「性格適合工作」的脈絡不符，不成立。干擾三「見当違い（估計錯誤、搞錯方向）」指判斷有誤，原句並無判斷失準之意，且與「適合」無同義關係，不成立。四者皆為名詞性（ナ形容詞用法）、詞性一致。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-hokorashii",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "to feel proud; to take pride in",
+    "sentence": "あんなに練習を重ねてきた仲間が大舞台に立つのを見て、自分のことのように「誇らしく」なった。",
+    "english": "Watching a friend who has trained tirelessly step onto the big stage, I felt immensely proud, as if it were my own achievement.",
+    "answers": [
+      "鼻が高く"
+    ],
+    "options": [
+      "鼻が高く",
+      "気が引け",
+      "肩身が狭く",
+      "気が滅入っ"
+    ],
+    "explanation": "「誇らしい」表示因某事而感到值得驕傲、想抬頭挺胸。「鼻が高い」正是「感到光榮、有面子」的慣用同義表達,主語是因夥伴的成就而與有榮焉的說話者,與語境完全契合。干擾項:「気が引ける」是感到不好意思、退縮;「肩身が狭い」是抬不起頭、覺得丟臉;「気が滅入る」是心情低落沮喪——三者皆與「驕傲」相反或無關,在此語境明確不成立。"
+  },
+  {
+    "id": "exam-synonym:n1-syn-mogaku",
+    "category": "exam-synonym",
+    "level": "N1",
+    "pattern": "類義替換",
+    "meaning": "to struggle",
+    "sentence": "何度転んでも、夢を諦めきれずに泥まみれで「もがく」彼の姿に胸を打たれた。",
+    "english": "I was deeply moved watching him, no matter how many times he fell, refusing to give up his dream and struggling forward covered in mud.",
+    "answers": [
+      "あがく"
+    ],
+    "options": [
+      "あがく",
+      "ためらう",
+      "くつろぐ",
+      "とどまる"
+    ],
+    "explanation": "「もがく」指在困境或苦痛中拚命掙扎、想要脫離,「あがく」同樣指身陷不利處境時竭力掙脫、垂死奮鬥,兩者最接近。「ためらう」是猶豫遲疑,與奮力掙扎相反;「くつろぐ」是放鬆休憩,語境完全不成立;「とどまる」是停留不動,與拚命掙扎前進相反。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-osoraku",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "(formal) probably, likely",
+    "sentence": "彼は 「おそらく」 もう 来ない だろう。",
+    "english": "He probably won't come again.",
+    "answers": [
+      "たぶん"
+    ],
+    "options": [
+      "たぶん",
+      "きっと",
+      "もしかして",
+      "必ず"
+    ],
+    "explanation": "「おそらく」≒「たぶん」（推測，把握中等）。「きっと」是「一定（信心高、近乎肯定）」；「もしかして」是「莫非（信心低、帶懷疑）」；「必ず」是「必定（100%、無推測語氣）」。四者沿確定程度排列，唯「たぶん」與「おそらく」同為中等推測。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-shocchu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "often, frequently, at the drop of a hat",
+    "sentence": "彼女は 「しょっちゅう」 遅刻する。",
+    "english": "She's often late.",
+    "answers": [
+      "頻繁に"
+    ],
+    "options": [
+      "頻繁に",
+      "たまに",
+      "ときどき",
+      "いつも"
+    ],
+    "explanation": "「しょっちゅう」≒「頻繁に」（高頻率、屢屢）。「たまに」是「偶爾」（頻率低）；「ときどき」是「有時候」（頻率中等）；「いつも」是「總是、每次」（頻率最高，必發生）。要從頻率刻度上挑「高頻但非總是」的詞。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-gakkari",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "disappointed, dejected",
+    "sentence": "試験に 落ちて、彼は 「がっかり」 した。",
+    "english": "He was very disappointed because he failed the exam.",
+    "answers": [
+      "失望"
+    ],
+    "options": [
+      "失望",
+      "後悔",
+      "戸惑い",
+      "悲しみ"
+    ],
+    "explanation": "「がっかりする」≒「失望する」（期待落空的失落感）。「後悔」是事後悔不當初（責備自己）；「戸惑い」是不知所措、困惑；「悲しみ」是悲傷。雖然都是負面情緒，唯有「失望」精準對應「期待沒實現」。"
+  },
+  {
+    "id": "exam-synonym:reinforce-round2-oomune-synonym",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "roughly, on the whole",
+    "sentence": "新しい計画は、「おおむね」順調に進んでいる。",
+    "english": "The new project is progressing smoothly on the whole.",
+    "answers": [
+      "だいたい"
+    ],
+    "options": [
+      "だいたい",
+      "完全に",
+      "少しずつ",
+      "急に"
+    ],
+    "explanation": "「おおむね」表示大致、大體上，最接近「だいたい」。「完全に」是完全；「少しずつ」是逐漸；「急に」是突然，皆不合。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-yamuoezu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "unavoidably; having no choice (forced to)",
+    "sentence": "終電がなくなったので、「やむを得ず」タクシーで帰った。",
+    "english": "The last train was gone, so I had no choice but to take a taxi home.",
+    "answers": [
+      "しかたなく"
+    ],
+    "options": [
+      "しかたなく",
+      "よろこんで",
+      "あらかじめ",
+      "ぐうぜん"
+    ],
+    "explanation": "「やむを得ず」指在沒有其他選擇的情況下被迫採取行動，與「しかたなく（沒辦法、只好）」同義，正解成立。「よろこんで（樂意地）」語意相反，搭末班車沒了的窘況不合理；「あらかじめ（事先）」是時間副詞，與「被迫」無關，且搭計程車是臨時決定非事先安排；「ぐうぜん（偶然、碰巧）」指意外發生，但此處是因末班車沒了而做的必然選擇，不成立。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-tokkuni",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "long ago; already (a while back)",
+    "sentence": "その商品なら、先月の時点で「とっくに」売り切れてしまいましたよ。",
+    "english": "As for that item, it was already sold out as of last month.",
+    "answers": [
+      "ずっと前に"
+    ],
+    "options": [
+      "ずっと前に",
+      "まもなく",
+      "ようやく",
+      "たまに"
+    ],
+    "explanation": "「とっくに」表示「很久以前就已經」，與「ずっと前に（很早以前）」同義，題幹加上「先月の時点で」這個過去時間錨，鎖死正解只能是「ずっと前に」。「まもなく（不久後、即將）」指向未來，與「先月就已賣完」的過去事實矛盾；「ようやく（好不容易才、終於）」帶有久候後實現的語感，售罄並非期盼之事，語意不合；「たまに（偶爾）」是頻率副詞，與「老早」的時間點無關。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-unzari",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "fed up; sick of it; had enough",
+    "sentence": "毎日同じ料理ばかりで、もう「うんざり」している。",
+    "english": "It's the same dish every single day — I've had more than enough.",
+    "answers": [
+      "あきあき"
+    ],
+    "options": [
+      "あきあき",
+      "わくわく",
+      "うっとり",
+      "のんびり"
+    ],
+    "explanation": "「うんざり」指因反覆同樣事物而感到厭煩，與「あきあき（厭膩、膩透了）」同義，正解成立。「わくわく（興奮期待）」是正面情緒，與每天同樣菜色的厭倦感相反；「うっとり（陶醉、看得入迷）」表示被吸引而出神，語意正面不符；「のんびり（悠閒）」描述放鬆狀態，與「受夠了」的情緒無關。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-arifureta",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "common, ordinary, run-of-the-mill; found everywhere",
+    "sentence": "その物語の結末は「ありふれた」もので、少しも驚かなかった。",
+    "english": "The ending of that story was ordinary, and it didn't surprise me in the slightest.",
+    "answers": [
+      "ありきたりな"
+    ],
+    "options": [
+      "ありきたりな",
+      "めずらしい",
+      "あやしい",
+      "こまかい"
+    ],
+    "explanation": "「ありふれた」指隨處可見、毫不稀奇，與「ありきたりな（平庸、老套）」同義，且都能解釋「一點也不驚訝」，正解成立。「めずらしい（罕見的）」語意正相反，若結局罕見就不會「不驚訝」；「あやしい（可疑的）」指令人起疑，與「平凡」無關；「こまかい（細小的、瑣細的）」描述尺寸或細節程度，與「常見」不同義。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-ainiku",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "unfortunately; as bad luck would have it",
+    "sentence": "お訪ねしましたが、「あいにく」ご不在でした。",
+    "english": "I went to call on them, but unfortunately they were out.",
+    "answers": [
+      "運悪く"
+    ],
+    "options": [
+      "運悪く",
+      "さっそく",
+      "かならず",
+      "しだいに"
+    ],
+    "explanation": "「あいにく」表示事與願違、時機不湊巧，與「運悪く（運氣不好地、不巧）」同義，正解成立。「さっそく（立刻、馬上）」指迅速行動，與「不在」這種失望結果無關；「かならず（一定、務必）」表必然，但對方不在是意外狀況，矛盾；「しだいに（漸漸地）」描述程度逐步變化，與一次性的「不湊巧」不同義。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-arakajime",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "in advance, beforehand",
+    "sentence": "会議で慌てないように、資料は「あらかじめ」配っておいた。",
+    "english": "To avoid scrambling at the meeting, I handed out the materials in advance.",
+    "answers": [
+      "前もって"
+    ],
+    "options": [
+      "前もって",
+      "ただちに",
+      "やむをえず",
+      "思いがけず"
+    ],
+    "explanation": "「あらかじめ」表示在事情發生之前就先做好，與「前もって（事先、預先）」語意最接近，代回「資料は前もって配っておいた」自然成立。「ただちに」是立刻、馬上，強調的是不拖延的即時性，而非事前準備，不成立。「やむをえず」是不得已、無可奈何地，帶有被迫的語感，與主動的事先準備不同，不成立。「思いがけず」是出乎意料地，與「事先計畫好」正好相反，語意不對。三個干擾都明確不同義，只有一解。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-omoni",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "mainly, mostly, primarily",
+    "sentence": "この工場では、「主に」自動車の部品を製造している。",
+    "english": "This factory mainly manufactures automobile parts.",
+    "answers": [
+      "主として"
+    ],
+    "options": [
+      "主として",
+      "たまに",
+      "今後は",
+      "意外に"
+    ],
+    "explanation": "「主に」表示在整體當中佔最大比例、以此為中心，與「主として（主要、以……為主）」語意最接近，代回「主として自動車の部品を製造している」自然且意思相符。「たまに」是偶爾、頻率很低，與「主要、大量」相反，不成立。「今後は」是今後、從現在起，指未來時間，但句子描述的是現狀而非未來方針，不成立。「意外に」是出乎意料地，與比例多寡無關，語意完全不對。三個干擾都明確不同義，只有一解。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-omoikiri",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "gradually, little by little, bit by bit",
+    "sentence": "薬を飲み始めてから、痛みは「次第に」和らいでいった。",
+    "english": "After I started taking the medicine, the pain gradually eased.",
+    "answers": [
+      "だんだん"
+    ],
+    "options": [
+      "だんだん",
+      "急に",
+      "すっかり",
+      "たまたま"
+    ],
+    "explanation": "「次第に」表示隨著時間一點一點地變化，與「だんだん」（逐漸、漸漸地）語意最接近，代回「痛みはだんだん和らいでいった」自然成立。「急に」是突然、一下子，與「逐漸」的緩慢過程相反，不成立。「すっかり」是完全、徹底地，強調結果的完成度而非過程的漸進，且與「いった」表示持續變化的語感不搭，不成立。「たまたま」是碰巧、偶然，與變化的快慢無關，語意完全不對。三個干擾都明確不同義，只有一解。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-aimai",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "vague, ambiguous (unclear, indefinite)",
+    "sentence": "彼の返事はいつも「あいまい」で、結局どうしたいのか分からない。",
+    "english": "His answers are always vague, so in the end you can't tell what he actually wants.",
+    "answers": [
+      "不明確"
+    ],
+    "options": [
+      "不明確",
+      "厳しい",
+      "正直な",
+      "丁寧な"
+    ],
+    "explanation": "「あいまい」表示「含糊、不明確」，與「不明確（不清楚、不確定）」意思最接近，代入後句意通順：他的回答總是不明確。「厳しい（嚴格、嚴厲）」描述態度或標準苛刻，與「不明確」無關，不成立。「正直な（誠實坦率）」反而表示直率明白，與「あいまい」語意相反，不成立。「丁寧な（有禮貌、仔細）」描述態度恭敬周到，與是否明確無關，且後句「不知道他想怎樣」也無法銜接，不成立。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-toriaezu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "for now, first (do the most essential thing first)",
+    "sentence": "細かい話は後にして、「とりあえず」みんなで食事に行こう。",
+    "english": "Let's save the details for later — for now, let's all just go get something to eat.",
+    "answers": [
+      "ひとまず"
+    ],
+    "options": [
+      "ひとまず",
+      "ますます",
+      "せっかく",
+      "いよいよ"
+    ],
+    "explanation": "「とりあえず」表示「暫且、總之先」，與「ひとまず（暫且、先）」意思最接近，代入後句意自然：細節之後再談，總之先去吃飯。「ますます（越來越）」表程度遞增，無法搭配「先去吃飯」的提議，不成立。「せっかく（難得、特意）」表示好不容易的機會或費心，與「暫且」語意不同，代入後不自然，不成立。「いよいよ（終於、越發）」表示事態到了關鍵或最後階段，與「先暫時吃個飯」的隨意語感矛盾，不成立。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-isseini",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "all at once; simultaneously",
+    "sentence": "合図とともに、選手たちは「いっせいに」走り出した。",
+    "english": "At the signal, the runners took off all at once.",
+    "answers": [
+      "同時に"
+    ],
+    "options": [
+      "同時に",
+      "順番に",
+      "ひそかに",
+      "次第に"
+    ],
+    "explanation": "「いっせいに」指眾人在同一時間一起做出同一動作，與「同時に」（同時地）意思最接近，合図一響全部選手同一刻起跑。「順番に」是「依序、一個接一個」，與「同時」相反，選手若依序出發就不公平，語境不成立。「ひそかに」是「偷偷地、暗中」，起跑是公開動作，與情境完全不符。「次第に」是「漸漸地」，描述緩慢變化的過程，但起跑是瞬間動作，無法套用。故唯一正解為「同時に」。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-mekkiri",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "markedly, noticeably (of change)",
+    "sentence": "十月に入ってから、朝晩は「めっきり」涼しくなった。",
+    "english": "Since October began, mornings and evenings have gotten noticeably cooler.",
+    "answers": [
+      "ずいぶん"
+    ],
+    "options": [
+      "ずいぶん",
+      "わずかに",
+      "たまたま",
+      "やや"
+    ],
+    "explanation": "「めっきり」用於描述變化幅度很大、變得很明顯，與「ずいぶん」（相當地、大幅地）意思最接近，表示天氣涼了很多。「わずかに」是「些微、只有一點點」，幅度小，與「めっきり」所強調的大幅變化相反。「たまたま」是「碰巧、偶然」，講的是事情發生的偶然性，而非變化的程度，語意方向不對。「やや」是「稍微」，程度輕微，同樣與「明顯、大幅」矛盾。故唯一正解為「ずいぶん」。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-dounika",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "just barely, somehow (managing to get it done)",
+    "sentence": "締め切りぎりぎりだったが、報告書を「どうにか」書き上げた。",
+    "english": "Right down to the deadline, but I somehow managed to finish the report.",
+    "answers": [
+      "なんとか"
+    ],
+    "options": [
+      "なんとか",
+      "まったく",
+      "すっかり",
+      "うっかり"
+    ],
+    "explanation": "「どうにか」指經過一番努力、勉強設法達成某事，與「なんとか」（好不容易、設法）意思最接近，表示趕在截止前勉強寫完。「まったく」後接否定才成立（まったく〜ない），且意為「完全（不）」，在肯定句「書き上げた」前語意是「完全寫好」，與「勉強完成」的吃力感矛盾。「すっかり」是「完全、徹底」，強調毫無剩餘地完成，缺少「勉強、好不容易」的語感，與情境的緊迫吃力不符。「うっかり」是「不小心、疏忽地」，帶失誤義，把報告「不小心寫完」不合邏輯。故唯一正解為「なんとか」。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-isshun",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "in an instant, in the blink of an eye",
+    "sentence": "夜空に大きく開いた花火は、「瞬く間に」消えて、後には煙だけが残った。",
+    "english": "The big fireworks that bloomed across the night sky vanished in an instant, leaving only smoke behind.",
+    "answers": [
+      "あっという間に"
+    ],
+    "options": [
+      "あっという間に",
+      "今のうちに",
+      "知らないうちに",
+      "それを限りに"
+    ],
+    "explanation": "「瞬く間に」指極短的時間內、轉眼就完成或消失，與「あっという間に」（一眨眼的工夫）同義。「今のうちに」是趁現在還來得及，指未來的時機而非已發生的迅速；「知らないうちに」是不知不覺、強調未察覺的過程而非速度之快；「それを限りに」是以那為界限、從此之後，表轉折時點，皆與「轉眼消失」不符。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-omokage",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "one's former appearance; a figure preserved in memory",
+    "sentence": "あの夏、二人で見上げた光の中に、今でも君の「面影」を探してしまう。",
+    "english": "That summer, within the light the two of us looked up at together, even now I find myself searching for your figure.",
+    "answers": [
+      "昔の姿"
+    ],
+    "options": [
+      "昔の姿",
+      "足音",
+      "正体",
+      "見込み"
+    ],
+    "explanation": "此處「面影」指留存於記憶或浮現眼前的某人從前的身影、模樣，與「昔の姿」（過去的身影、舊時的樣子）最接近，明確帶「往昔、記憶中」的時間感。「足音」是腳步聲，屬聽覺上的跡象，並非浮現眼前的視覺形象，語意不同；「正体」是真面目、真實身分，語意完全不同；「見込み」是預期、可能性，指對未來的估計，皆不合「追尋記憶中身影」之意。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-omowazu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "involuntarily, unconsciously (without meaning to)",
+    "sentence": "あの人の横顔を見たとたん、「思わず」息をのんでしまった。",
+    "english": "The moment I saw that person's profile, I involuntarily caught my breath.",
+    "answers": [
+      "つい"
+    ],
+    "options": [
+      "つい",
+      "わざと",
+      "あえて",
+      "ようやく"
+    ],
+    "explanation": "「思わず」是「沒有意圖、身體先於意識反應」之意，最接近的是同樣表「不知不覺、忍不住」的「つい」。「わざと」(故意)與「あえて」(刻意、明知仍為之)都帶意圖性，與無意識相反；「ようやく」(好不容易、終於)是時間上的勉強達成，意思完全不同。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-nomerikomu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "to be engrossed in, to sink deep into something and be unable to pull out",
+    "sentence": "気づいたときには、私はその人の歌声に「のめり込んで」いた。",
+    "english": "By the time I came to my senses, I had already sunk deep into that person's singing voice.",
+    "answers": [
+      "夢中になって"
+    ],
+    "options": [
+      "夢中になって",
+      "我に返って",
+      "うんざりして",
+      "見飽きて"
+    ],
+    "explanation": "「のめり込む」指失去分寸地沉溺、深陷，最接近「夢中になる」(著迷、入迷到忘我)。「我に返る」(回過神來)是脫離沉迷的相反方向；「うんざりする」(厭煩)與「見飽きる」(看膩)都是失去興趣，與越陷越深正好相反。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-kakegaenonai",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "irreplaceable, utterly precious",
+    "sentence": "夏の終わりに交わしたあの約束は、今でも私にとって「かけがえのない」宝物だ。",
+    "english": "That promise we exchanged at the end of summer is, even now, an irreplaceable treasure to me.",
+    "answers": [
+      "代わりのない"
+    ],
+    "options": [
+      "代わりのない",
+      "ありふれた",
+      "あいまいな",
+      "わずかな"
+    ],
+    "explanation": "「かけがえのない」是「無可取代、再也找不到第二個」之意，最接近「代わりのない（沒有替代品的）」，兩者都強調獨一無二、不可替換。「ありふれた」是「常見、不稀奇」屬反義；「あいまいな」是「模糊不清」與珍貴無關；「わずかな」是「少量、些微」也不成立。故唯一正解為「代わりのない」。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-setsunai",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "heartache; a wrenching, aching sorrow (from longing or grief)",
+    "sentence": "もう終わった恋なのに、君の名前を見るだけで「切なく」なる。",
+    "english": "Even though it's a love that ended long ago, just seeing your name sends a pang of bittersweet ache through my heart.",
+    "answers": [
+      "やるせなく"
+    ],
+    "options": [
+      "やるせなく",
+      "そっけなく",
+      "あつかましく",
+      "たのもしく"
+    ],
+    "explanation": "「切ない」指因思念或失落而胸口發酸、難以排解的悲傷;「やるせない」同樣表示這種無處宣洩、揪心難受的鬱悶悲傷,語感最接近。「そっけない」是冷淡、不近人情;「あつかましい」是厚臉皮、不知羞恥;「たのもしい」是可靠、令人安心——三者在這種對逝去戀情的心痛語境中都明顯不成立。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-hateshinai",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "boundless, endless, without limit",
+    "sentence": "君と見上げた「果てしない」夜空に、流れ星をひとつ、そっと願いに変えたい。",
+    "english": "Gazing up with you at that boundless night sky, I want to quietly turn a single shooting star into a wish.",
+    "answers": [
+      "限りない"
+    ],
+    "options": [
+      "限りない",
+      "もったいない",
+      "そっけない",
+      "あっけない"
+    ],
+    "explanation": "「果てしない」指範圍廣闊到沒有盡頭、無邊無際；四個選項皆為い形容詞，但只有「限りない」表示無窮無盡、沒有界限，與之同義。「もったいない」是可惜、浪費；「そっけない」是冷淡、不近人情；「あっけない」是過於簡單、轉眼即逝令人意猶未盡，皆與「無邊無際」的語意相反或無關，代回夜空一句皆不成立，故唯一正解為「限りない」。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-hitamuki",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "single-mindedly, wholeheartedly devoted",
+    "sentence": "うまく踊れなくて何度も転んでも、あの子は誰よりも「ひたむき」に練習を続けている。",
+    "english": "Even when she can't dance it right and keeps falling over, that girl keeps practicing more single-mindedly than anyone.",
+    "answers": [
+      "一心に"
+    ],
+    "options": [
+      "一心に",
+      "気軽に",
+      "適当に",
+      "渋々"
+    ],
+    "explanation": "「ひたむき」指不分心、全心全意朝一件事努力的樣子,與「一心に」(專注於一件事)意思最接近。「気軽に」是輕鬆隨意、「適当に」是敷衍馬虎、「渋々」是不情願,三者都與全力投入的語感相反,代回句中皆與「何度も転んでも続けている」的努力畫面矛盾,故唯一正解為「一心に」。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-mushiro",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "rather; instead; if anything",
+    "sentence": "泣いて過ごすより、「むしろ」この時間を自分磨きに使ったほうがいい。",
+    "english": "Rather than spending time crying, it's better to use these hours to improve yourself.",
+    "answers": [
+      "いっそ"
+    ],
+    "options": [
+      "いっそ",
+      "たまたま",
+      "もしかして",
+      "わざわざ"
+    ],
+    "explanation": "「むしろ」在此句表示「與其…倒不如…」的比較取捨,在「より…ほうがいい」的句式中,與「いっそ(乾脆、倒不如)」最接近——兩者都表示在權衡之後乾脆選擇後者。「たまたま」是偶然、「もしかして」是或許、「わざわざ」是特地,皆與比較取捨的語感不符,代入句中皆不成立。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-nazoru",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "to trace along an existing line or outline; to trace over",
+    "sentence": "届かない夜空のあの星の形を、指先でそっと「なぞる」たびに、遠くのあなたを思い出す。",
+    "english": "Under a night sky she can't reach, each time she gently traces that star's outline with her fingertip, she recalls the person far away.",
+    "answers": [
+      "沿って描く"
+    ],
+    "options": [
+      "沿って描く",
+      "塗りつぶす",
+      "消し去る",
+      "見落とす"
+    ],
+    "explanation": "「なぞる」指順著既有的線條、輪廓一筆一筆描過去，最接近「(輪郭に)沿って描く」(順著輪廓描畫)——兩者都是依著原有的形狀重描。「塗りつぶす」(塗滿)是把整片填滿、覆蓋，並非沿著線條描，方向不同；「消し去る」(抹去、消除)是把痕跡擦掉，與描畫正好相反；「見落とす」(看漏、沒注意到)是視覺上的疏忽，與用指尖描摹的動作毫無關係。三個干擾代回句中皆不成立，故唯一正解為「沿って描く」。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-kakedasu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "to break into a run; to dash off",
+    "sentence": "ベルが鳴ると、子どもたちは校庭へ「駆け出した」。",
+    "english": "The moment the bell rang, the children dashed out to the schoolyard.",
+    "answers": [
+      "走り出した"
+    ],
+    "options": [
+      "走り出した",
+      "歩き出した",
+      "立ち止まった",
+      "戻ってきた"
+    ],
+    "explanation": "「駆け出す」＝突然開始快跑，≒「走り出す」。「歩き出す」是開始走(慢)；「立ち止まる」是停下；「戻ってくる」是返回，皆與「快跑出去」不同。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-doshaburi",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "a downpour",
+    "sentence": "駅に着く前に「土砂降り」になって、全身ずぶ濡れになった。",
+    "english": "It started pouring before I reached the station, and I got soaked to the skin.",
+    "answers": [
+      "大雨"
+    ],
+    "options": [
+      "大雨",
+      "小雨",
+      "霧",
+      "雪"
+    ],
+    "explanation": "「土砂降り」＝雨勢猛烈，≒「大雨」。「小雨」是小雨(反義)；「霧」是霧；「雪」是雪，皆與「猛烈的雨」不同。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-kotteri",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "油脂多、味道濃厚",
+    "sentence": "この 定食は 揚げ物が 多くて、味付けも かなり 「こってり」 している。",
+    "english": "這份定食炸物很多，調味也相當濃郁油膩。",
+    "answers": [
+      "脂っこい"
+    ],
+    "options": [
+      "脂っこい",
+      "あっさり している",
+      "薄味だ",
+      "塩辛い"
+    ],
+    "explanation": "「こってり」形容油脂多、味道厚重，換句話說就是「脂っこい」（油膩）。「あっさり している」是清淡不油（方向相反）；「薄味だ」是味道淡（方向相反、缺乏濃度）；「塩辛い」是鹹（鹽味軸，與油脂厚度無關，偷換味覺軸不成立）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-kudoi",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "（味道）過重、膩口",
+    "sentence": "この ソースは 甘さが 強すぎて 少し 「くどい」。",
+    "english": "這道醬汁甜味太強，有點膩口。",
+    "answers": [
+      "しつこい"
+    ],
+    "options": [
+      "しつこい",
+      "あっさり している",
+      "上品だ",
+      "脂っこい"
+    ],
+    "explanation": "「くどい」形容味道太濃重、吃了膩口纏舌、久久不散，最接近「しつこい」（同樣指味道過重、揮之不去）。「あっさり している」是清爽（方向相反）；「上品だ」是（味道）高雅清淡（褒義、方向相反）；「脂っこい」是油膩——本句的『くどい』來自甜味過強而非油脂，換成油脂軸不合此句（干擾＝常把 くどい 誤等於 脂っこい）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-koku",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "（味道）有厚度、有層次",
+    "sentence": "この シチューは 一晩 煮込んだので 味に 「コクが ある」。",
+    "english": "這道燉菜燉了一整晚，味道很有厚度與層次。",
+    "answers": [
+      "深みが ある"
+    ],
+    "options": [
+      "深みが ある",
+      "あっさり している",
+      "酸味が 強い",
+      "水っぽい"
+    ],
+    "explanation": "「コクがある」指味道有厚度與層次，換成「深みが ある」（有深度）最貼切。「あっさり している」是清淡單薄（方向相反、缺乏厚度）；「酸味が 強い」是酸味重（另一味覺軸，與厚度無關）；「水っぽい」是水水的、味道稀薄（方向相反）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-maroyaka",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "圓潤、柔和不刺激",
+    "sentence": "この 赤ワインは 渋みが 少なく、とても 「まろやか」だ。",
+    "english": "這支紅酒澀味少，非常圓潤柔和。",
+    "answers": [
+      "口当たりが やわらかい"
+    ],
+    "options": [
+      "口当たりが やわらかい",
+      "刺激が 強い",
+      "苦味が 強い",
+      "酸っぱい"
+    ],
+    "explanation": "「まろやか」形容味道圓潤、入口柔和不刺激，最接近「口当たりが やわらかい」。「刺激が 強い」是口感嗆、刺激強烈（方向相反）；「苦味が 強い」是苦味重（葡萄酒常見的負面口感，與圓潤柔順相反，但與『澀味少』不衝突——澀與苦是不同軸）；「酸っぱい」是酸（另一味覺軸，且句中『渋みが少なく』正襯托圓潤，酸是相反印象）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-tabegotae",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "（份量足）吃起來很有滿足感",
+    "sentence": "この ハンバーガーは 肉が 分厚くて 「食べ応えが ある」。",
+    "english": "這個漢堡肉很厚，吃起來很有份量、很有滿足感。",
+    "answers": [
+      "満足感が ある"
+    ],
+    "options": [
+      "満足感が ある",
+      "物足りない",
+      "見た目が 良い",
+      "あっさり している"
+    ],
+    "explanation": "「食べ応えがある」指份量足、吃起來很有滿足感，換成「満足感が ある」最貼切。「物足りない」是不夠、意猶未盡（方向相反）；「見た目が 良い」是賣相好（講外觀，非份量滿足）；「あっさり している」是味道清淡（味覺軸，與份量飽足感無關）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-gohansusumu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "很下飯、讓人多吃白飯",
+    "sentence": "濃いめに 味付けした この 肉じゃがは、いつも 「ご飯が 進む」。",
+    "english": "這道調味偏重的馬鈴薯燉肉，總是很下飯。",
+    "answers": [
+      "ごはんを たくさん 食べたく なる"
+    ],
+    "options": [
+      "ごはんを たくさん 食べたく なる",
+      "食欲が なくなる",
+      "満腹に なる",
+      "料理が 上手だ"
+    ],
+    "explanation": "「ご飯が進む」是慣用說法，指配菜下飯、讓人不知不覺多吃白飯，換句話說就是「ごはんを たくさん 食べたく なる」。「食欲が なくなる」是沒食慾（方向相反）；「満腹に なる」是吃飽了（表示吃不下、與想多吃相反）；「料理が 上手だ」是廚藝好（講做菜的人，非這道菜下飯，搭配不成立）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-tsuyogaru",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "逞強、故作堅強",
+    "sentence": "本当は 泣きたい ほど 悔しいのに、彼女は 笑って 「強がって」 いた。",
+    "english": "明明難過得想哭，她卻笑著故作堅強。",
+    "answers": [
+      "平気な ふりを する"
+    ],
+    "options": [
+      "平気な ふりを する",
+      "素直に 認める",
+      "弱音を 吐く",
+      "落ち着く"
+    ],
+    "explanation": "「強がる」＝ 內心其實不安或難受，卻在外表裝出不在乎、沒事的樣子 ≒「平気な ふりを する」。「素直に 認める」是坦率承認自己真實的感受（與「強がる」的掩飾相反）；「弱音を 吐く」是把軟弱、抱怨說出口（正好相反，「強がる」正是不肯示弱）；「落ち着く」是冷靜下來，屬另一個面向（情緒穩定，而非佯裝堅強）。陷阱＝反義干擾（「弱音を 吐く」／「素直に 認める」）與換軸干擾（「落ち着く」）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-chakujitsu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "踏實、穩紮穩打",
+    "sentence": "彼は 焦らず、目標に 向かって 「着実に」 進んで いる。",
+    "english": "他不急不躁，穩穩地朝著目標前進。",
+    "answers": [
+      "一歩一歩 確実に"
+    ],
+    "options": [
+      "一歩一歩 確実に",
+      "急いで",
+      "大胆に",
+      "いい加減に"
+    ],
+    "explanation": "「着実」＝ 一步一步、扎實而不出錯地推進 ≒「一歩一歩 確実に」。「急いで」是趕忙、求快（與句中「焦らず」的『不急躁』相反）；「大胆に」是大膽、放手一搏（換軸：強調膽識而非穩健）；「いい加減に」是敷衍隨便（與『確實』相反）。「焦らず」已鎖定不求快的方向，故只有「一歩一歩 確実に」相符。陷阱＝反義（「急いで」／「いい加減に」）與換軸（「大胆に」）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-tsumazuku",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "受挫、栽跟頭（事情不順）",
+    "sentence": "新規事業は 資金不足の ため、初期段階で 「つまずいた」。",
+    "english": "新事業因資金不足，在初期階段就受挫了。",
+    "answers": [
+      "思うように 進まなく なった"
+    ],
+    "options": [
+      "思うように 進まなく なった",
+      "成功した",
+      "中止した",
+      "あきらめた"
+    ],
+    "explanation": "此處「つまずく」為比喻用法，不是實際「転ぶ」，而是計畫或事業「思うように 進まなく なる」（中途遇挫、進行不順）≒「思うように 進まなく なった」。「成功した」語意相反；「中止した」（中止）與「あきらめた」（放棄）都把結果說得比「つまずく」更重、更確定，而「つまずく」只是遇挫、未必已停止或放棄。因對象是「事業」而非人跌倒，字面「転ぶ」之義不在此列。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-jumon",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "咒語（如唸咒般反覆的話語）",
+    "sentence": "彼女は 不安に なると、同じ 言葉を 「呪文」の ように 何度も 唱える。",
+    "english": "她一不安，就把同一句話像咒語般反覆唸誦。",
+    "answers": [
+      "おまじないの 言葉"
+    ],
+    "options": [
+      "おまじないの 言葉",
+      "決まり文句",
+      "お経",
+      "独り言"
+    ],
+    "explanation": "「呪文」在此指像唸咒、祈願般反覆誦念、帶有法術意味的固定話語 ≒「おまじないの 言葉」。「決まり文句」是社交場合的固定套語（如寒暄語），只取『反覆、固定』這一面，缺少「呪文」的祈願與法術語感；「お経」是佛經的誦念，雖同為反覆吟誦，卻屬宗教經文而非個人祈願的咒語；「独り言」是無意識的自言自語，雖同為對自己說的話，卻不帶「おまじない」的儀式、魔法意味。陷阱＝換軸干擾（「決まり文句」取固定面、「お経」取吟誦面、「独り言」取自語面，三者皆缺法術祈願語感）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-tewotoru",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "牽起手（親手帶領、悉心指導）",
+    "sentence": "先輩は 新人の 「手を取って」、一から 仕事を 教えて くれた。",
+    "english": "前輩牽著新人的手，從頭手把手地教他工作。",
+    "answers": [
+      "手を 引いて 導く"
+    ],
+    "options": [
+      "手を 引いて 導く",
+      "見放す",
+      "手を 離す",
+      "手を 挙げる"
+    ],
+    "explanation": "「手を取る」在此為慣用語，指親自牽著對方的手、細心帶領與指導 ≒「手を 引いて 導く」。「見放す」是拋棄、置之不理（與帶領完全相反，且與「教えて くれた」矛盾）；「手を 離す」是放開手、不再扶持（方向相反）；「手を 挙げる」是舉手（或動手打人），與引導無關，只是同為「手を〜」的慣用形（形近陷阱）。句中「教えて くれた」顯示是正向協助，故選「手を 引いて 導く」。陷阱＝反義（「見放す」／「手を 離す」）＋形近同框（「手を 挙げる」）。"
+  },
+  {
+    "id": "exam-synonym:n2-syn-meguru",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "循環往復、再度繞回",
+    "sentence": "四季は 毎年 同じ 順番で 「巡って」 くる。",
+    "english": "四季每年都以相同的順序循環到來。",
+    "answers": [
+      "また やって くる"
+    ],
+    "options": [
+      "また やって くる",
+      "その場に 止まる",
+      "まっすぐ 進んで いく",
+      "消えて なくなる"
+    ],
+    "explanation": "「巡る」指事物循環、周而復始地再次繞回來，換句話說就是「また やって くる」（又會再來）。「その場に 止まる」是停在原地不動（停滯，與反覆回歸相反）；「まっすぐ 進んで いく」是朝一方向前進、不折返（與循環相反）；「消えて なくなる」是消失不見（與再度到來相反）。四季年年照序回歸，唯「また やって くる」對應「巡る」的循環回歸。（陷阱＝方向相反的移動。）"
+  },
+  {
+    "id": "exam-synonym:n2-syn-nikuatsu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "（肉質）厚實、有厚度",
+    "sentence": "この 干し椎茸は 一枚 一枚が 「肉厚」で、煮ると よい だしが 出る。",
+    "english": "這種乾香菇每一朵都肉質厚實，燉煮後會釋出好湯頭。",
+    "answers": [
+      "厚みが ある"
+    ],
+    "options": [
+      "厚みが ある",
+      "薄っぺらい",
+      "弾力が ある",
+      "柔らかくて 崩れやすい"
+    ],
+    "explanation": "「肉厚」形容（香菇、蝦、肉等）肉質厚實、有厚度，換句話說就是「厚みが ある」。「薄っぺらい」是又薄又單薄（厚薄軸的反義）；「弾力が ある」是有彈性、有嚼勁（口感軸，厚的香菇不一定有彈性，是被『肉』字勾往口感的陷阱）；「柔らかくて 崩れやすい」是軟而易散（軟硬軸，與厚薄無關）。只有「厚みが ある」精準對應厚度。（陷阱＝偷換成口感或軟硬軸。）"
+  },
+  {
+    "id": "exam-synonym:n2-syn-gattsuri",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "大量、盡情地吃",
+    "sentence": "部活の あとは、丼物を 「ガッツリ」 食べたく なる。",
+    "english": "社團活動結束後，就會想大口大口地吃丼飯。",
+    "answers": [
+      "たっぷり"
+    ],
+    "options": [
+      "たっぷり",
+      "ほんの 少しだけ",
+      "軽く あっさり",
+      "上品に 少しずつ"
+    ],
+    "explanation": "「ガッツリ」形容大量、盡情地吃得飽足，換句話說就是「たっぷり」（份量足足地）。「ほんの 少しだけ」是只吃一點點（份量相反）；「軽く あっさり」是清淡少量地吃（與厚重飽足相反）；「上品に 少しずつ」是優雅地一點一點吃（與豪邁大量相反）。四者沿份量／吃法刻度分佈，唯「たっぷり」對應「ガッツリ」的份量足。（陷阱＝份量或吃相相反。）"
+  },
+  {
+    "id": "exam-synonym:n2-syn-makikomu",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "把（無關的人）牽扯進來",
+    "sentence": "彼の 口論は、そばに いた だけの 人まで 「巻き込んだ」。",
+    "english": "他的爭吵，連只是站在旁邊的人都被牽扯了進去。",
+    "answers": [
+      "関係の ない 人まで 巻き添えに した"
+    ],
+    "options": [
+      "関係の ない 人まで 巻き添えに した",
+      "困って いる 人を 助け出した",
+      "邪魔な 人を 追い出した",
+      "その 人の ミスを 見逃した"
+    ],
+    "explanation": "「巻き込む」指把原本無關的人牽連、拖進（麻煩、糾紛）裡，換句話說就是「関係の ない 人まで 巻き添えに した」（連累了無關的人）。「困って いる 人を 助け出した」是把人救出來（向外，與捲入相反）；「邪魔な 人を 追い出した」是把人趕出去（方向相反）；「その 人の ミスを 見逃した」是放過失誤（不同動作，與牽連無關）。只有「巻き添えに した」對應「巻き込む」把人被動捲入的語感。（陷阱＝方向相反的動作。）"
+  },
+  {
+    "id": "exam-synonym:n2-syn-jimi",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "樸素、不顯眼",
+    "sentence": "彼女は いつも 「地味」な 色の 服ばかり 着て いる。",
+    "english": "她總是只穿樸素顏色的衣服。",
+    "answers": [
+      "目立たない"
+    ],
+    "options": [
+      "目立たない",
+      "派手だ",
+      "高級で 上等だ",
+      "おしゃれで 洗練されて いる"
+    ],
+    "explanation": "「地味」形容樸素、不顯眼，換句話說就是「目立たない」。「派手だ」是華麗醒目（顯眼度的反義）；「高級で 上等だ」是高級上等（價位軸，與顯不顯眼無關）；「おしゃれで 洗練されて いる」是時髦洗練（品味軸、且偏褒義，與不起眼相反）。只有「目立たない」對應「地味」的不顯眼。（陷阱＝偷換成價位軸或品味軸。）"
+  },
+  {
+    "id": "exam-synonym:n2-syn-hanawosakaseru",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "（慣用）苦盡甘來、大放異彩",
+    "sentence": "長年の 下積みを 経て、彼は ついに 大きな 「花を 咲かせた」。",
+    "english": "歷經多年的默默耕耘，他終於大放異彩、開花結果。",
+    "answers": [
+      "努力を 実らせた"
+    ],
+    "options": [
+      "努力を 実らせた",
+      "途中で あきらめた",
+      "全てを 台無しに した",
+      "取りかかるのを 先延ばしに した"
+    ],
+    "explanation": "「花を 咲かせる」是慣用語，指長年努力終於開花結果、獲得成功，換句話說就是「努力を 実らせた」。「途中で あきらめた」是半途放棄（與成功相反）；「全てを 台無しに した」是把一切搞砸（與結果相反）；「取りかかるのを 先延ばしに した」是拖延不動手（與長年耕耘終成功相反）。只有「努力を 実らせた」對應「花を 咲かせる」的努力有成。（陷阱＝與『成功』相反的放棄／搞砸／拖延。）"
+  },
+  {
+    "id": "exam-synonym:n2-syn-harigami",
+    "category": "exam-synonym",
+    "level": "N2",
+    "pattern": "類義替換",
+    "meaning": "張貼的告示、公告紙",
+    "sentence": "店の ドアに 『本日 休業』と 書いた 「貼り紙」が して あった。",
+    "english": "店門上貼著一張寫著「本日公休」的告示。",
+    "answers": [
+      "お知らせの 紙"
+    ],
+    "options": [
+      "お知らせの 紙",
+      "装飾用の シール",
+      "店の 看板",
+      "連絡先を 書いた 名刺"
+    ],
+    "explanation": "「貼り紙」指張貼在牆／門上的告示、公告紙，換句話說就是「お知らせの 紙」。「装飾用の シール」是裝飾用的貼紙／標籤（黏貼物，不傳達公告訊息，正是本題陷阱——「貼り紙」是『告示』不是『貼紙』）；「店の 看板」是店家的招牌（固定物，非臨時貼的紙）；「連絡先を 書いた 名刺」是寫著聯絡方式的名片（個人用途，與門口公告不同）。只有「お知らせの 紙」對應「貼り紙」。（陷阱＝把「貼り紙」誤當成「シール」。）"
+  },
+  {
+    "id": "exam-synonym:n3-syn-toutou",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "finally, in the end",
+    "sentence": "三時間も待って、バスは「とうとう」来なかった。",
+    "english": "After waiting three hours, the bus in the end never came.",
+    "answers": [
+      "ついに"
+    ],
+    "options": [
+      "ついに",
+      "すぐに",
+      "だんだん",
+      "もうすぐ"
+    ],
+    "explanation": "「とうとう」表示經過長時間或過程後最終的結果（此處是最終沒來），≒「ついに」。「すぐに」是「馬上」（無過程）；「だんだん」是「漸漸地」（描述變化過程，不是最終結果）；「もうすぐ」是「快要」（事情尚未發生）。唯「ついに」與「とうとう」同義。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-tashika",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "if I recall / I believe it was",
+    "sentence": "会議は「たしか」三時からだったと思う。",
+    "english": "I believe the meeting was from three o'clock.",
+    "answers": [
+      "おそらく"
+    ],
+    "options": [
+      "おそらく",
+      "きっと",
+      "ぜったいに",
+      "やっぱり"
+    ],
+    "explanation": "副詞「たしか」表示憑記憶的不確定推測「記得好像…」，與表推測的「おそらく」相近。「きっと」是「一定」（把握度高）；「ぜったいに」是「絕對」（100% 肯定）；「やっぱり」是「果然」（事後印證）。唯「おそらく」與「たしか」同為不確定的推測語氣。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-sassoku",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "right away, promptly (to do)",
+    "sentence": "新しい辞書を買って、「さっそく」使ってみた。",
+    "english": "I bought a new dictionary and tried it out right away.",
+    "answers": [
+      "すぐに"
+    ],
+    "options": [
+      "すぐに",
+      "ゆっくり",
+      "あとで",
+      "たまに"
+    ],
+    "explanation": "「さっそく」表示「（得到某物或機會後）立刻著手做」，≒「すぐに」。「ゆっくり」是「慢慢地」（相反）；「あとで」是「待會兒」（延後）；「たまに」是「偶爾」（頻率）。唯「すぐに」與「さっそく」同表立即去做。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-jouzu",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "good at, skilled",
+    "sentence": "姉は料理が「上手」で、いつもおいしい。",
+    "english": "My older sister is good at cooking, and it's always delicious.",
+    "answers": [
+      "得意"
+    ],
+    "options": [
+      "得意",
+      "下手",
+      "苦手",
+      "丁寧"
+    ],
+    "explanation": "「上手」表示某事做得好、很在行，≒「得意」（擅長且有自信）。「下手」「苦手」都表示「不擅長」（相反）；「丁寧」是「仔細、有禮」（描述做事態度，不等於擅長）。唯「得意」與「上手」同義。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-kichinto",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "properly, thoroughly",
+    "sentence": "出かける前に、戸締まりを「きちんと」してください。",
+    "english": "Before going out, please lock the doors and windows properly.",
+    "answers": [
+      "ちゃんと"
+    ],
+    "options": [
+      "ちゃんと",
+      "ときどき",
+      "だんだん",
+      "やっと"
+    ],
+    "explanation": "「きちんと」表示「確實、不馬虎地完成」，口語近義詞是「ちゃんと」。「ときどき」是「有時」（頻率）；「だんだん」是「漸漸」（變化）；「やっと」是「好不容易才」（強調費力達成）。唯「ちゃんと」與「きちんと」同表確實做好。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-fueru",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "to increase, to grow in number (a quantity or count becomes larger)",
+    "sentence": "最近、この町に住む外国人がだいぶ「増えた」。",
+    "english": "Lately, the number of foreigners living in this town has increased quite a lot.",
+    "answers": [
+      "多くなった"
+    ],
+    "options": [
+      "多くなった",
+      "少なくなった",
+      "古くなった",
+      "高くなった"
+    ],
+    "explanation": "正解「多くなった（變多了）」與「増えた」同義，都表示數量上升，代入後句意完全一致。干擾「少なくなった（變少了）」是反義，方向相反，與「だいぶ増えた」的語境衝突，明確不成立。干擾「古くなった（變舊了）」描述事物老化，與人數多寡無關。干擾「高くなった（變高/變貴了）」描述高度或價格上升，雖同為「上升」概念但對象是高度或價格而非數量，外國人「變貴」不通。陷阱類型：用反義（少なく）鎖死方向，並用「上升」近義（高く）但對象不符製造混淆。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-mezurashii",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "rare, uncommon, seldom seen",
+    "sentence": "この店では、外国の「珍しい」お菓子が買える。",
+    "english": "At this shop you can buy rare snacks from other countries.",
+    "answers": [
+      "あまり見ない"
+    ],
+    "options": [
+      "あまり見ない",
+      "よく見る",
+      "とても甘い",
+      "値段が安い"
+    ],
+    "explanation": "正解「あまり見ない（不太常見）」與「珍しい」同義，都強調「少見、難得一見」，代入後「外国のあまり見ないお菓子」自然成立。干擾「よく見る（經常看到）」是反義，與「珍しい（罕見）」方向相反，明確不成立。干擾「とても甘い（很甜）」描述味道，雖然搭配的是「お菓子」很自然，但「甜」與「稀奇」語意完全不同，是搭配誘餌。干擾「値段が安い（價格便宜）」描述價格，與「罕見」無關。陷阱類型：用反義（よく見る）鎖方向，並用與「お菓子」搭配自然的味道、價格屬性製造看似通順實則不同義的干擾。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-gakkari",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "disappointed, let down",
+    "sentence": "応援していたチームが負けて、「がっかりした」。",
+    "english": "The team I was rooting for lost, so I felt disappointed.",
+    "answers": [
+      "残念に思った"
+    ],
+    "options": [
+      "残念に思った",
+      "安心した",
+      "緊張した",
+      "感動した"
+    ],
+    "explanation": "「がっかりする」是『感到失落、沮喪』，與『残念に思う（覺得遺憾可惜）』最接近。『安心した（放心）』『緊張した（緊張）』『感動した（感動）』與輸球後的低落心情皆不符。唯『残念に思った』成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-daitai",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "roughly, more or less, mostly",
+    "sentence": "今日の宿題は「だいたい」終わったので、少し休もう。",
+    "english": "Today's homework is mostly done, so let's take a short break.",
+    "answers": [
+      "ほぼ"
+    ],
+    "options": [
+      "ほぼ",
+      "まったく",
+      "ぜんぜん",
+      "ちょうど"
+    ],
+    "explanation": "「だいたい」表示程度上接近全部、八九成完成，與「ほぼ」同義，「ほぼ終わった」＝幾乎做完。「まったく」「ぜんぜん」均為「完全（不）」之意、後須接否定，與後句肯定的「終わった」搭配不成立；「ちょうど」是「剛好、正好」表精確，與「大致」相反。唯「ほぼ」與「だいたい」同表近乎全部的程度。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-dandan",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "gradually, little by little",
+    "sentence": "九月になって、朝の空気が「だんだん」涼しくなってきた。",
+    "english": "After September arrived, the morning air gradually turned cooler.",
+    "answers": [
+      "少しずつ"
+    ],
+    "options": [
+      "少しずつ",
+      "急に",
+      "とつぜん",
+      "いつも"
+    ],
+    "explanation": "正解「少しずつ」與「だんだん」都表示變化一點一點慢慢進行，代入句中自然且同義。「急に」是突然、變化快速，與逐漸相反；「とつぜん」是突如其來的瞬間變化，方向相反；「いつも」是總是、一直，描述頻率而非漸進變化，語意不符。故唯一正解為「少しずつ」。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-monku",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "a complaint; a grievance; words of dissatisfaction",
+    "sentence": "料理が出てくるのが遅くて、客が店員に「文句」を言った。",
+    "english": "Because the food was taking so long to arrive, the customer complained to the waiter.",
+    "answers": [
+      "不満"
+    ],
+    "options": [
+      "不満",
+      "お礼",
+      "感想",
+      "冗談"
+    ],
+    "explanation": "正解「不満」與「文句」都指對某事不滿、抱怨的內容，「不満を言う」與「文句を言う」同義且代入自然。「お礼」是道謝，語意相反；「感想」是中性的想法、感受，不含不滿之意；「冗談」是玩笑話，與抱怨無關。客人因等太久而抱怨，只有「不満」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-yatto",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "finally, at last (after effort or waiting)",
+    "sentence": "三時間も歩いて、「やっと」山の頂上に着いた。",
+    "english": "After walking for a full three hours, I finally reached the mountaintop.",
+    "answers": [
+      "ようやく"
+    ],
+    "options": [
+      "ようやく",
+      "すでに",
+      "つねに",
+      "たまに"
+    ],
+    "explanation": "正解「ようやく」與「やっと」都表示經過長時間或努力後終於達成，代入「ようやく山の頂上に着いた」自然同義。「すでに」是已經、早已，雖能接過去式「着いた」，但只陳述既成事實、不含「歷經辛苦才達成」的語感，與「歩三小時終於登頂」的努力色彩不符；「つねに」是總是、經常，描述常態頻率，與一次性登頂矛盾；「たまに」是偶爾，也是頻率副詞，與此處時間情境不符。爬了三小時終於登頂，只有「ようやく」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-hotondo",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "almost; mostly",
+    "sentence": "宿題は「ほとんど」終わって、まだ少しだけ残っている。",
+    "english": "The homework is mostly done, with just a little left to finish.",
+    "answers": [
+      "だいたい"
+    ],
+    "options": [
+      "だいたい",
+      "まったく",
+      "ちょうど",
+      "けっして"
+    ],
+    "explanation": "正解「だいたい」與「ほとんど」在此都表示「大部分、差不多全部」完成，代入「だいたい終わって、まだ少し残っている」自然同義。「まったく」後須接否定才通（且意為完全沒），與肯定句「終わって」不合；「ちょうど」是剛好、正好，不表程度多寡；「けっして」是絕（不），須與否定呼應，無法表示完成的程度。作業快做完只剩一點，只有「だいたい」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-joubu",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "sturdy; solid; durable",
+    "sentence": "このかばんは「丈夫」だから、重い本をたくさん入れても破れない。",
+    "english": "This bag is very sturdy, so even loaded with lots of heavy books it won't tear.",
+    "answers": [
+      "強い"
+    ],
+    "options": [
+      "強い",
+      "便利",
+      "高価",
+      "派手"
+    ],
+    "explanation": "正解「強い」與「丈夫」都可形容物品結實、堅固耐用，「丈夫なかばん／強いかばん」都能與「破れない」呼應，代入自然同義，且「強い」屬 N4/N3 常見詞、符合等級。「便利」是方便，描述使用上的好處而非堅固程度；「高価」是價格昂貴，與耐用無關；「派手」是花俏、華麗，描述外觀。包包裝重物也不破，強調的是結實，只有「強い」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-wazato",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "on purpose, deliberately",
+    "sentence": "弟は私を困らせようとして、「わざと」皿を落とした。",
+    "english": "To give me a hard time, my younger brother dropped the plate.",
+    "answers": [
+      "故意に"
+    ],
+    "options": [
+      "故意に",
+      "偶然",
+      "急に",
+      "きっと"
+    ],
+    "explanation": "「わざと」=有意識、刻意去做，與「故意に」完全同義，句中弟弟是「為了讓我為難」才摔，正是故意。干擾：「偶然」(碰巧、無意間) 與句意「為了讓我為難」相反，母語者不接受；「急に」只表示時間上突然，不含「有意」之意，與「困らせようとして」(企圖) 矛盾；「きっと」是表推測的副詞「一定」，無法描述已發生且帶意圖的動作，語意不成立。只有「故意に」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-sorosoro",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "about time for...; soon, before long",
+    "sentence": "もう九時だから、「そろそろ」電車が来るだろう。",
+    "english": "It's already nine o'clock, so the train should be coming soon.",
+    "answers": [
+      "まもなく"
+    ],
+    "options": [
+      "まもなく",
+      "ときどき",
+      "ずっと",
+      "もう一度"
+    ],
+    "explanation": "句中「そろそろ」表示「再過不久就要發生」，與「まもなく」(不久、即將) 同義，搭配「来るだろう」自然。干擾：「ときどき」是頻率副詞「有時」，與「もう九時だから」這種對單一即將發生事件的判斷不合；「ずっと」表示「一直、長時間」，與「快要來了」的瞬間預期相反；「もう一度」意為「再一次」，但電車尚未來過、談不上再來，語意不成立。只有「まもなく」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-ainiku",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "unfortunately, as bad luck would have it",
+    "sentence": "友だちが遊びに来たが、「あいにく」その日は仕事で出かけていた。",
+    "english": "A friend came over to hang out, but unfortunately I was out for work that day.",
+    "answers": [
+      "残念ながら"
+    ],
+    "options": [
+      "残念ながら",
+      "幸い",
+      "偶然",
+      "きっと"
+    ],
+    "explanation": "「あいにく」表示「事情不湊巧、令人遺憾地」，與「残念ながら」同義，句中朋友來了自己卻外出正是不巧。干擾：「幸い」(幸好) 是正面的「運氣好」，與「朋友來了我卻不在」這種掃興結果意思相反；「偶然」(碰巧、偶然) 只表事情湊巧發生，不含「遺憾、不合時宜」的負面評價，母語者不會用來表達這種惋惜；「きっと」是表推測的「一定」，不能描述已確定發生的事實。只有「残念ながら」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-wagamama",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "selfish, self-centered",
+    "sentence": "彼はいつも自分の意見ばかり通そうとして、本当に「わがまま」だ。",
+    "english": "He's always trying to push through only his own opinions—he's really selfish.",
+    "answers": [
+      "自分勝手"
+    ],
+    "options": [
+      "自分勝手",
+      "正直",
+      "素直",
+      "おとなしい"
+    ],
+    "explanation": "句中「わがまま」描述「只顧自己、不顧別人」的性格，與「自分勝手」(只按自己方便行事、自私) 同義，與「自分の意見ばかり通そうとして」吻合。干擾：「正直」(誠實) 是說話不騙人的正面性格，與「只顧自己」無關，不同義；「素直」(坦率、聽話) 指肯接受他人意見，與句中「只想貫徹己見」正好相反；「おとなしい」(老實、安靜) 形容個性溫順內向，與「強行通過己見」相矛盾。只有「自分勝手」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-daibu",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "considerably; (changed) a lot",
+    "sentence": "薬を飲んだので、熱は「だいぶ」下がりました。",
+    "english": "Since I took the medicine, my fever has gone down quite a bit.",
+    "answers": [
+      "かなり"
+    ],
+    "options": [
+      "かなり",
+      "まったく",
+      "ますます",
+      "わざわざ"
+    ],
+    "explanation": "「だいぶ」表示程度相當大、變化很多，與「かなり」（相當地）語意最接近，代回「熱はかなり下がりました」自然成立。「まったく」後接否定才自然（まったく下がらない），用於肯定的「下がりました」語意變成「完全下降」不通且方向相反，明確不對。「ますます」是「越來越…」表持續加強，但句中是吃藥後退燒的單次結果，語意不合。「わざわざ」是「特地」修飾刻意的動作，無法形容退燒的程度，搭配明確不對。故唯一正解為かなり。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-soudansuru",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "to consult, to discuss with someone for advice",
+    "sentence": "進路のことで、先生に「相談した」。",
+    "english": "About my future path, I consulted my teacher.",
+    "answers": [
+      "意見を聞いた"
+    ],
+    "options": [
+      "意見を聞いた",
+      "文句を言った",
+      "命令した",
+      "謝った"
+    ],
+    "explanation": "「相談する」是就煩惱或選擇找對方商量、徵求意見，與「意見を聞いた」（聽取意見）語意最接近，代回「先生に意見を聞いた」自然成立。「文句を言った」是抱怨、發牢騷，帶負面情緒，與商量求建議方向相反，明確不對。「命令した」是命令、下指示，學生對老師也不符上下關係，語意不合。「謝った」是道歉，與就出路徵詢意見毫無關係。故唯一正解為意見を聞いた。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-tochuude",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "on the way; partway there",
+    "sentence": "駅へ向かう「途中で」、友達に会った。",
+    "english": "On the way to the station, I ran into a friend.",
+    "answers": [
+      "行く間に"
+    ],
+    "options": [
+      "行く間に",
+      "着いた後で",
+      "出かける前に",
+      "帰るかわりに"
+    ],
+    "explanation": "「途中で」指還沒抵達目的地、正在前往的那段過程，與「行く間に」（去的過程中）語意最接近，代回「駅へ向かう間に友達に会った」表達同樣的「在路上」之意。「着いた後で」是抵達之後，時間點在到達車站以後，與「還在路上」相反，明確不對。「出かける前に」是出門之前，動作尚未開始，也不是中途，語意不合。「帰るかわりに」是「不回去而改做別的」，與在去程路上的情境完全不符。故唯一正解為行く間に。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-houhou",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "method; way of doing; means of solving a problem",
+    "sentence": "この問題を解く「方法」がわからず、先生に聞いた。",
+    "english": "Because I didn't know how to solve this problem, I asked the teacher.",
+    "answers": [
+      "やり方"
+    ],
+    "options": [
+      "やり方",
+      "理由",
+      "結果",
+      "場所"
+    ],
+    "explanation": "正解「やり方」與「方法」都指做某件事的手段、步驟，「解く方法」與「解くやり方」同義且代入自然。「理由」是原因，回答的是「為什麼」而非「怎麼做」，語意不符；「結果」是事情完成後的結局，方向相反；「場所」是地點，與手段無關。學生不知道「怎麼解題」，只有「やり方」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-fuan",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "worried; anxious; uneasy at heart",
+    "sentence": "試験の結果が出るまで、悪い点ではないかと私はずっと「不安」だった。",
+    "english": "Until the exam results came out, I was anxious the whole time, worried I might have done poorly.",
+    "answers": [
+      "心配"
+    ],
+    "options": [
+      "心配",
+      "安心",
+      "退屈",
+      "満足"
+    ],
+    "explanation": "正解「心配」與「不安」都表示對未確定之事感到擔憂、心裡不踏實，題幹已點明「悪い点ではないかと」（擔心考差），「ずっと心配だった」與「ずっと不安だった」同義且代入自然。「安心」是放心、心裡踏實，與不安相反；「退屈」是無聊，描述的是沒事做的心情，與擔心結果的忐忑無關；「満足」是滿意、已得到滿足，與結果未定時的不安不符。怕考差等結果的心情只有「心配」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-damaru",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "to say nothing; to stay silent; to keep one's mouth shut",
+    "sentence": "みんなに意見を聞かれても、彼はただ「黙って」いた。",
+    "english": "Even when everyone asked for his opinion, he just stayed silent.",
+    "answers": [
+      "何も言わないで"
+    ],
+    "options": [
+      "何も言わないで",
+      "大声で笑って",
+      "急いで出て",
+      "次々と質問して"
+    ],
+    "explanation": "正解「何も言わないで」與「黙って」都表示什麼都不說、保持沉默的狀態，「ただ黙っていた」與「ただ何も言わないでいた」同義且代入自然。「大声で笑って」是大聲笑出來，與沉默相反；「急いで出て」是匆忙離開，描述動作而非不出聲；「次々と質問して」是不斷發問，正好是一直在說話，與沉默相反。被問意見卻不回應，只有「何も言わないで」成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-sunao",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "frankly; without hiding one's true feelings",
+    "sentence": "あの子の前だと、好きという気持ちを「素直に」言えなくて、わざと冷たい態度を取ってしまう。",
+    "english": "In front of the person I like, I can't say how I feel honestly, and end up deliberately acting cold.",
+    "answers": [
+      "正直に"
+    ],
+    "options": [
+      "正直に",
+      "我慢して",
+      "適当に",
+      "必死に"
+    ],
+    "explanation": "「素直に」在此指不加掩飾、照著真心說出來，最接近「正直に（坦白、誠實地）」。「我慢して」是忍耐，與「說出」方向相反；「適当に」是隨便敷衍，語意不符；「必死に」是拼命地，強調程度而非坦率，皆不成立，故唯一正解為「正直に」。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-totomoni",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "changing along with something; happening in step with it",
+    "sentence": "彼女に近づきたくて練習を「重ねるとともに」、わたしの指先は少しずつ自由になっていった。",
+    "english": "Wanting to get closer to her, I kept practicing over and over, and little by little my fingertips grew freer too.",
+    "answers": [
+      "重ねるにつれて"
+    ],
+    "options": [
+      "重ねるにつれて",
+      "重ねるかわりに",
+      "重ねたきっかけに",
+      "重ねるにもかかわらず"
+    ],
+    "explanation": "「とともに」在此表「隨著前項的推移，後項也同步變化」，與「につれて」(隨著…而漸漸)語意最接近，「練習を重ねるにつれて」表隨著反覆練習而逐漸進步。「かわりに」是代替、「きっかけに」是以…為契機(一次性觸發)、「にもかかわらず」是逆接，皆與「同步漸變」不符，故僅一個正解。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-nichigainai",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "must be ~, surely ~ (strong inference)",
+    "sentence": "あんなに舞台で輝く彼女は、誰よりも努力してきた「に違いない」。",
+    "english": "Watching her shine so brightly on stage, you confidently infer that she must have worked harder than anyone.",
+    "answers": [
+      "に決まっている"
+    ],
+    "options": [
+      "に決まっている",
+      "かもしれない",
+      "わけがない",
+      "おそれがある"
+    ],
+    "explanation": "「に違いない」表說話者有把握的強烈推斷，與「に決まっている」(必定如此)語意最接近。「かもしれない」是不確定的或許、「わけがない」是斷然否定(不可能)、「おそれがある」是擔心會發生壞事，方向皆不同，僅一個成立。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-zurui",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "sly; playing dirty tricks to gain an unfair advantage",
+    "sentence": "あの子だけ先生にこっそり答えを教えてもらうなんて、本当に「ずるい」。",
+    "english": "Watching the girl who always effortlessly gets attention, a surge of resentment rises inside you.",
+    "answers": [
+      "ひきょう"
+    ],
+    "options": [
+      "ひきょう",
+      "すなお",
+      "ゆうかん",
+      "けんきょ"
+    ],
+    "explanation": "「ずるい」指用不正當手段佔便宜、不公平,與「ひきょう(卑怯)」最接近——兩者都帶有「靠不光明正大的手段佔便宜」的負面評價,日常會話中責怪別人「ずるい」也常以「卑怯だ」替換。「すなお(坦率)」「ゆうかん(勇敢)」「けんきょ(謙虛)」皆為正面性格,與責怪不公平的語感相反,代回語境母語者不會接受,故唯一正解為ひきょう。"
+  },
+  {
+    "id": "exam-synonym:n3-syn-monogatari",
+    "category": "exam-synonym",
+    "level": "N3",
+    "pattern": "類義替換",
+    "meaning": "story",
+    "sentence": "この小説は、一人の少女が成長していく「物語」だ。",
+    "english": "This novel is the story of a young girl growing up.",
+    "answers": [
+      "話"
+    ],
+    "options": [
+      "話",
+      "噂",
+      "命令",
+      "質問"
+    ],
+    "explanation": "「物語」＝有情節的故事，≒「話」。「噂」是傳聞；「命令」是命令；「質問」是提問，皆非「故事」之意。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-yatto",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "finally; at last (after difficulty)",
+    "sentence": "三十分も歩いて、「やっと」駅に着いた。",
+    "english": "After walking for thirty minutes, I finally reached the station.",
+    "answers": [
+      "ようやく"
+    ],
+    "options": [
+      "ようやく",
+      "すぐに",
+      "もうすぐ",
+      "ときどき"
+    ],
+    "explanation": "「やっと」表示經過時間或辛苦之後總算達成，≒「ようやく」。「すぐに」是「馬上」（沒有過程）；「もうすぐ」是「快要」（事情還沒發生）；「ときどき」是「有時」（頻率）。唯「ようやく」與「やっと」同表歷經辛苦後終於達成。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-tabun",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "probably; most likely",
+    "sentence": "彼は「たぶん」もう家に帰ったでしょう。",
+    "english": "He has probably already gone home.",
+    "answers": [
+      "おそらく"
+    ],
+    "options": [
+      "おそらく",
+      "ぜったいに",
+      "やっぱり",
+      "もちろん"
+    ],
+    "explanation": "「たぶん」表示把握度中等的推測「大概」，≒「おそらく」。「ぜったいに」是「絕對」（100% 肯定）；「やっぱり」是「果然」（事後印證）；「もちろん」是「當然」（理所當然、無疑問）。唯「おそらく」與「たぶん」同為不確定的推測語氣。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-yuumei",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "famous; well-known",
+    "sentence": "この町は古いお寺で「有名」です。",
+    "english": "This town is famous for its old temples.",
+    "answers": [
+      "よく知られている"
+    ],
+    "options": [
+      "よく知られている",
+      "新しくできた",
+      "とても静かな",
+      "少し珍しい"
+    ],
+    "explanation": "「有名」表示廣為人知，≒「よく知られている」。「新しくできた」是「新建成的」（描述新舊）；「とても静かな」是「很安靜的」（描述氛圍）；「少し珍しい」是「有點稀奇的」（描述稀有度）。三者都不等於「為人所知」，唯「よく知られている」與「有名」同義。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-hajimeni",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "at first; to begin with",
+    "sentence": "りょうりを作るとき、「はじめに」野菜を洗います。",
+    "english": "When cooking, first wash the vegetables.",
+    "answers": [
+      "さいしょに"
+    ],
+    "options": [
+      "さいしょに",
+      "さいごに",
+      "すぐに",
+      "たまに"
+    ],
+    "explanation": "「はじめに」表示順序上的「最先、一開始」，≒「さいしょに」。「さいごに」是「最後」（順序相反）；「すぐに」是「馬上」（強調沒有間隔的時間，不是順序的開頭）；「たまに」是「偶爾」（頻率）。唯「さいしょに」與「はじめに」同表順序的開頭。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-daitai",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "roughly; more or less",
+    "sentence": "この本は「だいたい」読みました。",
+    "english": "I've more or less finished reading this book.",
+    "answers": [
+      "ほとんど"
+    ],
+    "options": [
+      "ほとんど",
+      "何度も",
+      "さっき",
+      "ゆっくり"
+    ],
+    "explanation": "「だいたい」此處＝『大部分、差不多』，與「ほとんど（幾乎全部）」最接近。『何度も（好幾次）』是次數、『さっき（剛才）』是時間、『ゆっくり（慢慢地）』是方式，三者都能接『読みました』但與『讀了大部分』語意不同。故唯「ほとんど」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-dandan",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "gradually; little by little",
+    "sentence": "三月になって、「だんだん」暖かくなってきました。",
+    "english": "Now that it's March, the weather has gradually gotten warmer.",
+    "answers": [
+      "少しずつ"
+    ],
+    "options": [
+      "少しずつ",
+      "急に",
+      "突然",
+      "やっと"
+    ],
+    "explanation": "正解「少しずつ」表示「一點一點地、緩慢地」，與「だんだん（漸漸地推移）」最接近，代回句子描述天氣緩慢轉暖通順。陷阱：「急に」「突然」皆表「突然、一下子」，與「漸進」方向相反，雖接續成立但語意明確矛盾；「やっと」表「終於、好不容易」，強調結果終於到來，不含「逐步推移」之意，與本句強調過程的語境不合。三個干擾皆為「語意方向不對」型。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-shikaru",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "to scold, to reprimand",
+    "sentence": "うそをついたので、母に「しかられました」。",
+    "english": "Because I told a lie, I got told off by my mother.",
+    "answers": [
+      "おこられました"
+    ],
+    "options": [
+      "おこられました",
+      "ほめられました",
+      "わらわれました",
+      "たすけられました"
+    ],
+    "explanation": "正解「おこられました（被生氣／被罵）」與「しかられました（被責罵）」意思最接近，皆指因犯錯而受到責備，代回句意通順。陷阱：「ほめられました（被稱讚）」與責罵語意完全相反，「うそをついたので」的前因鎖死了不可能是稱讚；「わらわれました（被嘲笑）」「たすけられました（被幫助）」雖接續成立，但與「因說謊而受責」的語境不符，皆非「斥責」之意。三干擾屬「反義／不同動作」型。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-mousugu",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "soon, right away",
+    "sentence": "電車は「もうすぐ」来ます。",
+    "english": "The train is about to arrive.",
+    "answers": [
+      "まもなく"
+    ],
+    "options": [
+      "まもなく",
+      "ときどき",
+      "ゆっくり",
+      "やっぱり"
+    ],
+    "explanation": "「もうすぐ来ます」表示「很快就要來了」，與「まもなく（不久、即將）来ます」意思最接近，兩者都表示時間上即將發生。「ときどき」是「有時、偶爾」，表頻率，代入「ときどき来ます」變成「有時會來」，語意完全不同且不成立。「ゆっくり」是「慢慢地」，描述動作速度，與「即將」的時間語意相反，「ゆっくり来ます」指慢慢來，不對。「やっぱり」是「果然」，表語氣判斷，無法表達「快要」的時間語意，代入不自然。故唯一正解為「まもなく」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-tokidoki",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "sometimes, occasionally",
+    "sentence": "わたしは「ときどき」映画を見ます。",
+    "english": "I sometimes watch movies.",
+    "answers": [
+      "たまに"
+    ],
+    "options": [
+      "たまに",
+      "いつも",
+      "すぐに",
+      "そろそろ"
+    ],
+    "explanation": "「ときどき映画を見ます」表示「偶爾看電影」，與「たまに（偶爾）映画を見ます」意思最接近，兩者都表示低頻率。「いつも」是「總是、每次」，表高頻率，與「偶爾」語意明確相反，「いつも見ます」變成總是看，不對。「すぐに」是「立刻、馬上」，表時間先後而非頻率，「すぐに映画を見ます」指馬上看，語意不同。「そろそろ」是「差不多該…了」，表時機，代入「そろそろ映画を見ます」語意不自然且非頻率詞。故唯一正解為「たまに」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-harau",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "to pay (money)",
+    "sentence": "レストランで、わたしが みんなの 分を 「払って」おきました。",
+    "english": "At the restaurant, I paid everyone's bill for them.",
+    "answers": [
+      "出して"
+    ],
+    "options": [
+      "出して",
+      "借りて",
+      "数えて",
+      "もらって"
+    ],
+    "explanation": "「払う」是把錢交出去＝支付，與「お金を出す」（拿出/付錢）在此語境意思最接近，故正解為「出して」。「借りて」是向別人借（錢還沒付出，方向相反），不成立。「数えて」是數數目，不是付出，語意不對。「もらって」是收下／得到（錢進來），與「付出」方向相反，不成立。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-kanashii",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "sad / sorrowful",
+    "sentence": "犬が 死んで、わたしは とても 「悲しい」 気もちです。",
+    "english": "My dog died, and I feel deeply sad.",
+    "answers": [
+      "つらい"
+    ],
+    "options": [
+      "つらい",
+      "うれしい",
+      "たのしい",
+      "やさしい"
+    ],
+    "explanation": "「悲しい」是因為傷心的事而心痛，與「つらい」（難受、痛苦）在此語境意思最接近，故正解「つらい」。「うれしい」是高興（反義），狗死了卻高興，矛盾，不成立。「たのしい」是快樂、開心，與悲傷相反，語意不對。「やさしい」是溫柔／親切，是形容人的性格，不是心情，不成立。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-taisetsu",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "important / precious",
+    "sentence": "家族と すごす 時間は、私に とって 何より 「大切」です。",
+    "english": "Time spent with my family is more important to me than anything.",
+    "answers": [
+      "大事"
+    ],
+    "options": [
+      "大事",
+      "便利",
+      "簡単",
+      "自由"
+    ],
+    "explanation": "「大切」表示重要、珍貴，≒「大事」（だいじ），兩者皆可形容『家族との時間』。「便利」是『方便』（描述好不好用）；「簡単」是『簡單』（描述難易度）；「自由」是『自由』（描述不受拘束）。三者皆為な形容詞、接續通，但與『比什麼都重要』語意不同。唯「大事」與「大切」同義。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-odoroita",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "surprised / startled",
+    "sentence": "とつぜん 後ろから 名前を 呼ばれて、とても 「驚いた」。",
+    "english": "Someone behind me suddenly called my name, and I got a real fright.",
+    "answers": [
+      "びっくりした"
+    ],
+    "options": [
+      "びっくりした",
+      "がっかりした",
+      "ほっとした",
+      "わくわくした"
+    ],
+    "explanation": "「驚く」表示因意外而吃驚，「驚いた」≒「びっくりした」，本句被突然叫名字而嚇到。「がっかりした」是『失望』（事情不如預期）；「ほっとした」是『鬆了一口氣』（放心）；「わくわくした」是『興奮期待』（雀躍）。三者皆為情緒動詞、接續通，但情緒方向各不相同。唯「びっくりした」與「驚いた」同表受到驚嚇。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-zenbu",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "all / everything",
+    "sentence": "お皿に のった 料理を 「全部」 食べました。",
+    "english": "I ate up every last bit of the food on the plate.",
+    "answers": [
+      "すべて"
+    ],
+    "options": [
+      "すべて",
+      "半分",
+      "少し",
+      "一部"
+    ],
+    "explanation": "「全部」表示一個不剩的整體，≒「すべて」，本句『把菜全吃光』兩者皆通。「半分」是『一半』；「少し」是『一點點』；「一部」是『一部分』。三者皆表分量、接續通，但都只是部分而非整體，與『全吃光』矛盾。唯「すべて」與「全部」同表整體無一遺漏。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-rusu",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "not home / out",
+    "sentence": "母に電話したが、ちょうど「留守」だった。",
+    "english": "I called my mother, but she happened to be out.",
+    "answers": [
+      "いなかった"
+    ],
+    "options": [
+      "いなかった",
+      "寝ていた",
+      "怒っていた",
+      "忙しかった"
+    ],
+    "explanation": "「留守」指人外出、不在家，因此「いなかった（不在）」意思最接近，成立。「寝ていた（在睡覺）」表示人在家但睡著，與不在家矛盾，不成立。「怒っていた（在生氣）」是情緒，與是否在家無關，不成立。「忙しかった（很忙）」可能人在家卻沒空，並非不在家之意，不成立。三個干擾都明確不等於「不在家」，故唯一正解為「いなかった」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-mezurashii",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "rare / uncommon",
+    "sentence": "この町でこんな大雪が降ることは「珍しい」。",
+    "english": "Snow this heavy is rare in this town.",
+    "answers": [
+      "あまりない"
+    ],
+    "options": [
+      "あまりない",
+      "とても多い",
+      "もうすぐ来る",
+      "毎年続く"
+    ],
+    "explanation": "「珍しい」指很少發生、不常見，代入「降ることはあまりない（不太會下）」自然同義，故為正解。「とても多い（非常多）」是相反方向，不成立。「もうすぐ来る（快要來）」講的是時間將至，與稀有與否無關，不成立。「毎年続く（每年持續）」表示常態反覆出現，與罕見矛盾，不成立。三個干擾語意都與「罕見」明確不同，唯一正解為「あまりない」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-tsutomeru",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "to be employed / work at (a company)",
+    "sentence": "兄は「大きな会社に勤めている」。",
+    "english": "My older brother works at a large company.",
+    "answers": [
+      "大きな会社で働いている"
+    ],
+    "options": [
+      "大きな会社で働いている",
+      "大きな会社に住んでいる",
+      "大きな会社に通っている",
+      "大きな会社で遊んでいる"
+    ],
+    "explanation": "「会社に勤めている」指在公司上班、受雇工作，與「大きな会社で働いている（在大公司工作）」意思最接近且代入自然，成立。「大きな会社に住んでいる（住在大公司）」是住在某處，公司不是住處，語意不通；「大きな会社に通っている（往返大公司）」只表示定期前往、走動於該處，並不等於『受雇任職』，可能是去上課、洽公，語意偏移；「大きな会社で遊んでいる（在大公司玩）」與工作相反，不成立。把整片語放入選項後，唯一等義的是「大きな会社で働いている」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-heiki",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "unbothered; fine; no big deal",
+    "sentence": "足を少し切ったが、彼は「平気」だと言った。",
+    "english": "He cut his leg a little, but said he was fine.",
+    "answers": [
+      "だいじょうぶ"
+    ],
+    "options": [
+      "だいじょうぶ",
+      "ふべん",
+      "ねむい",
+      "ふしぎ"
+    ],
+    "explanation": "「平気」表示「不要緊、沒事、不在意」，與「だいじょうぶ（沒問題、不要緊）」意思最接近，故為正解。「ふべん（不方便）」是對機能的不便評價，與受傷無大礙的語境不符；「ねむい（想睡）」描述睡意，與傷口無關；「ふしぎ（不可思議）」表示奇怪、神奇，無法形容「不在意傷」的態度。三者代回句中母語者皆不會接受，故唯一正解為「だいじょうぶ」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-sorosoro",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "about time (a moment is near)",
+    "sentence": "もう九時だから、「そろそろ」電車が来ます。",
+    "english": "It's already nine o'clock, so the train should be coming soon.",
+    "answers": [
+      "もうすぐ"
+    ],
+    "options": [
+      "もうすぐ",
+      "ときどき",
+      "なるべく",
+      "せっかく"
+    ],
+    "explanation": "「そろそろ」表示「差不多到了某事將發生的時間」，與「もうすぐ（快要、就快）」在「時間將至、就快發生」這個語意上最接近，故為正解。「ときどき（有時、偶爾）」表示頻率，無法表達「快來了」的時機；「なるべく（盡量）」表程度與努力，方向不對；「せっかく（難得、特意）」帶有珍惜機會的語感，代回句中不通。三者皆明確不同義，唯一正解為「もうすぐ」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-dekirudake",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "as much as possible; as far as one can",
+    "sentence": "明日は試験だから、「できるだけ」早く寝てください。",
+    "english": "You have an exam tomorrow, so please go to bed as early as you can.",
+    "answers": [
+      "なるべく"
+    ],
+    "options": [
+      "なるべく",
+      "だんだん",
+      "やっと",
+      "ずいぶん"
+    ],
+    "explanation": "「できるだけ」表示「在能力範圍內盡量」，與「なるべく（盡量、盡可能）」幾乎同義，故為正解。「だんだん（漸漸）」表示變化的過程，與「盡量早睡」的指示不符；「やっと（終於、好不容易）」表示經過努力才達成，代回句中變成「終於早睡」語意不通；「ずいぶん（相當、非常）」表程度高，無法替換「盡量」。三者代回皆不成立，唯一正解為「なるべく」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-tsugoku",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "very; extremely",
+    "sentence": "このケーキは「すごく」おいしいです。",
+    "english": "This cake is very delicious.",
+    "answers": [
+      "とても"
+    ],
+    "options": [
+      "とても",
+      "あまり",
+      "ちっとも",
+      "わざと"
+    ],
+    "explanation": "「すごく」是口語的程度副詞，表示「非常」，與「とても（非常、很）」意思最接近，故為正解。「あまり」後接否定才表示「不太～」，配「おいしいです」肯定句不成立；「ちっとも」同樣須搭配否定（ちっとも～ない），代回肯定句不通；「わざと（故意）」表示動作的意圖，無法修飾「おいしい」。三者代回皆明確不成立，唯一正解為「とても」。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-shuppatsu",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "to depart; to set off",
+    "sentence": "バスは朝の七時に駅前を「出発する」予定です。",
+    "english": "The bus is scheduled to depart from in front of the station at seven in the morning.",
+    "answers": [
+      "出る"
+    ],
+    "options": [
+      "出る",
+      "止まる",
+      "着く",
+      "待つ"
+    ],
+    "explanation": "「出発する」指離開某地動身前往他處。正解「出る」（離開、出發）在此語境＝公車從站前離開動身，意思最接近，成立。「止まる」（停下、停止）與動身相反，公車不會在出發時間「停住」，方向錯，不成立。「着く」（抵達）是到達目的地，與出發完全相反，不成立。「待つ」（等待）是停留不動等候，與離開動身矛盾，不成立。只有「出る」可替換。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-dame",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "no good; not allowed",
+    "sentence": "ここでたばこを吸っては「だめ」ですよ。",
+    "english": "You mustn't smoke here.",
+    "answers": [
+      "いけない"
+    ],
+    "options": [
+      "いけない",
+      "いい",
+      "うれしい",
+      "ほしい"
+    ],
+    "explanation": "「だめ」在此表示「不可以、不被允許」。正解「いけない」（不行、不可以）與之同義，「吸ってはいけない」＝「吸ってはだめ」，成立。「いい」（好、可以）表示允許，意思正好相反，不成立。「うれしい」（高興）是情緒，與許可與否無關，搭配也不對，不成立。「ほしい」（想要）表示欲望，與「禁止」毫無關係，不成立。只有「いけない」可替換。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-toutou",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "finally; in the end",
+    "sentence": "三時間も待って、彼は「とうとう」来なかった。",
+    "english": "After waiting a full three hours, in the end he still didn't come.",
+    "answers": [
+      "ついに"
+    ],
+    "options": [
+      "ついに",
+      "とつぜん",
+      "ときどき",
+      "だんだん"
+    ],
+    "explanation": "「とうとう」表示經過長時間或過程後最終的結果，與「ついに」(到最後、終究)同義，套入後「ついに来なかった」(終究沒來)語意完全吻合，為唯一正解。干擾「とつぜん」是「突然」，但等了三小時不是突發狀況，語意相反不成立；「ときどき」是「有時」，與「最終結果」無關，且「ときどき来なかった」不自然；「だんだん」是「漸漸」表示程度逐步變化，無法接「来なかった」這種一次性結果，語意不通。"
+  },
+  {
+    "id": "exam-synonym:n4-syn-nedan",
+    "category": "exam-synonym",
+    "level": "N4",
+    "pattern": "類義替換",
+    "meaning": "price",
+    "sentence": "このかばんの「値段」を店員に聞いた。",
+    "english": "I asked the store clerk the price of this bag.",
+    "answers": [
+      "価格"
+    ],
+    "options": [
+      "価格",
+      "色",
+      "重さ",
+      "形"
+    ],
+    "explanation": "「値段」指商品的售價，與「価格」同義，套入「価格を聞いた」(詢問價格)完全自然，為唯一正解。干擾「色」是「顏色」、「重さ」是「重量」、「形」是「形狀」，三者都是商品的其他屬性，接續上「色/重さ/形を聞いた」雖文法成立，但都不是「値段」的意思，與被考詞語意明確不同。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-takusan",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "many; a lot",
+    "sentence": "日曜日、こうえんに 子どもが 「たくさん」 いました。",
+    "english": "On Sunday, there were lots of children in the park.",
+    "answers": [
+      "いっぱい"
+    ],
+    "options": [
+      "いっぱい",
+      "すこし",
+      "ぜんぜん",
+      "ときどき"
+    ],
+    "explanation": "「たくさん」表示數量多，本句「公園裡有很多小孩」用「いっぱい」（滿滿、很多）替換後語意相同。「すこし」是『一點點』（量少，相反）；「ぜんぜん」是『完全（不）』（用於否定）；「ときどき」是『有時』（頻率，不是數量）。表數量多唯「いっぱい」與「たくさん」同義。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-totemo",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "very",
+    "sentence": "この 本は 「とても」 おもしろいです。",
+    "english": "This book is very interesting.",
+    "answers": [
+      "たいへん"
+    ],
+    "options": [
+      "たいへん",
+      "あまり",
+      "すこし",
+      "だんだん"
+    ],
+    "explanation": "「とても」修飾形容詞、表示程度很高，本句「這本書非常有趣」用副詞「たいへん」（非常）替換後語意相同。「あまり」是『不太』（用於否定，程度低）；「すこし」是『稍微』（程度低）；「だんだん」是『漸漸』（表變化，不是程度）。表程度高唯「たいへん」與「とても」同義。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-tokidoki",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "sometimes; occasionally",
+    "sentence": "わたしは 「ときどき」 きっさてんで コーヒーを 飲みます。",
+    "english": "I sometimes drink coffee at a café.",
+    "answers": [
+      "たまに"
+    ],
+    "options": [
+      "たまに",
+      "いつも",
+      "すぐに",
+      "だんだん"
+    ],
+    "explanation": "「ときどき」表示頻率不高的「有時」，本句用「たまに」（偶爾）替換後語意相同。「いつも」是『總是』（頻率最高，相反）；「すぐに」是『馬上』（表時間快，不是頻率）；「だんだん」是『漸漸』（表變化）。表頻率中低唯「たまに」與「ときどき」同義。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-kyonen",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "last year",
+    "sentence": "わたしは 「きょねん」 日本へ 行きました。",
+    "english": "I went to Japan last year.",
+    "answers": [
+      "さくねん"
+    ],
+    "options": [
+      "さくねん",
+      "らいねん",
+      "ことし",
+      "まいとし"
+    ],
+    "explanation": "「きょねん」與「さくねん」都指『去年』，是同義詞，替換後語意完全相同。「らいねん」是『明年』（還沒到，相反方向）；「ことし」是『今年』（現在這一年）；「まいとし」是『每年』（表頻率，不是特定一年）。指前一年唯「さくねん」與「きょねん」同義。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-isogashii",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "busy",
+    "sentence": "今週はしごとで「いそがしい」です。",
+    "english": "This week is busy because of work.",
+    "answers": [
+      "することが多い"
+    ],
+    "options": [
+      "することが多い",
+      "ひまだ",
+      "おもしろい",
+      "つかれない"
+    ],
+    "explanation": "正解「することが多い」（要做的事很多）與「いそがしい」（忙碌）意思最接近，代回「今週はしごとで することが多いです」自然成立，兩者都表沒有空閒、事情多。干擾「ひまだ」是「いそがしい」的反義（空閒），明確不成立；「おもしろい」（有趣）描述趣味而非忙碌程度，語意不對；「つかれない」（不累）方向相反且與忙碌無關，皆不可接受。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-taihen",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "tough; hard; not easy",
+    "sentence": "ひとりでこのしごとをするのは「たいへん」です。",
+    "english": "Doing this work alone is tough.",
+    "answers": [
+      "とてもむずかしい"
+    ],
+    "options": [
+      "とてもむずかしい",
+      "かんたん",
+      "うれしい",
+      "しずか"
+    ],
+    "explanation": "正解「とてもむずかしい」（很難、很吃力）與「たいへん」（辛苦、不容易）意思最接近。干擾「かんたん」（簡單）是反義，明確不成立；「うれしい」（高興）是情緒，與辛苦程度無關；「しずか」（安靜）描述環境聲音，語意完全不對，皆不可接受。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-kitanai",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "dirty; not clean",
+    "sentence": "このへやはそうじをしていないので、とても「きたない」です。",
+    "english": "This room hasn't been cleaned, so it is very dirty.",
+    "answers": [
+      "よごれている"
+    ],
+    "options": [
+      "よごれている",
+      "ひろい",
+      "あたらしい",
+      "あかるい"
+    ],
+    "explanation": "正解「よごれている」（弄髒了、不乾淨）與「きたない」（髒）意思最接近。干擾「ひろい」（寬敞）講空間大小，與乾淨與否無關；「あたらしい」（新的）講新舊，且髒亂房間多半不新，方向不對；「あかるい」（明亮）講光線，皆與髒乾淨無關，不可接受。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-chikai",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "near; a short distance away",
+    "sentence": "わたしの 家は 駅から 「近い」です。",
+    "english": "My house is close to the station.",
+    "answers": [
+      "遠くない"
+    ],
+    "options": [
+      "遠くない",
+      "遠い",
+      "古い",
+      "広い"
+    ],
+    "explanation": "「近い」表示距離短，與「遠くない」（不遠）意思最接近，故為正解。「遠い」是「近い」的反義詞，距離長，明確相反。「古い」指時間久遠、陳舊，與距離無關。「広い」指空間寬闊，與距離遠近無關。三個干擾在此語境都不成立，只有「遠くない」說得通。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-sugu",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "immediately, right away",
+    "sentence": "電話が なったので、「すぐに」出ました。",
+    "english": "The phone rang, so I answered it right away.",
+    "answers": [
+      "ただちに"
+    ],
+    "options": [
+      "ただちに",
+      "あとで",
+      "ゆっくり",
+      "もう一度"
+    ],
+    "explanation": "「すぐに」表示動作毫不拖延地立刻發生，與「ただちに」（立刻、馬上）意思最接近且代入自然，故為正解。「あとで」是「之後、稍後」，時間上明確相反，不是立刻。「ゆっくり」是「慢慢地」，速度相反，與立刻矛盾。「もう一度」是「再一次」，表示次數重複，與時間的快慢無關。只有「ただちに」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-shinsetsu",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "kind, considerate toward others",
+    "sentence": "あの 店の 人は とても 「親切」です。",
+    "english": "The people at that shop are very kind.",
+    "answers": [
+      "やさしい"
+    ],
+    "options": [
+      "やさしい",
+      "こわい",
+      "ねむい",
+      "つよい"
+    ],
+    "explanation": "「親切」表示待人體貼和善，與「やさしい」（溫柔、和善）意思最接近，故為正解。「こわい」是「可怕的」，態度令人害怕，與和善明確相反。「ねむい」是「想睡的」，描述生理狀態，與待人態度無關。「つよい」是「強壯、強的」，描述力量或強度，不是待人的和善。只有「やさしい」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-benri",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "convenient",
+    "sentence": "この駅は店も多くて、とても「便利」です。",
+    "english": "This station has lots of shops too, so it's very convenient.",
+    "answers": [
+      "使いやすい"
+    ],
+    "options": [
+      "使いやすい",
+      "つまらない",
+      "きびしい",
+      "さびしい"
+    ],
+    "explanation": "「便利」指方便、好用，與「使いやすい（好用、用起來方便）」意思最接近，皆形容對生活有幫助、用起來順手。干擾項：「つまらない」是無聊，與方便無關且方向不同；「きびしい」是嚴格／嚴峻，用在規定或態度上，不能形容車站的方便；「さびしい」是寂寞、冷清，與「店も多くて」矛盾，方向完全相反。只有「使いやすい」能在此句成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-yumei",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "famous; well-known",
+    "sentence": "この町のラーメンは全国で「有名」です。",
+    "english": "This town's ramen is famous all across the country.",
+    "answers": [
+      "よく知られている"
+    ],
+    "options": [
+      "よく知られている",
+      "ねむそうだ",
+      "つかれている",
+      "こわれている"
+    ],
+    "explanation": "「有名」指出名、廣為人知，與「よく知られている（廣為人知）」意思最接近。干擾項：「ねむそうだ」是看起來想睡，與是否出名無關；「つかれている」是疲累，不能形容拉麵的知名度；「こわれている」是壞掉、故障，用在物品損壞上，與「全国で」這個範圍語境衝突。只有「よく知られている」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-tabun",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "probably; maybe",
+    "sentence": "空が暗いから、「たぶん」雨が降るでしょう。",
+    "english": "Because the sky is dark, it will probably rain.",
+    "answers": [
+      "おそらく"
+    ],
+    "options": [
+      "おそらく",
+      "ぜんぜん",
+      "やっと",
+      "もう"
+    ],
+    "explanation": "「たぶん」表示推測、大概，與「おそらく（恐怕、大概）」意思最接近，兩者都用於不確定的預測並常配「でしょう」。干擾項：「ぜんぜん」後接否定，意為完全（不），與肯定推測句不合；「やっと」是好不容易、終於，強調等待後實現，與這裡的天氣推測語意不符；「もう」是已經，指動作完成，與「降るでしょう」這個未發生的推測矛盾。只有「おそらく」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-isogu",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "to hurry; to rush",
+    "sentence": "電車の時間まであと五分だから、「急ぎ」ましょう。",
+    "english": "There are only five minutes until the train, so let's hurry.",
+    "answers": [
+      "いそいで行きましょう"
+    ],
+    "options": [
+      "いそいで行きましょう",
+      "止まりましょう",
+      "休みましょう",
+      "並びましょう"
+    ],
+    "explanation": "「急ぐ」指趕緊、加快動作，「急ぎましょう」與「いそいで行きましょう（趕快走吧）」意思最接近，都是催促對方加快腳步前往。干擾項：「止まりましょう」是停下來，與趕時間方向相反；「休みましょう」是休息吧，剩五分鐘還休息語意矛盾；「並びましょう」是排隊吧，與催促加速無關。只有「いそいで行きましょう」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-amari",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "(with a negative) not very; not particularly",
+    "sentence": "この料理は「あまり」おいしくないです。",
+    "english": "This dish isn't very tasty.",
+    "answers": [
+      "そんなに"
+    ],
+    "options": [
+      "そんなに",
+      "とても",
+      "ぜんぶ",
+      "もっと"
+    ],
+    "explanation": "「あまり〜ない」表示程度不高，與「そんなに〜ない」同義，都是「不太、不怎麼」，代回「そんなにおいしくない」自然成立。「とても」是「非常」，語意相反（程度高），不對。「ぜんぶ」是「全部」，與程度無關，搭配「ない」語意不成立。「もっと」是「更加」，方向相反且語意不通。只有「そんなに」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-joubu",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "sturdy; durable; strong (of things)",
+    "sentence": "このかばんは「じょうぶ」ですね。",
+    "english": "This bag is very sturdy.",
+    "answers": [
+      "こわれにくい"
+    ],
+    "options": [
+      "こわれにくい",
+      "こわれやすい",
+      "かるい",
+      "ふるい"
+    ],
+    "explanation": "「じょうぶ」指東西結實耐用、不容易壞，與「こわれにくい」（不易損壞）語意最接近，代回「このかばんはこわれにくいですね」自然成立。「こわれやすい」是「容易壞」，語意完全相反，不對。「かるい」是「輕」，講的是重量不是堅固度，語意不同。「ふるい」是「舊」，與耐用無關。只有「こわれにくい」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-mainichi",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "always; every time",
+    "sentence": "わたしは「いつも」六時におきます。",
+    "english": "I always get up at six o'clock.",
+    "answers": [
+      "まいにち"
+    ],
+    "options": [
+      "まいにち",
+      "ときどき",
+      "たまに",
+      "もう"
+    ],
+    "explanation": "「いつも」表示「總是、每次都這樣」，與「まいにち」（每天）在「天天都固定如此」的語意上最接近，代回「わたしはまいにち六時におきます」自然成立。「ときどき」是「偶爾」，頻率明顯較低且非總是，語意不同。「たまに」是「偶爾、難得」，頻率低、與每次相反，不成立。「もう」是「已經」，講的不是頻率，語意不通。只有「まいにち」與「いつも」同義。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-dandan",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "gradually, little by little",
+    "sentence": "三月になって、「だんだん」あたたかくなりました。",
+    "english": "After March arrived, it gradually got warmer.",
+    "answers": [
+      "少しずつ"
+    ],
+    "options": [
+      "少しずつ",
+      "急に",
+      "もうすぐ",
+      "ときどき"
+    ],
+    "explanation": "正解「少しずつ」＝一點一點地，與「だんだん」(漸漸地、隨時間逐步變化) 同義，代回句子「少しずつあたたかくなりました」自然成立。干擾「急に」＝突然，與「逐步」相反，方向相左不成立。「もうすぐ」＝再過不久(指未來尚未發生)，但句尾已是「なりました」過去完成，語意不合。「ときどき」＝有時(表頻率非表程度漸進)，無法描述持續變暖的過程，母語者不會接受。只有「少しずつ」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-taitei",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "usually, almost always",
+    "sentence": "わたしは日曜日、「たいてい」家にいます。",
+    "english": "I'm usually at home on Sundays.",
+    "answers": [
+      "ほとんどいつも"
+    ],
+    "options": [
+      "ほとんどいつも",
+      "たまに",
+      "ぜんぜん",
+      "これから"
+    ],
+    "explanation": "正解「ほとんどいつも」＝幾乎總是，與「たいてい」(大多數情況、大抵) 同義，代回「ほとんどいつも家にいます」自然成立。干擾「たまに」＝偶爾(頻率低)，與「大抵=高頻」相反不成立。「ぜんぜん」＝完全(不)，後面須接否定，與肯定句「います」搭配錯誤且語意相反。「これから」＝從現在起(指未來)，無法表達習慣性高頻率，母語者不會接受。只有「ほとんどいつも」成立。"
+  },
+  {
+    "id": "exam-synonym:n5-syn-zenbu",
+    "category": "exam-synonym",
+    "level": "N5",
+    "pattern": "類義替換",
+    "meaning": "all, everything",
+    "sentence": "お皿のりょうりを「ぜんぶ」食べました。",
+    "english": "I ate all the food on the plate.",
+    "answers": [
+      "のこらず"
+    ],
+    "options": [
+      "のこらず",
+      "はんぶん",
+      "すこし",
+      "べつべつに"
+    ],
+    "explanation": "正解「のこらず」＝一點不剩、全部，與「ぜんぶ」(全部) 同義，代回「りょうりをのこらず食べました」自然成立。干擾「はんぶん」＝一半，數量明確不同。「すこし」＝一點點，與「全部」量相反。「べつべつに」＝分開地(指方式而非數量，例如各付各的)，無法表示份量全部，母語者不會接受。只有「のこらず」成立。"
+  }
+]

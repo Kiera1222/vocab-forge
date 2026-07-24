@@ -1,0 +1,1807 @@
+[
+  {
+    "id": "starter:starter-ohayou:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "good morning",
+    "sentence": "おはよう → ___",
+    "english": "What is the meaning of 「おはよう」?",
+    "answers": [
+      "早安"
+    ],
+    "options": [
+      "晚安（睡前）",
+      "再見",
+      "早安",
+      "吃飽了、多謝款待（飯後）"
+    ],
+    "explanation": "「おはよう」（おはよう）的意思是「早安」。"
+  },
+  {
+    "id": "starter:starter-konnichiwa:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "hello (daytime)",
+    "sentence": "こんにちは → ___",
+    "english": "What is the meaning of 「こんにちは」?",
+    "answers": [
+      "你好（白天）"
+    ],
+    "options": [
+      "開動了（飯前）",
+      "你好（白天）",
+      "對不起（認錯）",
+      "初次見面"
+    ],
+    "explanation": "「こんにちは」（こんにちは）的意思是「你好（白天）」。"
+  },
+  {
+    "id": "starter:starter-konbanwa:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "good evening",
+    "sentence": "こんばんは → ___",
+    "english": "What is the meaning of 「こんばんは」?",
+    "answers": [
+      "你好（晚上）"
+    ],
+    "options": [
+      "不、不是",
+      "晚安（睡前）",
+      "你好（晚上）",
+      "不好意思（呼喚／輕道歉）"
+    ],
+    "explanation": "「こんばんは」（こんばんは）的意思是「你好（晚上）」。"
+  },
+  {
+    "id": "starter:starter-arigatou:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "thank you",
+    "sentence": "ありがとう → ___",
+    "english": "What is the meaning of 「ありがとう」?",
+    "answers": [
+      "謝謝"
+    ],
+    "options": [
+      "初次見面",
+      "謝謝",
+      "你好（白天）",
+      "不好意思（呼喚／輕道歉）"
+    ],
+    "explanation": "「ありがとう」（ありがとう）的意思是「謝謝」。"
+  },
+  {
+    "id": "starter:starter-sumimasen:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "excuse me (to get attention); sorry",
+    "sentence": "すみません → ___",
+    "english": "What is the meaning of 「すみません」?",
+    "answers": [
+      "不好意思（呼喚／輕道歉）"
+    ],
+    "options": [
+      "是、對",
+      "不、不是",
+      "你好（晚上）",
+      "不好意思（呼喚／輕道歉）"
+    ],
+    "explanation": "「すみません」（すみません）的意思是「不好意思（呼喚／輕道歉）」。"
+  },
+  {
+    "id": "starter:starter-gomennasai:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "I'm sorry (admitting fault)",
+    "sentence": "ごめんなさい → ___",
+    "english": "What is the meaning of 「ごめんなさい」?",
+    "answers": [
+      "對不起（認錯）"
+    ],
+    "options": [
+      "吃飽了、多謝款待（飯後）",
+      "對不起（認錯）",
+      "拜託了、麻煩你",
+      "不、不是"
+    ],
+    "explanation": "「ごめんなさい」（ごめんなさい）的意思是「對不起（認錯）」。"
+  },
+  {
+    "id": "starter:starter-sayounara:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "goodbye",
+    "sentence": "さようなら → ___",
+    "english": "What is the meaning of 「さようなら」?",
+    "answers": [
+      "再見"
+    ],
+    "options": [
+      "早安",
+      "再見",
+      "你好（白天）",
+      "晚安（睡前）"
+    ],
+    "explanation": "「さようなら」（さようなら）的意思是「再見」。"
+  },
+  {
+    "id": "starter:starter-oyasuminasai:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "good night",
+    "sentence": "おやすみなさい → ___",
+    "english": "What is the meaning of 「おやすみなさい」?",
+    "answers": [
+      "晚安（睡前）"
+    ],
+    "options": [
+      "拜託了、麻煩你",
+      "晚安（睡前）",
+      "不、不是",
+      "你好（白天）"
+    ],
+    "explanation": "「おやすみなさい」（おやすみなさい）的意思是「晚安（睡前）」。"
+  },
+  {
+    "id": "starter:starter-itadakimasu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "said before eating",
+    "sentence": "いただきます → ___",
+    "english": "What is the meaning of 「いただきます」?",
+    "answers": [
+      "開動了（飯前）"
+    ],
+    "options": [
+      "對不起（認錯）",
+      "開動了（飯前）",
+      "謝謝",
+      "不好意思（呼喚／輕道歉）"
+    ],
+    "explanation": "「いただきます」（いただきます）的意思是「開動了（飯前）」。"
+  },
+  {
+    "id": "starter:starter-gochisousama:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "said after eating",
+    "sentence": "ごちそうさま → ___",
+    "english": "What is the meaning of 「ごちそうさま」?",
+    "answers": [
+      "吃飽了、多謝款待（飯後）"
+    ],
+    "options": [
+      "不、不是",
+      "早安",
+      "你好（晚上）",
+      "吃飽了、多謝款待（飯後）"
+    ],
+    "explanation": "「ごちそうさま」（ごちそうさま）的意思是「吃飽了、多謝款待（飯後）」。"
+  },
+  {
+    "id": "starter:starter-hajimemashite:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "nice to meet you",
+    "sentence": "はじめまして → ___",
+    "english": "What is the meaning of 「はじめまして」?",
+    "answers": [
+      "初次見面"
+    ],
+    "options": [
+      "開動了（飯前）",
+      "初次見面",
+      "再見",
+      "拜託了、麻煩你"
+    ],
+    "explanation": "「はじめまして」（はじめまして）的意思是「初次見面」。"
+  },
+  {
+    "id": "starter:starter-onegaishimasu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "please (requesting)",
+    "sentence": "おねがいします → ___",
+    "english": "What is the meaning of 「おねがいします」?",
+    "answers": [
+      "拜託了、麻煩你"
+    ],
+    "options": [
+      "拜託了、麻煩你",
+      "開動了（飯前）",
+      "對不起（認錯）",
+      "早安"
+    ],
+    "explanation": "「おねがいします」（おねがいします）的意思是「拜託了、麻煩你」。"
+  },
+  {
+    "id": "starter:starter-hai:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "yes",
+    "sentence": "はい → ___",
+    "english": "What is the meaning of 「はい」?",
+    "answers": [
+      "是、對"
+    ],
+    "options": [
+      "再見",
+      "是、對",
+      "你好（白天）",
+      "吃飽了、多謝款待（飯後）"
+    ],
+    "explanation": "「はい」（はい）的意思是「是、對」。"
+  },
+  {
+    "id": "starter:starter-iie:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "no",
+    "sentence": "いいえ → ___",
+    "english": "What is the meaning of 「いいえ」?",
+    "answers": [
+      "不、不是"
+    ],
+    "options": [
+      "不、不是",
+      "你好（晚上）",
+      "拜託了、麻煩你",
+      "初次見面"
+    ],
+    "explanation": "「いいえ」（いいえ）的意思是「不、不是」。"
+  },
+  {
+    "id": "starter:starter-ichi:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "one",
+    "sentence": "いち → ___",
+    "english": "What is the meaning of 「いち」?",
+    "answers": [
+      "一"
+    ],
+    "options": [
+      "女人",
+      "百",
+      "一",
+      "狗"
+    ],
+    "explanation": "「いち」（いち）的意思是「一」。"
+  },
+  {
+    "id": "starter:starter-ni:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "two",
+    "sentence": "に → ___",
+    "english": "What is the meaning of 「に」?",
+    "answers": [
+      "二"
+    ],
+    "options": [
+      "錢",
+      "哪裡",
+      "每天",
+      "二"
+    ],
+    "explanation": "「に」（に）的意思是「二」。"
+  },
+  {
+    "id": "starter:starter-san:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "three",
+    "sentence": "さん → ___",
+    "english": "What is the meaning of 「さん」?",
+    "answers": [
+      "三"
+    ],
+    "options": [
+      "一",
+      "三",
+      "十",
+      "昨天"
+    ],
+    "explanation": "「さん」（さん）的意思是「三」。"
+  },
+  {
+    "id": "starter:starter-yon:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "four",
+    "sentence": "よん → ___",
+    "english": "What is the meaning of 「よん」?",
+    "answers": [
+      "四"
+    ],
+    "options": [
+      "四",
+      "時間",
+      "每天",
+      "中午"
+    ],
+    "explanation": "「よん」（よん）的意思是「四」。"
+  },
+  {
+    "id": "starter:starter-go:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "five",
+    "sentence": "ご → ___",
+    "english": "What is the meaning of 「ご」?",
+    "answers": [
+      "五"
+    ],
+    "options": [
+      "五",
+      "名字",
+      "明天",
+      "七"
+    ],
+    "explanation": "「ご」（ご）的意思是「五」。"
+  },
+  {
+    "id": "starter:starter-roku:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "six",
+    "sentence": "ろく → ___",
+    "english": "What is the meaning of 「ろく」?",
+    "answers": [
+      "六"
+    ],
+    "options": [
+      "房子",
+      "六",
+      "手機",
+      "女人"
+    ],
+    "explanation": "「ろく」（ろく）的意思是「六」。"
+  },
+  {
+    "id": "starter:starter-nana:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "seven",
+    "sentence": "なな → ___",
+    "english": "What is the meaning of 「なな」?",
+    "answers": [
+      "七"
+    ],
+    "options": [
+      "七",
+      "晚上",
+      "一",
+      "手機"
+    ],
+    "explanation": "「なな」（なな）的意思是「七」。"
+  },
+  {
+    "id": "starter:starter-hachi:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "eight",
+    "sentence": "はち → ___",
+    "english": "What is the meaning of 「はち」?",
+    "answers": [
+      "八"
+    ],
+    "options": [
+      "三",
+      "狗",
+      "八",
+      "十"
+    ],
+    "explanation": "「はち」（はち）的意思是「八」。"
+  },
+  {
+    "id": "starter:starter-kyuu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "nine",
+    "sentence": "きゅう → ___",
+    "english": "What is the meaning of 「きゅう」?",
+    "answers": [
+      "九"
+    ],
+    "options": [
+      "現在",
+      "小孩",
+      "九",
+      "二"
+    ],
+    "explanation": "「きゅう」（きゅう）的意思是「九」。"
+  },
+  {
+    "id": "starter:starter-juu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "ten",
+    "sentence": "じゅう → ___",
+    "english": "What is the meaning of 「じゅう」?",
+    "answers": [
+      "十"
+    ],
+    "options": [
+      "女人",
+      "現在",
+      "十",
+      "時間"
+    ],
+    "explanation": "「じゅう」（じゅう）的意思是「十」。"
+  },
+  {
+    "id": "starter:starter-hyaku:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "hundred",
+    "sentence": "ひゃく → ___",
+    "english": "What is the meaning of 「ひゃく」?",
+    "answers": [
+      "百"
+    ],
+    "options": [
+      "朋友",
+      "二",
+      "早上",
+      "百"
+    ],
+    "explanation": "「ひゃく」（ひゃく）的意思是「百」。"
+  },
+  {
+    "id": "starter:starter-kyou:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "today",
+    "sentence": "きょう → ___",
+    "english": "What is the meaning of 「きょう」?",
+    "answers": [
+      "今天"
+    ],
+    "options": [
+      "什麼",
+      "哪個",
+      "九",
+      "今天"
+    ],
+    "explanation": "「きょう」（きょう）的意思是「今天」。"
+  },
+  {
+    "id": "starter:starter-ashita:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "tomorrow",
+    "sentence": "あした → ___",
+    "english": "What is the meaning of 「あした」?",
+    "answers": [
+      "明天"
+    ],
+    "options": [
+      "明天",
+      "早上",
+      "十",
+      "水"
+    ],
+    "explanation": "「あした」（あした）的意思是「明天」。"
+  },
+  {
+    "id": "starter:starter-kinou:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "yesterday",
+    "sentence": "きのう → ___",
+    "english": "What is the meaning of 「きのう」?",
+    "answers": [
+      "昨天"
+    ],
+    "options": [
+      "昨天",
+      "狗",
+      "這裡",
+      "十"
+    ],
+    "explanation": "「きのう」（きのう）的意思是「昨天」。"
+  },
+  {
+    "id": "starter:starter-ima:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "now",
+    "sentence": "いま → ___",
+    "english": "What is the meaning of 「いま」?",
+    "answers": [
+      "現在"
+    ],
+    "options": [
+      "早上",
+      "現在",
+      "小孩",
+      "五"
+    ],
+    "explanation": "「いま」（いま）的意思是「現在」。"
+  },
+  {
+    "id": "starter:starter-asa:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "morning",
+    "sentence": "あさ → ___",
+    "english": "What is the meaning of 「あさ」?",
+    "answers": [
+      "早上"
+    ],
+    "options": [
+      "早上",
+      "汽車",
+      "朋友",
+      "手機"
+    ],
+    "explanation": "「あさ」（あさ）的意思是「早上」。"
+  },
+  {
+    "id": "starter:starter-hiru:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "noon",
+    "sentence": "ひる → ___",
+    "english": "What is the meaning of 「ひる」?",
+    "answers": [
+      "中午"
+    ],
+    "options": [
+      "十",
+      "六",
+      "中午",
+      "這裡"
+    ],
+    "explanation": "「ひる」（ひる）的意思是「中午」。"
+  },
+  {
+    "id": "starter:starter-yoru:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "night",
+    "sentence": "よる → ___",
+    "english": "What is the meaning of 「よる」?",
+    "answers": [
+      "晚上"
+    ],
+    "options": [
+      "百",
+      "晚上",
+      "這裡",
+      "七"
+    ],
+    "explanation": "「よる」（よる）的意思是「晚上」。"
+  },
+  {
+    "id": "starter:starter-mainichi:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "every day",
+    "sentence": "まいにち → ___",
+    "english": "What is the meaning of 「まいにち」?",
+    "answers": [
+      "每天"
+    ],
+    "options": [
+      "每天",
+      "電車",
+      "晚上",
+      "水"
+    ],
+    "explanation": "「まいにち」（まいにち）的意思是「每天」。"
+  },
+  {
+    "id": "starter:starter-jikan:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "time",
+    "sentence": "じかん → ___",
+    "english": "What is the meaning of 「じかん」?",
+    "answers": [
+      "時間"
+    ],
+    "options": [
+      "狗",
+      "誰",
+      "時間",
+      "十"
+    ],
+    "explanation": "「じかん」（じかん）的意思是「時間」。"
+  },
+  {
+    "id": "starter:starter-tokei:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "clock; watch",
+    "sentence": "とけい → ___",
+    "english": "What is the meaning of 「とけい」?",
+    "answers": [
+      "時鐘、手錶"
+    ],
+    "options": [
+      "學校",
+      "時鐘、手錶",
+      "男人",
+      "早上"
+    ],
+    "explanation": "「とけい」（とけい）的意思是「時鐘、手錶」。"
+  },
+  {
+    "id": "starter:starter-watashi:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "I; me",
+    "sentence": "わたし → ___",
+    "english": "What is the meaning of 「わたし」?",
+    "answers": [
+      "我"
+    ],
+    "options": [
+      "電車",
+      "老師",
+      "我",
+      "汽車"
+    ],
+    "explanation": "「わたし」（わたし）的意思是「我」。"
+  },
+  {
+    "id": "starter:starter-anata:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "you",
+    "sentence": "あなた → ___",
+    "english": "What is the meaning of 「あなた」?",
+    "answers": [
+      "你"
+    ],
+    "options": [
+      "四",
+      "女人",
+      "男人",
+      "你"
+    ],
+    "explanation": "「あなた」（あなた）的意思是「你」。"
+  },
+  {
+    "id": "starter:starter-sensei:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "teacher",
+    "sentence": "せんせい → ___",
+    "english": "What is the meaning of 「せんせい」?",
+    "answers": [
+      "老師"
+    ],
+    "options": [
+      "中午",
+      "老師",
+      "三",
+      "誰"
+    ],
+    "explanation": "「せんせい」（せんせい）的意思是「老師」。"
+  },
+  {
+    "id": "starter:starter-tomodachi:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "friend",
+    "sentence": "ともだち → ___",
+    "english": "What is the meaning of 「ともだち」?",
+    "answers": [
+      "朋友"
+    ],
+    "options": [
+      "汽車",
+      "朋友",
+      "三",
+      "七"
+    ],
+    "explanation": "「ともだち」（ともだち）的意思是「朋友」。"
+  },
+  {
+    "id": "starter:starter-kazoku:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "family",
+    "sentence": "かぞく → ___",
+    "english": "What is the meaning of 「かぞく」?",
+    "answers": [
+      "家人"
+    ],
+    "options": [
+      "誰",
+      "男人",
+      "媽媽",
+      "家人"
+    ],
+    "explanation": "「かぞく」（かぞく）的意思是「家人」。"
+  },
+  {
+    "id": "starter:starter-okaasan:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "mother",
+    "sentence": "おかあさん → ___",
+    "english": "What is the meaning of 「おかあさん」?",
+    "answers": [
+      "媽媽"
+    ],
+    "options": [
+      "你",
+      "媽媽",
+      "每天",
+      "時間"
+    ],
+    "explanation": "「おかあさん」（おかあさん）的意思是「媽媽」。"
+  },
+  {
+    "id": "starter:starter-otousan:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "father",
+    "sentence": "おとうさん → ___",
+    "english": "What is the meaning of 「おとうさん」?",
+    "answers": [
+      "爸爸"
+    ],
+    "options": [
+      "爸爸",
+      "錢",
+      "明天",
+      "我"
+    ],
+    "explanation": "「おとうさん」（おとうさん）的意思是「爸爸」。"
+  },
+  {
+    "id": "starter:starter-kodomo:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "child",
+    "sentence": "こども → ___",
+    "english": "What is the meaning of 「こども」?",
+    "answers": [
+      "小孩"
+    ],
+    "options": [
+      "小孩",
+      "這裡",
+      "人",
+      "早上"
+    ],
+    "explanation": "「こども」（こども）的意思是「小孩」。"
+  },
+  {
+    "id": "starter:starter-otoko:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "man",
+    "sentence": "おとこ → ___",
+    "english": "What is the meaning of 「おとこ」?",
+    "answers": [
+      "男人"
+    ],
+    "options": [
+      "男人",
+      "女人",
+      "朋友",
+      "學校"
+    ],
+    "explanation": "「おとこ」（おとこ）的意思是「男人」。"
+  },
+  {
+    "id": "starter:starter-onna:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "woman",
+    "sentence": "おんな → ___",
+    "english": "What is the meaning of 「おんな」?",
+    "answers": [
+      "女人"
+    ],
+    "options": [
+      "女人",
+      "電車",
+      "朋友",
+      "誰"
+    ],
+    "explanation": "「おんな」（おんな）的意思是「女人」。"
+  },
+  {
+    "id": "starter:starter-hito:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "person",
+    "sentence": "ひと → ___",
+    "english": "What is the meaning of 「ひと」?",
+    "answers": [
+      "人"
+    ],
+    "options": [
+      "我",
+      "早上",
+      "學校",
+      "人"
+    ],
+    "explanation": "「ひと」（ひと）的意思是「人」。"
+  },
+  {
+    "id": "starter:starter-namae:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "name",
+    "sentence": "なまえ → ___",
+    "english": "What is the meaning of 「なまえ」?",
+    "answers": [
+      "名字"
+    ],
+    "options": [
+      "早上",
+      "名字",
+      "我",
+      "男人"
+    ],
+    "explanation": "「なまえ」（なまえ）的意思是「名字」。"
+  },
+  {
+    "id": "starter:starter-mizu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "water",
+    "sentence": "みず → ___",
+    "english": "What is the meaning of 「みず」?",
+    "answers": [
+      "水"
+    ],
+    "options": [
+      "三",
+      "水",
+      "電車",
+      "書"
+    ],
+    "explanation": "「みず」（みず）的意思是「水」。"
+  },
+  {
+    "id": "starter:starter-gohan:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "rice; meal",
+    "sentence": "ごはん → ___",
+    "english": "What is the meaning of 「ごはん」?",
+    "answers": [
+      "飯、餐"
+    ],
+    "options": [
+      "學校",
+      "家人",
+      "手機",
+      "飯、餐"
+    ],
+    "explanation": "「ごはん」（ごはん）的意思是「飯、餐」。"
+  },
+  {
+    "id": "starter:starter-ie:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "house",
+    "sentence": "いえ → ___",
+    "english": "What is the meaning of 「いえ」?",
+    "answers": [
+      "房子"
+    ],
+    "options": [
+      "明天",
+      "房子",
+      "貓",
+      "什麼"
+    ],
+    "explanation": "「いえ」（いえ）的意思是「房子」。"
+  },
+  {
+    "id": "starter:starter-gakkou:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "school",
+    "sentence": "がっこう → ___",
+    "english": "What is the meaning of 「がっこう」?",
+    "answers": [
+      "學校"
+    ],
+    "options": [
+      "學校",
+      "小孩",
+      "房子",
+      "朋友"
+    ],
+    "explanation": "「がっこう」（がっこう）的意思是「學校」。"
+  },
+  {
+    "id": "starter:starter-hon:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "book",
+    "sentence": "ほん → ___",
+    "english": "What is the meaning of 「ほん」?",
+    "answers": [
+      "書"
+    ],
+    "options": [
+      "一",
+      "時間",
+      "書",
+      "十"
+    ],
+    "explanation": "「ほん」（ほん）的意思是「書」。"
+  },
+  {
+    "id": "starter:starter-kuruma:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "car",
+    "sentence": "くるま → ___",
+    "english": "What is the meaning of 「くるま」?",
+    "answers": [
+      "汽車"
+    ],
+    "options": [
+      "三",
+      "飯、餐",
+      "汽車",
+      "什麼"
+    ],
+    "explanation": "「くるま」（くるま）的意思是「汽車」。"
+  },
+  {
+    "id": "starter:starter-densha:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "train",
+    "sentence": "でんしゃ → ___",
+    "english": "What is the meaning of 「でんしゃ」?",
+    "answers": [
+      "電車"
+    ],
+    "options": [
+      "中午",
+      "電車",
+      "二",
+      "貓"
+    ],
+    "explanation": "「でんしゃ」（でんしゃ）的意思是「電車」。"
+  },
+  {
+    "id": "starter:starter-inu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "dog",
+    "sentence": "いぬ → ___",
+    "english": "What is the meaning of 「いぬ」?",
+    "answers": [
+      "狗"
+    ],
+    "options": [
+      "爸爸",
+      "你",
+      "六",
+      "狗"
+    ],
+    "explanation": "「いぬ」（いぬ）的意思是「狗」。"
+  },
+  {
+    "id": "starter:starter-neko:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "cat",
+    "sentence": "ねこ → ___",
+    "english": "What is the meaning of 「ねこ」?",
+    "answers": [
+      "貓"
+    ],
+    "options": [
+      "朋友",
+      "貓",
+      "四",
+      "誰"
+    ],
+    "explanation": "「ねこ」（ねこ）的意思是「貓」。"
+  },
+  {
+    "id": "starter:starter-kaban:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "bag",
+    "sentence": "かばん → ___",
+    "english": "What is the meaning of 「かばん」?",
+    "answers": [
+      "包包"
+    ],
+    "options": [
+      "男人",
+      "女人",
+      "學校",
+      "包包"
+    ],
+    "explanation": "「かばん」（かばん）的意思是「包包」。"
+  },
+  {
+    "id": "starter:starter-keitai:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "mobile phone",
+    "sentence": "けいたい → ___",
+    "english": "What is the meaning of 「けいたい」?",
+    "answers": [
+      "手機"
+    ],
+    "options": [
+      "名字",
+      "手機",
+      "晚上",
+      "爸爸"
+    ],
+    "explanation": "「けいたい」（けいたい）的意思是「手機」。"
+  },
+  {
+    "id": "starter:starter-okane:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "money",
+    "sentence": "おかね → ___",
+    "english": "What is the meaning of 「おかね」?",
+    "answers": [
+      "錢"
+    ],
+    "options": [
+      "包包",
+      "錢",
+      "五",
+      "三"
+    ],
+    "explanation": "「おかね」（おかね）的意思是「錢」。"
+  },
+  {
+    "id": "starter:starter-taberu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to eat",
+    "sentence": "たべる → ___",
+    "english": "What is the meaning of 「たべる」?",
+    "answers": [
+      "吃"
+    ],
+    "options": [
+      "起床",
+      "買",
+      "去",
+      "吃"
+    ],
+    "explanation": "「たべる」（たべる）的意思是「吃」。"
+  },
+  {
+    "id": "starter:starter-nomu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to drink",
+    "sentence": "のむ → ___",
+    "english": "What is the meaning of 「のむ」?",
+    "answers": [
+      "喝"
+    ],
+    "options": [
+      "喝",
+      "睡覺",
+      "買",
+      "來"
+    ],
+    "explanation": "「のむ」（のむ）的意思是「喝」。"
+  },
+  {
+    "id": "starter:starter-iku:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to go",
+    "sentence": "いく → ___",
+    "english": "What is the meaning of 「いく」?",
+    "answers": [
+      "去"
+    ],
+    "options": [
+      "去",
+      "起床",
+      "睡覺",
+      "來"
+    ],
+    "explanation": "「いく」（いく）的意思是「去」。"
+  },
+  {
+    "id": "starter:starter-kuru:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to come",
+    "sentence": "くる → ___",
+    "english": "What is the meaning of 「くる」?",
+    "answers": [
+      "來"
+    ],
+    "options": [
+      "喝",
+      "去",
+      "來",
+      "買"
+    ],
+    "explanation": "「くる」（くる）的意思是「來」。"
+  },
+  {
+    "id": "starter:starter-miru:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to see; to watch",
+    "sentence": "みる → ___",
+    "english": "What is the meaning of 「みる」?",
+    "answers": [
+      "看、觀看"
+    ],
+    "options": [
+      "買",
+      "看、觀看",
+      "聽、問",
+      "起床"
+    ],
+    "explanation": "「みる」（みる）的意思是「看、觀看」。"
+  },
+  {
+    "id": "starter:starter-kiku:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to listen; to ask",
+    "sentence": "きく → ___",
+    "english": "What is the meaning of 「きく」?",
+    "answers": [
+      "聽、問"
+    ],
+    "options": [
+      "聽、問",
+      "看、觀看",
+      "吃",
+      "說、講"
+    ],
+    "explanation": "「きく」（きく）的意思是「聽、問」。"
+  },
+  {
+    "id": "starter:starter-hanasu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to speak",
+    "sentence": "はなす → ___",
+    "english": "What is the meaning of 「はなす」?",
+    "answers": [
+      "說、講"
+    ],
+    "options": [
+      "喝",
+      "說、講",
+      "閱讀（文字）",
+      "去"
+    ],
+    "explanation": "「はなす」（はなす）的意思是「說、講」。"
+  },
+  {
+    "id": "starter:starter-yomu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to read",
+    "sentence": "よむ → ___",
+    "english": "What is the meaning of 「よむ」?",
+    "answers": [
+      "閱讀（文字）"
+    ],
+    "options": [
+      "來",
+      "喝",
+      "閱讀（文字）",
+      "去"
+    ],
+    "explanation": "「よむ」（よむ）的意思是「閱讀（文字）」。"
+  },
+  {
+    "id": "starter:starter-kaku:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to write",
+    "sentence": "かく → ___",
+    "english": "What is the meaning of 「かく」?",
+    "answers": [
+      "寫"
+    ],
+    "options": [
+      "喝",
+      "寫",
+      "睡覺",
+      "說、講"
+    ],
+    "explanation": "「かく」（かく）的意思是「寫」。"
+  },
+  {
+    "id": "starter:starter-kau:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to buy",
+    "sentence": "かう → ___",
+    "english": "What is the meaning of 「かう」?",
+    "answers": [
+      "買"
+    ],
+    "options": [
+      "睡覺",
+      "買",
+      "吃",
+      "來"
+    ],
+    "explanation": "「かう」（かう）的意思是「買」。"
+  },
+  {
+    "id": "starter:starter-neru:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to sleep",
+    "sentence": "ねる → ___",
+    "english": "What is the meaning of 「ねる」?",
+    "answers": [
+      "睡覺"
+    ],
+    "options": [
+      "寫",
+      "說、講",
+      "聽、問",
+      "睡覺"
+    ],
+    "explanation": "「ねる」（ねる）的意思是「睡覺」。"
+  },
+  {
+    "id": "starter:starter-okiru:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "to get up",
+    "sentence": "おきる → ___",
+    "english": "What is the meaning of 「おきる」?",
+    "answers": [
+      "起床"
+    ],
+    "options": [
+      "睡覺",
+      "起床",
+      "喝",
+      "來"
+    ],
+    "explanation": "「おきる」（おきる）的意思是「起床」。"
+  },
+  {
+    "id": "starter:starter-ookii:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "big",
+    "sentence": "おおきい → ___",
+    "english": "What is the meaning of 「おおきい」?",
+    "answers": [
+      "大的"
+    ],
+    "options": [
+      "大的",
+      "便宜的",
+      "好吃的",
+      "新的"
+    ],
+    "explanation": "「おおきい」（おおきい）的意思是「大的」。"
+  },
+  {
+    "id": "starter:starter-chiisai:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "small",
+    "sentence": "ちいさい → ___",
+    "english": "What is the meaning of 「ちいさい」?",
+    "answers": [
+      "小的"
+    ],
+    "options": [
+      "大的",
+      "小的",
+      "新的",
+      "壞的"
+    ],
+    "explanation": "「ちいさい」（ちいさい）的意思是「小的」。"
+  },
+  {
+    "id": "starter:starter-takai:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "high; expensive",
+    "sentence": "たかい → ___",
+    "english": "What is the meaning of 「たかい」?",
+    "answers": [
+      "高的、貴的"
+    ],
+    "options": [
+      "寒冷的（天氣）",
+      "好的、良好的",
+      "高的、貴的",
+      "便宜的"
+    ],
+    "explanation": "「たかい」（たかい）的意思是「高的、貴的」。"
+  },
+  {
+    "id": "starter:starter-yasui:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "cheap",
+    "sentence": "やすい → ___",
+    "english": "What is the meaning of 「やすい」?",
+    "answers": [
+      "便宜的"
+    ],
+    "options": [
+      "大的",
+      "便宜的",
+      "愉快的",
+      "壞的"
+    ],
+    "explanation": "「やすい」（やすい）的意思是「便宜的」。"
+  },
+  {
+    "id": "starter:starter-atsui:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "hot",
+    "sentence": "あつい → ___",
+    "english": "What is the meaning of 「あつい」?",
+    "answers": [
+      "熱的"
+    ],
+    "options": [
+      "熱的",
+      "便宜的",
+      "愉快的",
+      "小的"
+    ],
+    "explanation": "「あつい」（あつい）的意思是「熱的」。"
+  },
+  {
+    "id": "starter:starter-samui:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "cold (weather)",
+    "sentence": "さむい → ___",
+    "english": "What is the meaning of 「さむい」?",
+    "answers": [
+      "寒冷的（天氣）"
+    ],
+    "options": [
+      "壞的",
+      "大的",
+      "便宜的",
+      "寒冷的（天氣）"
+    ],
+    "explanation": "「さむい」（さむい）的意思是「寒冷的（天氣）」。"
+  },
+  {
+    "id": "starter:starter-oishii:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "delicious",
+    "sentence": "おいしい → ___",
+    "english": "What is the meaning of 「おいしい」?",
+    "answers": [
+      "好吃的"
+    ],
+    "options": [
+      "愉快的",
+      "好吃的",
+      "新的",
+      "大的"
+    ],
+    "explanation": "「おいしい」（おいしい）的意思是「好吃的」。"
+  },
+  {
+    "id": "starter:starter-tanoshii:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "fun; enjoyable",
+    "sentence": "たのしい → ___",
+    "english": "What is the meaning of 「たのしい」?",
+    "answers": [
+      "愉快的"
+    ],
+    "options": [
+      "便宜的",
+      "新的",
+      "愉快的",
+      "小的"
+    ],
+    "explanation": "「たのしい」（たのしい）的意思是「愉快的」。"
+  },
+  {
+    "id": "starter:starter-ii:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "good",
+    "sentence": "いい → ___",
+    "english": "What is the meaning of 「いい」?",
+    "answers": [
+      "好的、良好的"
+    ],
+    "options": [
+      "大的",
+      "愉快的",
+      "高的、貴的",
+      "好的、良好的"
+    ],
+    "explanation": "「いい」（いい）的意思是「好的、良好的」。"
+  },
+  {
+    "id": "starter:starter-warui:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "bad",
+    "sentence": "わるい → ___",
+    "english": "What is the meaning of 「わるい」?",
+    "answers": [
+      "壞的"
+    ],
+    "options": [
+      "好吃的",
+      "大的",
+      "舊的",
+      "壞的"
+    ],
+    "explanation": "「わるい」（わるい）的意思是「壞的」。"
+  },
+  {
+    "id": "starter:starter-atarashii:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "new",
+    "sentence": "あたらしい → ___",
+    "english": "What is the meaning of 「あたらしい」?",
+    "answers": [
+      "新的"
+    ],
+    "options": [
+      "便宜的",
+      "熱的",
+      "新的",
+      "好吃的"
+    ],
+    "explanation": "「あたらしい」（あたらしい）的意思是「新的」。"
+  },
+  {
+    "id": "starter:starter-furui:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "old (things)",
+    "sentence": "ふるい → ___",
+    "english": "What is the meaning of 「ふるい」?",
+    "answers": [
+      "舊的"
+    ],
+    "options": [
+      "小的",
+      "舊的",
+      "新的",
+      "好吃的"
+    ],
+    "explanation": "「ふるい」（ふるい）的意思是「舊的」。"
+  },
+  {
+    "id": "starter:starter-kore:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "this (near me)",
+    "sentence": "これ → ___",
+    "english": "What is the meaning of 「これ」?",
+    "answers": [
+      "這個（靠近自己）"
+    ],
+    "options": [
+      "我",
+      "這個（靠近自己）",
+      "小孩",
+      "媽媽"
+    ],
+    "explanation": "「これ」（これ）的意思是「這個（靠近自己）」。"
+  },
+  {
+    "id": "starter:starter-sore:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "that (near you)",
+    "sentence": "それ → ___",
+    "english": "What is the meaning of 「それ」?",
+    "answers": [
+      "那個（靠近對方）"
+    ],
+    "options": [
+      "那個（靠近對方）",
+      "四",
+      "那裡（靠近對方）",
+      "那個（在遠處）"
+    ],
+    "explanation": "「それ」（それ）的意思是「那個（靠近對方）」。"
+  },
+  {
+    "id": "starter:starter-are:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "that (over there)",
+    "sentence": "あれ → ___",
+    "english": "What is the meaning of 「あれ」?",
+    "answers": [
+      "那個（在遠處）"
+    ],
+    "options": [
+      "那個（在遠處）",
+      "這裡",
+      "那裡（靠近對方）",
+      "錢"
+    ],
+    "explanation": "「あれ」（あれ）的意思是「那個（在遠處）」。"
+  },
+  {
+    "id": "starter:starter-koko:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "here",
+    "sentence": "ここ → ___",
+    "english": "What is the meaning of 「ここ」?",
+    "answers": [
+      "這裡"
+    ],
+    "options": [
+      "名字",
+      "什麼",
+      "這裡",
+      "學校"
+    ],
+    "explanation": "「ここ」（ここ）的意思是「這裡」。"
+  },
+  {
+    "id": "starter:starter-doko:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "where",
+    "sentence": "どこ → ___",
+    "english": "What is the meaning of 「どこ」?",
+    "answers": [
+      "哪裡"
+    ],
+    "options": [
+      "二",
+      "哪裡",
+      "錢",
+      "昨天"
+    ],
+    "explanation": "「どこ」（どこ）的意思是「哪裡」。"
+  },
+  {
+    "id": "starter:starter-nani:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "what",
+    "sentence": "なに → ___",
+    "english": "What is the meaning of 「なに」?",
+    "answers": [
+      "什麼"
+    ],
+    "options": [
+      "什麼",
+      "電車",
+      "三",
+      "誰"
+    ],
+    "explanation": "「なに」（なに）的意思是「什麼」。"
+  },
+  {
+    "id": "starter:starter-dare:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "who",
+    "sentence": "だれ → ___",
+    "english": "What is the meaning of 「だれ」?",
+    "answers": [
+      "誰"
+    ],
+    "options": [
+      "六",
+      "包包",
+      "明天",
+      "誰"
+    ],
+    "explanation": "「だれ」（だれ）的意思是「誰」。"
+  },
+  {
+    "id": "starter:starter-itsu:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "when",
+    "sentence": "いつ → ___",
+    "english": "What is the meaning of 「いつ」?",
+    "answers": [
+      "什麼時候"
+    ],
+    "options": [
+      "多少錢",
+      "名字",
+      "什麼時候",
+      "我"
+    ],
+    "explanation": "「いつ」（いつ）的意思是「什麼時候」。"
+  },
+  {
+    "id": "starter:starter-ikura:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "how much",
+    "sentence": "いくら → ___",
+    "english": "What is the meaning of 「いくら」?",
+    "answers": [
+      "多少錢"
+    ],
+    "options": [
+      "多少錢",
+      "女人",
+      "明天",
+      "家人"
+    ],
+    "explanation": "「いくら」（いくら）的意思是「多少錢」。"
+  },
+  {
+    "id": "starter:starter-dou:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "how; what about",
+    "sentence": "どう → ___",
+    "english": "What is the meaning of 「どう」?",
+    "answers": [
+      "怎麼樣"
+    ],
+    "options": [
+      "謝謝",
+      "怎麼樣",
+      "房子",
+      "爸爸"
+    ],
+    "explanation": "「どう」（どう）的意思是「怎麼樣」。"
+  },
+  {
+    "id": "starter:starter-dore:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "which one",
+    "sentence": "どれ → ___",
+    "english": "What is the meaning of 「どれ」?",
+    "answers": [
+      "哪個"
+    ],
+    "options": [
+      "女人",
+      "這裡",
+      "一",
+      "哪個"
+    ],
+    "explanation": "「どれ」（どれ）的意思是「哪個」。"
+  },
+  {
+    "id": "starter:starter-soko:meaning",
+    "category": "starter",
+    "level": "N5",
+    "pattern": "meaning",
+    "meaning": "there (near you)",
+    "sentence": "そこ → ___",
+    "english": "What is the meaning of 「そこ」?",
+    "answers": [
+      "那裡（靠近對方）"
+    ],
+    "options": [
+      "電車",
+      "那個（靠近對方）",
+      "那裡（靠近對方）",
+      "今天"
+    ],
+    "explanation": "「そこ」（そこ）的意思是「那裡（靠近對方）」。"
+  }
+]

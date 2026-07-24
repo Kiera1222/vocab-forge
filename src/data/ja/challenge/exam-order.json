@@ -1,0 +1,686 @@
+[
+  {
+    "id": "exam-order:n1-order-nakushitewa",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "without... , you cannot...",
+    "sentence": "［長期的な視点 / なくしては / 持続的な成長は / 望めない］",
+    "english": "Without a long-term perspective, sustained growth cannot be expected.",
+    "answers": [
+      "長期的な視点なくしては持続的な成長は望めない"
+    ],
+    "options": [
+      "長期的な視点なくしては持続的な成長は望めない",
+      "持続的な成長はなくしては長期的な視点望めない",
+      "長期的な視点は持続的な成長なくしては望めない",
+      "望めない長期的な視点なくしては持続的な成長は"
+    ],
+    "explanation": "「Nなくしては...ない」是一組，名詞「長期的な視点」要直接接「なくしては」。"
+  },
+  {
+    "id": "exam-order:n1-order-wokikkirini",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "starting with / beginning with",
+    "sentence": "［大阪での公演を / 皮切りに / 全国ツアーが / 始まった］",
+    "english": "Starting with the Osaka performance, the nationwide tour began.",
+    "answers": [
+      "大阪での公演を皮切りに全国ツアーが始まった"
+    ],
+    "options": [
+      "大阪での公演を皮切りに全国ツアーが始まった",
+      "全国ツアーを大阪での公演が皮切りに始まった",
+      "大阪での公演が全国ツアーを始まった皮切りに",
+      "皮切りに全国ツアーを大阪での公演が始まった"
+    ],
+    "explanation": "「Aを皮切りにBが始まる」表示以 A 為第一步，B 接著展開。"
+  },
+  {
+    "id": "exam-order:n1-order-tagasaigo",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "once you..., (there's no going back)",
+    "sentence": "［借金を / したが最後 / 取り戻すのは / 困難だ］",
+    "english": "Once you take out a loan, getting the money back is difficult.",
+    "answers": [
+      "借金をしたが最後取り戻すのは困難だ"
+    ],
+    "options": [
+      "借金をしたが最後取り戻すのは困難だ",
+      "困難だ借金をしたが最後取り戻すのは",
+      "したが最後借金を取り戻すのは困難だ",
+      "取り戻すのは借金をしたが最後困難だ"
+    ],
+    "explanation": "「Vたが最後」表示「一旦...就再也無法挽回」，後句必為負面結果。「借金をした」直接接「が最後」，後接結論「取り戻すのは困難だ」。"
+  },
+  {
+    "id": "exam-order:n1-order-yoganai",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "there's no way to..., unable to...",
+    "sentence": "［連絡先が / わからないので / 彼女に / 知らせようがない］",
+    "english": "I don't know her contact details, so there's no way to let her know.",
+    "answers": [
+      "連絡先がわからないので彼女に知らせようがない"
+    ],
+    "options": [
+      "連絡先がわからないので彼女に知らせようがない",
+      "わからないので彼女に連絡先が知らせようがない",
+      "知らせようがない連絡先がわからないので彼女に",
+      "彼女に知らせようがない連絡先がわからないので"
+    ],
+    "explanation": "「Vます形 + ようがない」表示「客觀條件不允許做某動作」。先說原因「連絡先がわからないので」，再接結果「彼女に知らせようがない」；「彼女に」要與動詞「知らせる」緊鄰。"
+  },
+  {
+    "id": "exam-order:n1-order-tatokorode",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "even if... it's no use",
+    "sentence": "［今さら / 後悔した / ところで / 結果は変わらない］",
+    "english": "At this point, regretting it won't change the outcome.",
+    "answers": [
+      "今さら後悔したところで結果は変わらない"
+    ],
+    "options": [
+      "今さら後悔したところで結果は変わらない",
+      "後悔した今さらところで結果は変わらない",
+      "ところで今さら後悔した結果は変わらない",
+      "結果は変わらない今さら後悔したところで"
+    ],
+    "explanation": "「Vた + ところで」表示「即使做了 V 也沒用」，後句必為否定／無效結果。副詞「今さら」放句首加強語氣，「後悔した」緊鄰「ところで」。"
+  },
+  {
+    "id": "exam-order:n1-order-nisuginai",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "nothing more than...",
+    "sentence": "［これは / 一部の意見 / にすぎず / 全体を反映する / ものではない］",
+    "english": "This is just one part of the range of opinions; it doesn't represent the whole.",
+    "answers": [
+      "これは一部の意見にすぎず全体を反映するものではない"
+    ],
+    "options": [
+      "これは一部の意見にすぎず全体を反映するものではない",
+      "にすぎずこれは一部の意見全体を反映するものではない",
+      "全体を反映するこれは一部の意見にすぎずものではない",
+      "ものではないこれは一部の意見にすぎず全体を反映する"
+    ],
+    "explanation": "「Nにすぎない」是「只不過是 N」。連用中止形「にすぎず」接後句「全体を反映するものではない」。先點出「これは一部の意見」這個小範圍，再否定全體性。"
+  },
+  {
+    "id": "exam-order:n1-order-tewa",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "...and then... over and over",
+    "sentence": "［単語を / 覚えては / 忘れての / 繰り返しだ］",
+    "english": "Memorizing words then forgetting them, forgetting then re-memorizing, in an endless cycle.",
+    "answers": [
+      "単語を覚えては忘れての繰り返しだ"
+    ],
+    "options": [
+      "単語を覚えては忘れての繰り返しだ",
+      "繰り返しだ単語を覚えては忘れての",
+      "忘れての単語を覚えては繰り返しだ",
+      "単語を忘れての覚えては繰り返しだ"
+    ],
+    "explanation": "「Vては Vての繰り返し」是固定表達：兩個動詞交替循環。「単語を」是受詞，緊接「覚えては」；接著「忘れての」修飾結尾的「繰り返しだ」。"
+  },
+  {
+    "id": "exam-order:n1-order-monowo-sodan",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "if only ... (expressing regret)",
+    "sentence": "［一言 / 相談してくれれば / 手伝えた / ものを］",
+    "english": "If only you had said a word to me first, I could have helped, but you didn't.",
+    "answers": [
+      "一言相談してくれれば手伝えたものを"
+    ],
+    "options": [
+      "一言相談してくれれば手伝えたものを",
+      "手伝えた一言相談してくれればものを",
+      "ものを一言相談してくれれば手伝えた",
+      "一言ものを相談してくれれば手伝えた"
+    ],
+    "explanation": "「〜ば〜たものを」表示如果當時那樣做就好了的遺憾。「相談してくれれば」形成條件，「手伝えた」是反事實結果，「ものを」放在句末。"
+  },
+  {
+    "id": "exam-order:n1-order-mosarukotonagara-eiga",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "..., to be sure, and even more so ...",
+    "sentence": "［この映画は / 映像美もさることながら / 音楽の使い方が / すばらしい］",
+    "english": "The visual beauty of this film is impressive, to be sure, but its use of music deserves even more praise.",
+    "answers": [
+      "この映画は映像美もさることながら音楽の使い方がすばらしい"
+    ],
+    "options": [
+      "この映画は映像美もさることながら音楽の使い方がすばらしい",
+      "映像美もさることながらこの映画はすばらしい音楽の使い方が",
+      "この映画は音楽の使い方が映像美もさることながらすばらしい",
+      "すばらしいこの映画は映像美もさることながら音楽の使い方が"
+    ],
+    "explanation": "「AもさることながらB」表示 A 固然如此，但 B 更值得注意。主語後接 A，再接 B 的評價句。"
+  },
+  {
+    "id": "exam-order:n1-order-niitattewa-bucho",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "as for ..., it's even worse",
+    "sentence": "［部長に至っては / 会議の存在すら / 知らなかった / という］",
+    "english": "As for the manager, he didn't even know the meeting existed.",
+    "answers": [
+      "部長に至っては会議の存在すら知らなかったという"
+    ],
+    "options": [
+      "部長に至っては会議の存在すら知らなかったという",
+      "会議の存在すら部長に至ってはという知らなかった",
+      "知らなかったという部長に至っては会議の存在すら",
+      "部長に至っては知らなかった会議の存在すらという"
+    ],
+    "explanation": "「Nに至っては」舉出極端例子，後面常接「すら／まで」。本句先提出「部長」，再說「会議の存在すら知らなかった」。"
+  },
+  {
+    "id": "exam-order:n1-order-zunihasumanai-shazai",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "must ... / can't get away without ...",
+    "sentence": "［不手際が / あった以上 / 謝罪せずには / すまない］",
+    "english": "Since there was a mistake, we can't get away without apologizing.",
+    "answers": [
+      "不手際があった以上謝罪せずにはすまない"
+    ],
+    "options": [
+      "不手際があった以上謝罪せずにはすまない",
+      "謝罪せずには不手際があった以上すまない",
+      "不手際がすまないあった以上謝罪せずには",
+      "あった以上謝罪せずには不手際がすまない"
+    ],
+    "explanation": "「Vずにはすまない」表示因責任或情理上不得不做。「不手際があった以上」先提出理由，再接「謝罪せずにはすまない」。"
+  },
+  {
+    "id": "exam-order:n1-order-wooite-haiyaku",
+    "category": "exam-order",
+    "level": "N1",
+    "pattern": "語順組合",
+    "meaning": "there is no one but ...",
+    "sentence": "［この役を / 任せられる人は / 彼をおいて / ほかにいない］",
+    "english": "When it comes to who can be entrusted with this role, there is no one but him.",
+    "answers": [
+      "この役を任せられる人は彼をおいてほかにいない"
+    ],
+    "options": [
+      "この役を任せられる人は彼をおいてほかにいない",
+      "彼をおいてこの役をほかにいない任せられる人は",
+      "ほかにいないこの役を任せられる人は彼をおいて",
+      "この役を彼をおいて任せられる人はほかにいない"
+    ],
+    "explanation": "「Nをおいてほかにない／いない」是固定型，表示除了 N 之外沒有合適對象。先說條件「この役を任せられる人は」，再接「彼をおいてほかにいない」。"
+  },
+  {
+    "id": "exam-order:n2-order-yosoku-shigatai",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "hard to...",
+    "sentence": "［専門家でさえ / 予測しがたい / ほど / 市場の変化が / 速い］",
+    "english": "The market is changing so fast that even experts find it hard to predict.",
+    "answers": [
+      "専門家でさえ予測しがたいほど市場の変化が速い"
+    ],
+    "options": [
+      "専門家でさえ予測しがたいほど市場の変化が速い",
+      "市場の変化が専門家でさえほど予測しがたい速い",
+      "専門家ほど市場の変化が速いでさえ予測しがたい",
+      "予測しがたい市場でさえ専門家の変化がほど速い"
+    ],
+    "explanation": "「AほどB」表示程度；「専門家でさえ」放在「予測しがたい」前，強調連專家也難以預測。"
+  },
+  {
+    "id": "exam-order:n2-order-zaruwoenai",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "have no choice but to",
+    "sentence": "［安全上の問題が / 見つかったため / 計画を / 変更せざるを得ない］",
+    "english": "Because a safety problem was found, we have no choice but to change the plan.",
+    "answers": [
+      "安全上の問題が見つかったため計画を変更せざるを得ない"
+    ],
+    "options": [
+      "安全上の問題が見つかったため計画を変更せざるを得ない",
+      "計画を安全上の問題が変更せざるを得ない見つかったため",
+      "見つかったため計画が安全上の問題を変更せざるを得ない",
+      "安全上の問題を計画が見つかったため変更せざるを得ない"
+    ],
+    "explanation": "原因句「安全上の問題が見つかったため」在前，後句接「計画を変更せざるを得ない」。"
+  },
+  {
+    "id": "exam-order:n2-order-bakarika",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "not only... but also...",
+    "sentence": "［この店は / 料理がおいしい / ばかりか / 値段も手頃だ］",
+    "english": "At this restaurant, not only is the food delicious, but the prices are also reasonable.",
+    "answers": [
+      "この店は料理がおいしいばかりか値段も手頃だ"
+    ],
+    "options": [
+      "この店は料理がおいしいばかりか値段も手頃だ",
+      "ばかりかこの店は料理がおいしい値段も手頃だ",
+      "この店はばかりか料理がおいしい値段も手頃だ",
+      "値段も手頃だこの店は料理がおいしいばかりか"
+    ],
+    "explanation": "「AばかりかB」是並列疊加：A 是已知優點，B 補充另一優點。「料理がおいしい」直接接「ばかりか」，後接「値段も手頃だ」；「ばかりか」不能放句首或緊跟「は」之後。"
+  },
+  {
+    "id": "exam-order:n2-order-shidai",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "as soon as...",
+    "sentence": "［結果が / 出次第 / 連絡を / します］",
+    "english": "I'll contact you as soon as the results come out.",
+    "answers": [
+      "結果が出次第連絡をします"
+    ],
+    "options": [
+      "結果が出次第連絡をします",
+      "出次第結果が連絡をします",
+      "連絡をします結果が出次第",
+      "結果が連絡を出次第します"
+    ],
+    "explanation": "「Vます形/N + 次第」=「一...就...」，前句條件、後句動作。「結果が出る」加「次第」後接後句「連絡をします」。「出次第」不能置於句首，「次第」也不能與其前面動詞分離。"
+  },
+  {
+    "id": "exam-order:n2-order-nishitagatte",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "as... / in accordance with...",
+    "sentence": "［科学技術の発展 / にしたがって / 生活が / 便利になった］",
+    "english": "As science and technology advance, life becomes more convenient.",
+    "answers": [
+      "科学技術の発展にしたがって生活が便利になった"
+    ],
+    "options": [
+      "科学技術の発展にしたがって生活が便利になった",
+      "にしたがって科学技術の発展生活が便利になった",
+      "便利になった生活が科学技術の発展にしたがって",
+      "生活がにしたがって科学技術の発展便利になった"
+    ],
+    "explanation": "「Nにしたがって」表示伴隨變化，N 是變化來源、後句是隨之發生的變化。「科学技術の発展」直接接「にしたがって」，句尾以「便利になった」收。"
+  },
+  {
+    "id": "exam-order:n2-order-tsutsuaru",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "to be in the process of ...ing",
+    "sentence": "［日本社会は / 急速に / 高齢化し / つつある］",
+    "english": "Japanese society is rapidly aging.",
+    "answers": [
+      "日本社会は急速に高齢化しつつある"
+    ],
+    "options": [
+      "日本社会は急速に高齢化しつつある",
+      "つつある日本社会は急速に高齢化し",
+      "高齢化し日本社会は急速につつある",
+      "急速に日本社会はつつある高齢化し"
+    ],
+    "explanation": "「Vます形 + つつある」表示動作正在進行的階段。「高齢化し」直接接「つつある」收尾；副詞「急速に」修飾整個過程，置於主語之後動詞之前。"
+  },
+  {
+    "id": "exam-order:n2-order-monono",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "although ..., ...",
+    "sentence": "［免許は / 持っている / ものの / 運転には自信がない］",
+    "english": "I do have a driver's license, but I'm not confident about driving.",
+    "answers": [
+      "免許は持っているものの運転には自信がない"
+    ],
+    "options": [
+      "免許は持っているものの運転には自信がない",
+      "ものの免許は持っている運転には自信がない",
+      "運転には自信がない免許は持っているものの",
+      "免許はものの持っている運転には自信がない"
+    ],
+    "explanation": "「Vている + ものの」是逆接連接，A ものの B = 「雖然 A 但 B」。「持っている」後直接接「ものの」，後接逆接句「運転には自信がない」。"
+  },
+  {
+    "id": "exam-order:n2-order-naikotoniwa-genba",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "without doing..., you can't...",
+    "sentence": "［現場の状況を / 確認しないことには / 原因を / 判断できない］",
+    "english": "Without checking the on-site situation, we can't determine the cause.",
+    "answers": [
+      "現場の状況を確認しないことには原因を判断できない"
+    ],
+    "options": [
+      "現場の状況を確認しないことには原因を判断できない",
+      "原因を確認しないことには現場の状況を判断できない",
+      "確認しないことには現場の状況を原因を判断できない",
+      "現場の状況を判断できない原因を確認しないことには"
+    ],
+    "explanation": "「Vないことには〜できない」是必要條件。先形成「現場の状況を確認しないことには」，再接無法做的判斷「原因を判断できない」。"
+  },
+  {
+    "id": "exam-order:n2-order-nuku",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "to see it through to the very end",
+    "sentence": "［どんなに / つらくても / やり / ぬく］",
+    "english": "No matter how hard it is, I'll see it through to the end.",
+    "answers": [
+      "どんなにつらくてもやりぬく"
+    ],
+    "options": [
+      "どんなにつらくてもやりぬく",
+      "つらくてもどんなにぬくやり",
+      "どんなにぬくつらくてもやり",
+      "ぬくどんなにつらくてもやり"
+    ],
+    "explanation": "接尾「Vます語幹＋ぬく」（堅持到底）須「やり＋ぬく」緊接置句尾；呼應「どんなに〜ても」由「どんなに」領頭、「つらくても」緊隨。三個干擾都把語幹「やり」甩到句尾——連用形語幹無法單獨收句，且「ぬく」被拆離語幹而落空。唯一順序為『どんなに→つらくても→やり→ぬく』。"
+  },
+  {
+    "id": "exam-order:n2-order-ippouda",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "to keep moving steadily in one direction",
+    "sentence": "［物価は / 上がる / 一方 / だ］",
+    "english": "Prices only go up, never down; they keep climbing.",
+    "answers": [
+      "物価は上がる一方だ"
+    ],
+    "options": [
+      "物価は上がる一方だ",
+      "上がる物価はだ一方",
+      "物価はだ上がる一方",
+      "だ物価は上がる一方"
+    ],
+    "explanation": "句型「V辭書形＋一方だ」（一直…下去）須「上がる→一方→だ」依序相連成述部，主題「物価は」領頭。三個干擾都把「だ」從「上がる一方」拆開、錯置到句中（如「物価はだ」），述部「上がる一方だ」無法成形。唯一順序為『物価は→上がる→一方→だ』。"
+  },
+  {
+    "id": "exam-order:n2-order-gachida",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "tend to .../ often ...",
+    "sentence": "［冬は / 風邪を / ひき / がちだ］",
+    "english": "You tend to catch colds in winter.",
+    "answers": [
+      "冬は風邪をひきがちだ"
+    ],
+    "options": [
+      "冬は風邪をひきがちだ",
+      "風邪を冬はがちだひき",
+      "冬はがちだ風邪をひき",
+      "がちだ冬は風邪をひき"
+    ],
+    "explanation": "接尾「Vます語幹＋がちだ」（容易…）須「ひき＋がちだ」緊接置句尾，受詞「風邪を」緊接其動詞語幹。三個干擾都把語幹「ひき」甩到句尾——連用形語幹無法單獨收句，且「がちだ」被拆離語幹而落空。唯一順序為『冬は→風邪を→ひき→がちだ』。"
+  },
+  {
+    "id": "exam-order:n2-order-kiru",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "to finish ... completely",
+    "sentence": "［マラソンを / 最後まで / 走り / きった］",
+    "english": "Ran the entire marathon to the finish.",
+    "answers": [
+      "マラソンを最後まで走りきった"
+    ],
+    "options": [
+      "マラソンを最後まで走りきった",
+      "最後までマラソンをきった走り",
+      "マラソンをきった最後まで走り",
+      "きったマラソンを最後まで走り"
+    ],
+    "explanation": "接尾「Vます語幹＋きる」（徹底完成）須「走り＋きった」緊接置句尾，「マラソンを」為其受詞、「最後まで」為副詞。三個干擾都把語幹「走り」甩到句尾——連用形語幹無法單獨收句，且「きった」被拆離語幹而落空。唯一順序為『マラソンを→最後まで→走り→きった』。"
+  },
+  {
+    "id": "exam-order:n2-order-gimida",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "showing a slight tendency toward ...",
+    "sentence": "［最近 / ちょっと / 太り / ぎみだ］",
+    "english": "Lately it feels like I've put on a bit of weight.",
+    "answers": [
+      "最近ちょっと太りぎみだ"
+    ],
+    "options": [
+      "最近ちょっと太りぎみだ",
+      "ちょっと最近ぎみだ太り",
+      "最近ぎみだちょっと太り",
+      "ぎみだ最近ちょっと太り"
+    ],
+    "explanation": "接尾「Vます語幹＋ぎみだ」（略有…傾向）須「太り＋ぎみだ」緊接置句尾，「最近」「ちょっと」為副詞。三個干擾都把語幹「太り」甩到句尾——連用形語幹無法單獨收句，且「ぎみだ」被拆離語幹而落空。唯一順序為『最近→ちょっと→太り→ぎみだ』。"
+  },
+  {
+    "id": "exam-order:n2-order-kaneru",
+    "category": "exam-order",
+    "level": "N2",
+    "pattern": "語順組合",
+    "meaning": "hard to .../ unable to ...",
+    "sentence": "［その件は / 私には / 判断し / かねます］",
+    "english": "That matter is hard for me to make a judgment on.",
+    "answers": [
+      "その件は私には判断しかねます"
+    ],
+    "options": [
+      "その件は私には判断しかねます",
+      "私にはその件はかねます判断し",
+      "その件はかねます私には判断し",
+      "かねますその件は私には判断し"
+    ],
+    "explanation": "接尾「Vます語幹＋かねる」（難以…）須「判断し＋かねます」緊接置句尾，「その件は」為主題、「私には」標記主體。三個干擾都把語幹「判断し」甩到句尾——連用形語幹無法單獨收句，且「かねます」被拆離語幹而落空。唯一順序為『その件は→私には→判断し→かねます』。"
+  },
+  {
+    "id": "exam-order:n3-order-bahodo",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "the more... the more...",
+    "sentence": "［考えれば / 考えるほど / わからなく / なってきた］",
+    "english": "The more I think about it, the less I understand.",
+    "answers": [
+      "考えれば考えるほどわからなくなってきた"
+    ],
+    "options": [
+      "考えれば考えるほどわからなくなってきた",
+      "考えるほど考えればわからなくなってきた",
+      "考えれば考えるほどなってきたわからなく",
+      "わからなく考えれば考えるほどなってきた"
+    ],
+    "explanation": "錨點「Vば〜Vほど」（越…越…）「考えれば考えるほど」假定形在前、辭書形＋ほど在後且須相鄰；述部「わからなく＋なってきた」固定相連置句尾。其餘排法都顛倒了ば／ほど、或拆開了「わからなくなってきた」，故唯一順序為『考えれば→考えるほど→わからなく→なってきた』。"
+  },
+  {
+    "id": "exam-order:n3-order-mama",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "leaving something in a certain state",
+    "sentence": "［エアコンを / つけたまま / 出かけて / しまった］",
+    "english": "I went out with the air conditioner still on.",
+    "answers": [
+      "エアコンをつけたまま出かけてしまった"
+    ],
+    "options": [
+      "エアコンをつけたまま出かけてしまった",
+      "つけたままエアコンを出かけてしまった",
+      "エアコンを出かけてつけたまましまった",
+      "エアコンをつけたまましまった出かけて"
+    ],
+    "explanation": "錨點「Vたまま」（維持…狀態）前接受詞「エアコンを」成「エアコンをつけたまま」；後半「出かけて」＋補助動詞「しまった」固定相連。其餘排法都拆開了受詞與まま、或拆開了「出かけてしまった」，故唯一順序為『エアコンを→つけたまま→出かけて→しまった』。"
+  },
+  {
+    "id": "exam-order:n3-order-toorini",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "in accordance with...",
+    "sentence": "［先生が / 言った / とおりに / やってみた］",
+    "english": "I tried doing it the way the teacher said.",
+    "answers": [
+      "先生が言ったとおりにやってみた"
+    ],
+    "options": [
+      "先生が言ったとおりにやってみた",
+      "先生がとおりに言ったやってみた",
+      "言った先生がとおりにやってみた",
+      "先生が言ったやってみたとおりに"
+    ],
+    "explanation": "錨點「Vたとおりに」（按照…）須接動詞「言った」之後，主語「先生が」在前成「先生が言ったとおりに」，述部「やってみた」置句尾。其餘排法都拆散了「言った＋とおりに」或把述部插進中間，故唯一順序為『先生が→言った→とおりに→やってみた』。"
+  },
+  {
+    "id": "exam-order:n3-order-uchini",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "while... (before it changes)",
+    "sentence": "［スープが / 熱い / うちに / 飲んでください］",
+    "english": "Please drink the soup while it's still hot.",
+    "answers": [
+      "スープが熱いうちに飲んでください"
+    ],
+    "options": [
+      "スープが熱いうちに飲んでください",
+      "熱いスープがうちに飲んでください",
+      "スープがうちに熱い飲んでください",
+      "スープが熱い飲んでくださいうちに"
+    ],
+    "explanation": "錨點「うちに」（趁…時）前須有狀態子句「スープが熱い」（主語が＋い形）相連成「スープが熱いうちに」，後接述部「飲んでください」。其餘排法都把うちに與「スープが熱い」拆開、或把述部插進中間，故唯一順序為『スープが→熱い→うちに→飲んでください』。"
+  },
+  {
+    "id": "exam-order:n3-order-tabini",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "every time..., ...",
+    "sentence": "［その写真を / 見るたびに / 泣いて / しまう］",
+    "english": "Every time I see that photo, I end up crying.",
+    "answers": [
+      "その写真を見るたびに泣いてしまう"
+    ],
+    "options": [
+      "その写真を見るたびに泣いてしまう",
+      "見るたびにその写真を泣いてしまう",
+      "その写真を泣いてしまう見るたびに",
+      "その写真を見るたびにしまう泣いて"
+    ],
+    "explanation": "錨點「Vるたびに」（每當…）前接受詞「その写真を」成「その写真を見るたびに」；述部「泣いて＋しまう」固定相連置句尾。「その写真を泣いて」格關係不成立（「泣く」不以「写真」為對象）；句尾留「見るたびに」則接續詞無主句、句子無法收束；「しまう泣いて」顛倒了補助動詞。唯一順序為『その写真を→見るたびに→泣いて→しまう』。"
+  },
+  {
+    "id": "exam-order:n3-order-nagara",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "while doing..., ...",
+    "sentence": "［音楽を / 聞きながら / 歩いて / いた］",
+    "english": "Walking while listening to music.",
+    "answers": [
+      "音楽を聞きながら歩いていた"
+    ],
+    "options": [
+      "音楽を聞きながら歩いていた",
+      "聞きながら音楽を歩いていた",
+      "音楽を歩いていた聞きながら",
+      "音楽を聞きながらいた歩いて"
+    ],
+    "explanation": "錨點「V₁ますstemながら」（一邊…）前接受詞「音楽を」成「音楽を聞きながら」；述部「歩いて＋いた」固定相連。「音楽を歩いて」格關係不成立（「を」找不到可支配它的他動詞，「歩く」不以音楽為對象）；句尾留「聞きながら」則接續詞無主句；「いた歩いて」顛倒了補助動詞。唯一順序為『音楽を→聞きながら→歩いて→いた』。"
+  },
+  {
+    "id": "exam-order:n3-order-younaru",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "to become able to... / to start...",
+    "sentence": "［練習して / 泳げる / ように / なった］",
+    "english": "After practicing, I became able to swim.",
+    "answers": [
+      "練習して泳げるようになった"
+    ],
+    "options": [
+      "練習して泳げるようになった",
+      "泳げる練習してなったように",
+      "練習して泳げるなったように",
+      "ように練習して泳げるなった"
+    ],
+    "explanation": "錨點「Vる＋ように＋なる」表「變得會…／開始…」，「泳げる→ように→なった」須依序固定相連置句尾，「練習して」為前項て形子句。句尾留「ように」則必須再接「なる」、句子無法收束；「なったように」更顛倒了固定結尾；「ように」不可領頭、且「泳げるなった」缺「に」不成立。唯一順序為『練習して→泳げる→ように→なった』。"
+  },
+  {
+    "id": "exam-order:n3-order-tekuru",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "to gradually become...",
+    "sentence": "［だんだん / 寒く / なって / きた］",
+    "english": "The weather has gradually gotten cold.",
+    "answers": [
+      "だんだん寒くなってきた"
+    ],
+    "options": [
+      "だんだん寒くなってきた",
+      "だんだんなって寒くきた",
+      "だんだん寒くきたなって",
+      "寒くだんだんきたなって"
+    ],
+    "explanation": "「だんだん（漸漸）＋寒く（形容詞連用）＋なって（變化）＋きた（てくる、向現在推移）」須依此序相連成「寒くなってきた」。「なって寒く」顛倒了變化對象與動詞；「きたなって」顛倒了補助動詞；其餘排法均拆散了「寒く→なって→きた」的固定鏈。唯一順序為『だんだん→寒く→なって→きた』。"
+  },
+  {
+    "id": "exam-order:n3-order-bayokatta",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "I wish I had... / if only I had...",
+    "sentence": "［もっと早く / 家を / 出れば / よかった］",
+    "english": "I wish I had left the house earlier.",
+    "answers": [
+      "もっと早く家を出ればよかった"
+    ],
+    "options": [
+      "もっと早く家を出ればよかった",
+      "もっと早く家をよかった出れば",
+      "もっと早くよかった家を出れば",
+      "家をよかったもっと早く出れば"
+    ],
+    "explanation": "「もっと早く（副詞）＋家を（離脫起點）＋出れば（假定形）＋よかった（後悔）」。錨點「〜ばよかった」須假定形緊接「よかった」置句尾；「家を」標記離開的起點、須緊接「出れば」。三個干擾都把「よかった」插到「出れば」之前、顛倒了固定結尾，且句尾留下假定形「出れば」使句子無法收束。唯一順序為『もっと早く→家を→出れば→よかった』。"
+  },
+  {
+    "id": "exam-order:n3-order-temo",
+    "category": "exam-order",
+    "level": "N3",
+    "pattern": "語順組合",
+    "meaning": "even if..., ...",
+    "sentence": "［いくら / 練習しても / 上手に / ならない］",
+    "english": "No matter how much I practice, I don't get better.",
+    "answers": [
+      "いくら練習しても上手にならない"
+    ],
+    "options": [
+      "いくら練習しても上手にならない",
+      "練習してもいくら上手にならない",
+      "上手にいくらならない練習しても",
+      "いくら上手にならない練習しても"
+    ],
+    "explanation": "呼應句型「いくら〜ても」須「いくら」領頭、「練習しても」緊隨；述部「上手に＋ならない」固定相連置句尾。「練習してもいくら」拆散了「いくら〜ても」的呼應（「いくら」後沒有「ても」）；其餘兩個把讓步子句「練習しても」甩到句尾，使句子停在接續詞上而無法收束。唯一順序為『いくら→練習しても→上手に→ならない』。"
+  }
+]

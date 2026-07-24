@@ -1,0 +1,382 @@
+[
+  {
+    "id": "cloze:cloze:te-request-matsu",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to wait",
+    "sentence": "ちょっと ___ ください。",
+    "english": "Please wait a moment.",
+    "answers": [
+      "待って"
+    ],
+    "options": [
+      "待った",
+      "待ちます",
+      "待たない",
+      "待って"
+    ],
+    "explanation": "句意：請稍等。\n文法重點：〜てください → 此處需要て形「待って」（待つ的て形）。\n一類動詞的て形 / た形會依最後一個假名產生音便，例如「く -> いて」、「む -> んで」、「す -> して」。"
+  },
+  {
+    "id": "cloze:cloze:te-request-kaku-name",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to write",
+    "sentence": "ここに 名前を ___ ください。",
+    "english": "Please write your name here.",
+    "answers": [
+      "書いて"
+    ],
+    "options": [
+      "書かない",
+      "書いて",
+      "書いた",
+      "書きます"
+    ],
+    "explanation": "句意：請在這裡寫名字。\n文法重點：〜てください → 此處需要て形「書いて」（書く的て形）。\n一類動詞的て形 / た形會依最後一個假名產生音便，例如「く -> いて」、「む -> んで」、「す -> して」。"
+  },
+  {
+    "id": "cloze:cloze:te-request-hanasu-slow",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to speak, to talk",
+    "sentence": "もう一度 ___ ください。",
+    "english": "Please say it one more time.",
+    "answers": [
+      "話して"
+    ],
+    "options": [
+      "話した",
+      "話します",
+      "話さない",
+      "話して"
+    ],
+    "explanation": "句意：請再說一次。\n文法重點：〜てください → 此處需要て形「話して」（話す的て形）。\n一類動詞的て形 / た形會依最後一個假名產生音便，例如「く -> いて」、「む -> んで」、「す -> して」。"
+  },
+  {
+    "id": "cloze:cloze:te-request-nomu",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to drink",
+    "sentence": "この 薬を ___ ください。",
+    "english": "Please take this medicine.",
+    "answers": [
+      "飲んで"
+    ],
+    "options": [
+      "飲んだ",
+      "飲みます",
+      "飲まない",
+      "飲んで"
+    ],
+    "explanation": "句意：請吃這個藥。\n文法重點：〜てください → 此處需要て形「飲んで」（飲む的て形）。\n一類動詞的て形 / た形會依最後一個假名產生音便，例如「く -> いて」、「む -> んで」、「す -> して」。"
+  },
+  {
+    "id": "cloze:cloze:te-request-yomu",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to read",
+    "sentence": "この 本を ___ ください。",
+    "english": "Please read this book.",
+    "answers": [
+      "読んで"
+    ],
+    "options": [
+      "読んだ",
+      "読みます",
+      "読まない",
+      "読んで"
+    ],
+    "explanation": "句意：請讀這本書。\n文法重點：〜てください → 此處需要て形「読んで」（読む的て形）。\n一類動詞的て形 / た形會依最後一個假名產生音便，例如「く -> いて」、「む -> んで」、「す -> して」。"
+  },
+  {
+    "id": "cloze:cloze:te-request-miru",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to see, to watch, to look at",
+    "sentence": "この 写真を ___ ください。",
+    "english": "Please look at this photo.",
+    "answers": [
+      "見て"
+    ],
+    "options": [
+      "見た",
+      "見ます",
+      "見ない",
+      "見て"
+    ],
+    "explanation": "句意：請看這張照片。\n文法重點：〜てください → 此處需要て形「見て」（見る的て形）。\n二類動詞先去掉最後的「る」，再接上て形需要的語尾。"
+  },
+  {
+    "id": "cloze:cloze:te-request-kuru",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to come",
+    "sentence": "早く ___ ください。",
+    "english": "Please come quickly.",
+    "answers": [
+      "来て"
+    ],
+    "options": [
+      "来た",
+      "来ます",
+      "来ない",
+      "来て"
+    ],
+    "explanation": "句意：請快點來。\n文法重點：〜てください → 此處需要て形「来て」（来る的て形）。\n三類動詞是不規則變化，要直接記住「する / 来る」以及「名詞 + する」的形式。"
+  },
+  {
+    "id": "cloze:cloze:te-request-akeru-window",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to open",
+    "sentence": "窓を ___ ください。",
+    "english": "Please open the window.",
+    "answers": [
+      "開けて"
+    ],
+    "options": [
+      "開けて",
+      "開けた",
+      "開けます",
+      "開けない"
+    ],
+    "explanation": "句意：請打開窗戶。\n文法重點：〜てください → 此處需要て形「開けて」（開ける的て形）。\n二類動詞先去掉最後的「る」，再接上て形需要的語尾。"
+  },
+  {
+    "id": "cloze:cloze:te-request-kasu-pen",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to lend",
+    "sentence": "ペンを ___ ください。",
+    "english": "Please lend me your pen.",
+    "answers": [
+      "貸して"
+    ],
+    "options": [
+      "貸します",
+      "貸さない",
+      "貸して",
+      "貸した"
+    ],
+    "explanation": "句意：請借我筆。\n文法重點：〜てください → 此處需要て形「貸して」（貸す的て形）。\n一類動詞的て形 / た形會依最後一個假名產生音便，例如「く -> いて」、「む -> んで」、「す -> して」。"
+  },
+  {
+    "id": "cloze:cloze:te-request-taberu",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜てください",
+    "meaning": "to eat",
+    "sentence": "ご飯を いっぱい ___ ください。",
+    "english": "Please eat plenty of rice.",
+    "answers": [
+      "食べて"
+    ],
+    "options": [
+      "食べた",
+      "食べます",
+      "食べない",
+      "食べて"
+    ],
+    "explanation": "句意：請多吃一點飯。\n文法重點：〜てください → 此處需要て形「食べて」（食べる的て形）。\n二類動詞先去掉最後的「る」，再接上て形需要的語尾。"
+  },
+  {
+    "id": "cloze:cloze:tai-nomu-water",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to drink",
+    "sentence": "つめたい 水を ___ です。",
+    "english": "I want to drink some cold water.",
+    "answers": [
+      "飲みたい"
+    ],
+    "options": [
+      "飲んだ",
+      "飲んで",
+      "飲みたい",
+      "飲みます"
+    ],
+    "explanation": "句意：想喝冰水。\n文法重點：〜たいです → 此處需要願望・たい形「飲みたい」（飲む的願望・たい形）。\n願望形（〜たい）等於ます形把「ます」換成「たい」：書く -> 書きたい、食べる -> 食べたい、する -> したい。"
+  },
+  {
+    "id": "cloze:cloze:tai-iku-japan",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to go",
+    "sentence": "夏休みに 日本へ ___ です。",
+    "english": "I want to go to Japan during summer vacation.",
+    "answers": [
+      "行きたい"
+    ],
+    "options": [
+      "行きます",
+      "行った",
+      "行って",
+      "行きたい"
+    ],
+    "explanation": "句意：暑假想去日本。\n文法重點：〜たいです → 此處需要願望・たい形「行きたい」（行く的願望・たい形）。\n願望形（〜たい）等於ます形把「ます」換成「たい」：書く -> 書きたい、食べる -> 食べたい、する -> したい。"
+  },
+  {
+    "id": "cloze:cloze:tai-taberu-ramen",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to eat",
+    "sentence": "今日は ラーメンが ___ です。",
+    "english": "Today I feel like eating ramen.",
+    "answers": [
+      "食べたい"
+    ],
+    "options": [
+      "食べて",
+      "食べたい",
+      "食べます",
+      "食べた"
+    ],
+    "explanation": "句意：今天想吃拉麵。\n文法重點：〜たいです → 此處需要願望・たい形「食べたい」（食べる的願望・たい形）。\n二類動詞先去掉最後的「る」，再接上願望・たい形需要的語尾。"
+  },
+  {
+    "id": "cloze:cloze:tai-au-friend",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to meet",
+    "sentence": "国の 友達に ___ です。",
+    "english": "I want to see my friends back home.",
+    "answers": [
+      "会いたい"
+    ],
+    "options": [
+      "会います",
+      "会った",
+      "会って",
+      "会いたい"
+    ],
+    "explanation": "句意：想見家鄉的朋友。\n文法重點：〜たいです → 此處需要願望・たい形「会いたい」（会う的願望・たい形）。\n願望形（〜たい）等於ます形把「ます」換成「たい」：書く -> 書きたい、食べる -> 食べたい、する -> したい。"
+  },
+  {
+    "id": "cloze:cloze:tai-kaeru-home",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to go back, to return home",
+    "sentence": "もう ___ です。",
+    "english": "I already want to go home.",
+    "answers": [
+      "帰りたい"
+    ],
+    "options": [
+      "帰って",
+      "帰りたい",
+      "帰ります",
+      "帰った"
+    ],
+    "explanation": "句意：已經想回家了。\n文法重點：〜たいです → 此處需要願望・たい形「帰りたい」（帰る的願望・たい形）。\n願望形（〜たい）等於ます形把「ます」換成「たい」：書く -> 書きたい、食べる -> 食べたい、する -> したい。"
+  },
+  {
+    "id": "cloze:cloze:tai-benkyo",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to study",
+    "sentence": "もっと 日本語を ___ です。",
+    "english": "I want to study Japanese more.",
+    "answers": [
+      "勉強したい"
+    ],
+    "options": [
+      "勉強した",
+      "勉強して",
+      "勉強したい",
+      "勉強します"
+    ],
+    "explanation": "句意：想更深入學日文。\n文法重點：〜たいです → 此處需要願望・たい形「勉強したい」（勉強する的願望・たい形）。\n三類動詞是不規則變化，要直接記住「する / 来る」以及「名詞 + する」的形式。"
+  },
+  {
+    "id": "cloze:cloze:tai-miru-movie",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to see, to watch, to look at",
+    "sentence": "新しい 映画を ___ です。",
+    "english": "I want to watch the new movie.",
+    "answers": [
+      "見たい"
+    ],
+    "options": [
+      "見た",
+      "見て",
+      "見たい",
+      "見ます"
+    ],
+    "explanation": "句意：想看新電影。\n文法重點：〜たいです → 此處需要願望・たい形「見たい」（見る的願望・たい形）。\n二類動詞先去掉最後的「る」，再接上願望・たい形需要的語尾。"
+  },
+  {
+    "id": "cloze:cloze:tai-hanasu",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to speak, to talk",
+    "sentence": "もう少し ___ です。",
+    "english": "I want to talk a little more.",
+    "answers": [
+      "話したい"
+    ],
+    "options": [
+      "話して",
+      "話したい",
+      "話します",
+      "話した"
+    ],
+    "explanation": "句意：想再多說一點。\n文法重點：〜たいです → 此處需要願望・たい形「話したい」（話す的願望・たい形）。\n願望形（〜たい）等於ます形把「ます」換成「たい」：書く -> 書きたい、食べる -> 食べたい、する -> したい。"
+  },
+  {
+    "id": "cloze:cloze:tai-kau-book",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to buy",
+    "sentence": "あの 本を ___ です。",
+    "english": "I want to buy that book.",
+    "answers": [
+      "買いたい"
+    ],
+    "options": [
+      "買います",
+      "買った",
+      "買って",
+      "買いたい"
+    ],
+    "explanation": "句意：想買那本書。\n文法重點：〜たいです → 此處需要願望・たい形「買いたい」（買う的願望・たい形）。\n願望形（〜たい）等於ます形把「ます」換成「たい」：書く -> 書きたい、食べる -> 食べたい、する -> したい。"
+  },
+  {
+    "id": "cloze:cloze:tai-suru-tennis",
+    "category": "cloze",
+    "level": "N5",
+    "pattern": "文中変化・〜たいです",
+    "meaning": "to do",
+    "sentence": "週末に テニスを ___ です。",
+    "english": "I want to play tennis on the weekend.",
+    "answers": [
+      "したい"
+    ],
+    "options": [
+      "します",
+      "した",
+      "して",
+      "したい"
+    ],
+    "explanation": "句意：週末想打網球。\n文法重點：〜たいです → 此處需要願望・たい形「したい」（する的願望・たい形）。\n三類動詞是不規則變化，要直接記住「する / 来る」以及「名詞 + する」的形式。"
+  }
+]

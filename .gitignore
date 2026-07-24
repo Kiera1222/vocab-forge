@@ -25,6 +25,7 @@
 *.pem
 scripts/.translation-cache.json
 scripts/.data-cache
+.cache
 
 # debug
 npm-debug.log*

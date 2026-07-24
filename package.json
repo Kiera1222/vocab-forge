@@ -13,8 +13,10 @@
     "vocab:ar-la": "node scripts/build-ar-la-vocab.mjs",
     "vocab:russian": "node scripts/build-russian-vocab.mjs",
     "vocab:de-phrases": "node scripts/build-german-phrases.mjs",
+    "phrases:filter": "node scripts/filter-vocab-phrases.mjs",
     "vocab:ja-grammar": "node scripts/build-japanese-grammar.mjs",
-    "grammar:validate": "node scripts/validate-grammar.mjs"
+    "grammar:validate": "node scripts/validate-grammar.mjs",
+    "challenge:import": "node scripts/import-jabiko-challenge.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",

@@ -12,6 +12,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { isVocabTranslationLike } from "./phrase-filter.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
@@ -339,11 +340,8 @@ function blankableIndexes(tokens) {
 function makeCloze(tokens, blankIdxs) {
   const answers = blankIdxs.map((i) => tokens[i]);
   const sentenceTokens = tokens.map((t, i) => (blankIdxs.includes(i) ? "___" : t));
-  let sentenceDe = sentenceTokens.join(" ");
-  // Prefer a full-sentence frame when the source is a bare phrase.
-  if (!/[.!?]$/.test(sentenceDe) && tokens.length <= 10) {
-    sentenceDe = `Wie sagt man? „${sentenceDe}.“`;
-  }
+  const sentenceDe = sentenceTokens.join(" ");
+  if (!/[.!?]$/.test(sentenceDe)) return null;
   return { sentenceDe, answers };
 }
 
@@ -356,14 +354,16 @@ function clozeVariants(phrase, maxVariants = 4) {
   const variants = [];
   // single blanks
   for (const i of idxs) {
-    variants.push(makeCloze(tokens, [i]));
+    const variant = makeCloze(tokens, [i]);
+    if (variant) variants.push(variant);
     if (variants.length >= maxVariants) return variants;
   }
   // double blanks
   for (let a = 0; a < idxs.length; a++) {
     for (let b = a + 1; b < idxs.length; b++) {
       if (idxs[b] - idxs[a] > 4) continue;
-      variants.push(makeCloze(tokens, [idxs[a], idxs[b]]));
+      const variant = makeCloze(tokens, [idxs[a], idxs[b]]);
+      if (variant) variants.push(variant);
       if (variants.length >= maxVariants) return variants;
     }
   }
@@ -502,24 +502,42 @@ function buildBank() {
       const toks = tokenize(ex.de);
       const idxs = blankableIndexes(toks);
       if (idxs.length === 0) continue;
-      variants.unshift({
-        ...makeCloze(toks, [idxs[0]]),
-        englishOverride: ex.en || item.english,
-      });
-      if (idxs.length > 1) {
+      const single = makeCloze(toks, [idxs[0]]);
+      if (single) {
         variants.unshift({
-          ...makeCloze(toks, idxs.slice(0, 2)),
+          ...single,
           englishOverride: ex.en || item.english,
         });
+      }
+      if (idxs.length > 1) {
+        const double = makeCloze(toks, idxs.slice(0, 2));
+        if (double) {
+          variants.unshift({
+            ...double,
+            englishOverride: ex.en || item.english,
+          });
+        }
       }
     }
 
     const seen = new Set();
     item.variants = variants.filter((v) => {
-      if (!v.answers?.length || v.answers.length > 2) return false;
+      if (!v?.sentenceDe || !v.answers?.length || v.answers.length > 2) {
+        return false;
+      }
       if (!v.answers.every((a) => a && a !== "___" && a.length >= 2)) return false;
       const blanks = (v.sentenceDe.match(/___/g) || []).length;
       if (blanks < 1 || blanks > 2 || blanks !== v.answers.length) return false;
+      if (
+        isVocabTranslationLike({
+          phrase: item.phrase,
+          sentenceDe: v.sentenceDe,
+          english: v.englishOverride || item.english,
+          answers: v.answers,
+        })
+      ) {
+        return false;
+      }
       const k = v.sentenceDe + "|" + v.answers.join("|");
       if (seen.has(k)) return false;
       seen.add(k);
@@ -567,8 +585,8 @@ function buildBank() {
     }
     console.log(`${level}: ${byLevel[level].length} (target ${target})`);
     if (byLevel[level].length < target) {
-      throw new Error(
-        `Could not fill ${level}: ${byLevel[level].length} < ${target}. Add more sources.`
+      console.warn(
+        `Warning: ${level} only has ${byLevel[level].length}/${target} phrase items after filtering vocab-like entries.`
       );
     }
   }

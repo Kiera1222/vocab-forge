@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "exam-context:n1-text-tadashi",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "however / but with a condition",
+    "sentence": "本制度は原則として全社員が利用できる。___、試用期間中の社員は対象外とする。",
+    "english": "In principle, this system is available to all employees. However, employees in their probationary period are excluded.",
+    "answers": [
+      "ただし"
+    ],
+    "options": [
+      "ただし",
+      "なお",
+      "もっとも",
+      "とはいえ"
+    ],
+    "explanation": "四個都是「附加／補述」類接續，但語感不同：「ただし」明確加上「但有條件／例外」（如規章、契約常用）；「なお」是「另外、附帶一提」（補充資訊，無條件性）；「もっとも」是「不過、話雖如此」（含個人保留）；「とはいえ」是「雖說如此」（承認前句的讓步）。本句正式制度條文式地加上例外，最對的是「ただし」。"
+  },
+  {
+    "id": "exam-context:n1-text-nimokakawarazu",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "despite... / even though...",
+    "sentence": "事前に何度も確認した。___、当日になって計画に不備があると分かった。",
+    "english": "I double-checked beforehand many times, yet on the day itself the plan turned out to have flaws.",
+    "answers": [
+      "にもかかわらず"
+    ],
+    "options": [
+      "にもかかわらず",
+      "それどころか",
+      "もっとも",
+      "すなわち"
+    ],
+    "explanation": "「(...)にもかかわらず」表示「儘管 A 卻 B」（強烈逆接）。「それどころか」是「不僅如此甚至更...」；「もっとも」是補加限制條件；「すなわち」是換言。"
+  },
+  {
+    "id": "exam-context:n1-text-mottomo",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "that said, however",
+    "sentence": "この機能は非常に便利だ。___、使いこなすには多少の慣れが必要だ。",
+    "english": "This feature is very convenient. That said, mastering it does take some getting used to.",
+    "answers": [
+      "もっとも"
+    ],
+    "options": [
+      "もっとも",
+      "それゆえ",
+      "なお",
+      "ひいては"
+    ],
+    "explanation": "「もっとも」承認前句後追加例外或限制條件（≒ ただし）。「それゆえ」是因果（形式語）；「なお」是補充；「ひいては」是「進而、由此延伸」。"
+  },
+  {
+    "id": "exam-context:n1-text-kaette",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "on the contrary, instead",
+    "sentence": "彼を励まそうと声をかけた。___、本人を傷つけてしまった。",
+    "english": "I spoke up to encourage him out of goodwill, but ended up hurting him instead.",
+    "answers": [
+      "かえって"
+    ],
+    "options": [
+      "かえって",
+      "したがって",
+      "それゆえ",
+      "なお"
+    ],
+    "explanation": "「かえって」表示「結果與意圖／預期相反」。「したがって」「それゆえ」都是因果（順方向），與本句的「反向結果」不符；「なお」是補述。"
+  },
+  {
+    "id": "exam-context:text-mottomo-shinseido",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "that said, however",
+    "sentence": "新制度により、申請手続きは大幅に簡略化された。利用者からも、以前より分かりやすいという声が多い。___、初回登録には本人確認が必要で、まったく手間がかからないわけではない。",
+    "english": "Under the new system, the application procedure has been greatly simplified. Users, too, often report that it is easier to understand than before. That said, initial registration requires identity verification, so it is not entirely without effort.",
+    "answers": [
+      "もっとも"
+    ],
+    "options": [
+      "もっとも",
+      "したがって",
+      "それどころか",
+      "そのうえ"
+    ],
+    "explanation": "「もっとも」用來承認前文後補上限制或例外。「したがって」是結論；「それどころか」是強烈反轉；「そのうえ」是追加同方向資訊。"
+  },
+  {
+    "id": "exam-context:text-towaie-chosa",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "that said",
+    "sentence": "今回の調査では、回答率が前年より八ポイント上昇した。担当部署は改善の効果が出始めたと見ている。___、対象者全体の半数には届いておらず、結果の解釈には注意が必要だ。",
+    "english": "In this survey, the response rate rose eight points from the previous year. The department in charge sees this as a sign that the improvements are starting to take effect. That said, it still hasn't reached half of all those targeted, so the results must be interpreted with caution.",
+    "answers": [
+      "とはいえ"
+    ],
+    "options": [
+      "とはいえ",
+      "その結果",
+      "まして",
+      "それどころか"
+    ],
+    "explanation": "「とはいえ」承接前文正面內容，再提出保留或限制。「その結果」是因果結果；「まして」是遞進比較；「それどころか」是強烈反轉，與本句僅作保留的語氣不符。"
+  },
+  {
+    "id": "exam-context:text-kaette-shiryo",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "on the contrary",
+    "sentence": "説明を丁寧にしようとして、担当者は資料に多くの補足を加えた。情報量は増えたものの、中心となる論点が見えにくくなった。___、参加者からは「前より分かりにくい」との声も出た。",
+    "english": "In an effort to make the explanation more thorough, the person in charge added many supplementary notes to the materials. Although the amount of information increased, the central point became harder to see. On the contrary, some participants even said it was \"harder to understand than before.\"",
+    "answers": [
+      "かえって"
+    ],
+    "options": [
+      "かえって",
+      "したがって",
+      "加えて",
+      "同時に"
+    ],
+    "explanation": "「かえって」表示結果與原本意圖或預期相反。「したがって」是順向結論；「加えて」是追加同方向資訊；「同時に」表示並行。"
+  },
+  {
+    "id": "exam-context:reinforce-context-tomosureba-1",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "tends to, is apt to",
+    "sentence": "新しい制度を導入すると、目的ばかりが強調される。___ 、現場の負担は見落とされがちだ。",
+    "english": "When a new system is introduced, only its aims tend to be emphasized, while the burden on the front line is apt to be overlooked.",
+    "answers": [
+      "ともすれば"
+    ],
+    "options": [
+      "ともすれば",
+      "もっとも",
+      "それに対して",
+      "したがって"
+    ],
+    "explanation": "「ともすれば」表示「動不動、往往容易」往某方向倒，後句常配「～がち／～やすい」，此處正接「見落とされがちだ」。「もっとも」是補加限制；「それに対して」是對照；「したがって」是因果結論，皆不與「がち」連動。"
+  },
+  {
+    "id": "exam-context:reinforce-context-tomosureba-2",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "tends to, is apt to",
+    "sentence": "専門家同士の議論は、内容が高度になるほど一般の人には伝わりにくくなる。___ 、説明は内輪向けの言葉に偏りやすい。",
+    "english": "The more advanced the content of a discussion among experts becomes, the harder it is to convey to the general public, and the explanation tends to lean toward insider jargon.",
+    "answers": [
+      "ともすれば"
+    ],
+    "options": [
+      "ともすれば",
+      "とはいえ",
+      "一方で",
+      "なお"
+    ],
+    "explanation": "「ともすれば」表示不留意便容易往某方向倒的傾向，後句配「～やすい」，此處接「偏りやすい」最自然。「とはいえ」是讓步；「一方で」是對照另一面；「なお」是補述，皆不與「やすい」連動。"
+  },
+  {
+    "id": "exam-context:reinforce-adv-towaie",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "that said, even so",
+    "sentence": "彼はこの工程を十年担当してきたベテランだ。___、長く触れていない旧型の設備となれば、操作に手間取ることもある。",
+    "english": "He is a veteran who has been in charge of this process for ten years. That said, when it comes to old-model equipment he hasn't touched in a long time, he can still fumble with the controls.",
+    "answers": [
+      "とはいえ"
+    ],
+    "options": [
+      "とはいえ",
+      "それどころか",
+      "そのうえ",
+      "だからこそ"
+    ],
+    "explanation": "「とはいえ」先承認前句（十年老手），再筆鋒一轉提出保留（舊設備仍會卡手）。「それどころか」是「別說如此，反而更…」（強烈反轉遞進）；「そのうえ」是「而且…」（同方向追加）；「だからこそ」是「正因如此才…」（強化因果）。本句僅是「承認後讓步」，唯「とはいえ」吻合。"
+  },
+  {
+    "id": "exam-context:n1-context-teshikarubeki",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "ought to / should rightly be so",
+    "sentence": "これだけ長年会社に貢献してきた社員なのだから、それ相応の待遇が与えられ___。それなのに、彼の処遇は新人と何ら変わらなかった。",
+    "english": "Since this is an employee who has contributed to the company for so many years, he ought to be given commensurate treatment. And yet, his treatment was no different from that of a new hire.",
+    "answers": [
+      "てしかるべきだ"
+    ],
+    "options": [
+      "てしかるべきだ",
+      "るべくもない",
+      "ようがない",
+      "ないとも限らない"
+    ],
+    "explanation": "正解「てしかるべきだ」表「照道理本應如此才對」，與前句「貢獻多年所以理當有相稱待遇」相扣，並讓後句「それなのに」的轉折成立。「るべくもない」表「根本無從、不可能（想像るべくもない）」，意指連可能性都沒有，套在「待遇が与えられ」會變成「根本不可能被給予」，與後句「それなのに（卻沒給）」的應然落差語意矛盾，不成立。「ようがない」表「無從、沒辦法（連絡しようがない）」，是手段上的無計可施，無法承接「按理應給」的應然判斷。「ないとも限らない」表「也未必不會、難說不會」，是對可能性的保留，無法表達「理當如此」的應然斷定，故僅一解成立。"
+  },
+  {
+    "id": "exam-context:n1-context-subeganai",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "there is no way / no means (to do)",
+    "sentence": "彼は何も告げずに姿を消し、携帯も解約してしまった。今となっては、彼の居場所を知る___。",
+    "english": "He vanished without a word and even cancelled his phone. At this point, there is no way to find out where he is.",
+    "answers": [
+      "すべがない"
+    ],
+    "options": [
+      "すべがない",
+      "きらいがある",
+      "おそれがある",
+      "までもない"
+    ],
+    "explanation": "正解「すべがない」（術がない）表「沒有任何手段、無從……」，正合「線索全斷、無從得知其下落」。「きらいがある」表「有……的不良傾向（言いすぎるきらいがある）」，主語須是某種習性傾向，接「居場所を知る」語意完全不通。「おそれがある」表「有……（壞事發生）的可能性／危險」，但句中要表達的是「無從得知」而非「可能會得知」，方向相反。「までもない」表「用不著、沒必要……（言うまでもない）」，意味事情顯而易見不需做，與「想知道卻無從得知」的處境矛盾，故僅一解成立。"
+  },
+  {
+    "id": "exam-context:n1-context-tokoroka",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "far from…; not only not…, but on the contrary",
+    "sentence": "あれだけ練習を重ねたのに、本番では実力を出し切れなかった。優勝___、予選を通過することすらできなかったのだ。",
+    "english": "Despite having practiced over and over, he couldn't fully bring out his ability on the day. Far from winning the title, he couldn't even get through the preliminaries.",
+    "answers": [
+      "どころか"
+    ],
+    "options": [
+      "どころか",
+      "にもまして",
+      "もさることながら",
+      "といえども"
+    ],
+    "explanation": "正解「どころか」：「優勝どころか、予選を通過することすらできなかった」由高目標跌到連最低關卡都過不了，配合「すら」形成強烈遞降對比，完全自然。干擾「にもまして」：表「比…更加」，「優勝にもまして」會變成比奪冠更甚的程度，與後句「連預選都沒過」的下墜方向相反，不成立。干擾「もさることながら」：表「…自不待言，更…」，前後皆須成立並列，但此處前項「優勝」並未發生、且後句是相反的失敗，語意崩壞。干擾「といえども」：表「即使…也」需前項為可成立的讓步條件，「優勝といえども」會變成「即便是奪冠也…」，與「連預選都沒過」的事實衝突，不成立。"
+  },
+  {
+    "id": "exam-context:n1-context-woiikotoni",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "taking advantage of (a favorable situation or another's lapse/goodwill) to do as one pleases",
+    "sentence": "部長が長期出張で不在なの___、彼は毎日定時前に会社を抜け出している。周りの社員も、もう誰も注意しようとしない。",
+    "english": "With the boss away on a long business trip, he slips out of the office early every day, and the people around him no longer bother to stop him.",
+    "answers": [
+      "をいいことに"
+    ],
+    "options": [
+      "をいいことに",
+      "を抜きにして",
+      "をものともせず",
+      "をきっかけに"
+    ],
+    "explanation": "正解「をいいことに」表示利用『部長不在』這個對自己有利的可乘之機而恣意妄為（提早溜走），與後句『毎日抜け出している』的負面放任行為完全吻合，是唯一成立解。「を抜きにして」意為『撇開～不談／排除～』，部長不在不是被『排除在外』的話題或條件，語意不通。「をものともせず」表示『不畏懼、不把～當回事而克服困難』，後接的應是積極正面的奮鬥，而非偷溜，語境矛盾。「をきっかけに」表示『以～為契機（開始某事）』，但偷溜是反覆的既成行為、且帶負面利用意味，無法只用中性的『契機』來鎖定此處『鑽空子』的語感，代入後缺少利用他人不在的貶義，不成立。"
+  },
+  {
+    "id": "exam-context:n1-context-temade",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "going so far as to (an extreme, excessive degree) in exchange for something",
+    "sentence": "健康を犠牲にし___、出世したいとは思わない。多少収入が下がっても、家族と過ごす時間のほうがずっと大切だ。",
+    "english": "The speaker says that even if income drops somewhat, time spent with family matters more, and he isn't willing to trade his health for a promotion.",
+    "answers": [
+      "てまで"
+    ],
+    "options": [
+      "てまで",
+      "ながらも",
+      "たうえで",
+      "つつ"
+    ],
+    "explanation": "正解「てまで」表示『甚至不惜犧牲健康到那種地步』來換取升遷，後句『そうは思わない』正是對這種極端代價的否定，前後語意嚴密相扣，是唯一解。「ながらも」表示『雖然～卻』的逆接，『雖犧牲健康卻不想出世』因果倒錯、語意不通。「たうえで」意為『在做完～之後（再做下一步）』，把犧牲健康當成升遷前的正常程序，與後文的否定與重視家人完全矛盾。「つつ」表示『一邊～一邊／儘管～』的同時或逆接，無法表達『不惜付出極端代價』的強調語感，代入後語意鬆散且與後句的拒絕不銜接。"
+  },
+  {
+    "id": "exam-context:n1-context-bakarini",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "simply because (of one cause), resulting in a bad outcome",
+    "sentence": "契約書の数字を一つ見間違えた___、会社に多大な損害を与えてしまった。たった一文字の確認を怠ったことが、こんな事態を招くとは。",
+    "english": "Simply because he misread a single number on the contract, he caused the company enormous losses; the speaker regrets that neglecting to check one character led to this situation.",
+    "answers": [
+      "ばかりに"
+    ],
+    "options": [
+      "ばかりに",
+      "とあって",
+      "がてら",
+      "ものの"
+    ],
+    "explanation": "正解「ばかりに」表示『就只因為看錯一個數字』這個唯一原因，導致了『給公司造成重大損失』這個不好的結果，後句的懊悔語氣（こんな事態を招くとは）也強化了這層『因小失大』的負面因果，是唯一解。「とあって」表示『因為處於～的特殊狀況（故順理成章出現某現象）』，多用於說明客觀情勢下的自然反應，不適合表達『因一時失誤而釀成惡果』的個人懊悔因果。「がてら」表示『順便、藉做某事的機會』，與『看錯數字導致損失』毫無順帶關係，語意完全不合。「ものの」是逆接『雖然～但是』，前句的失誤與後句的損失是順接因果而非轉折，代入後語意矛盾。"
+  },
+  {
+    "id": "exam-context:n1-context-tewahabakaranai",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "to say/do (openly) without the slightest hesitation; brazenly",
+    "sentence": "新人の彼は、まだ実績がほとんどないにもかかわらず、いずれ社長になると公言___。周囲はその大胆さにあきれている。",
+    "english": "Although the newcomer has almost no track record, he brazenly declares in front of everyone that he will become president one day.",
+    "answers": [
+      "してはばからない"
+    ],
+    "options": [
+      "してはばからない",
+      "しかねている",
+      "するにはあたらない",
+      "するべくもない"
+    ],
+    "explanation": "正解「してはばからない」表示毫不顧忌、毫無顧慮地公然把「將來要當社長」這種大話說出口，正好對應後句『周圍對其大膽感到傻眼』。干擾「しかねている」意為猶豫難以做到，但他明明已經『公言』出口，與情境矛盾；「するにはあたらない」意為用不著、不值得這麼做，是評價建議語氣，與『公言』這個既成事實不搭；「するべくもない」意為根本無從、不可能做到，但他確實說出口了，語意完全相反。只有「してはばからない」成立。"
+  },
+  {
+    "id": "exam-context:n1-context-kurainara",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "rather than (sink to such an undesirable state), it's better to…",
+    "sentence": "条件をすべて飲まされて屈辱的な契約を結ぶ___、この交渉は決裂させたほうがましだ。社長はそう言い切った。",
+    "english": "The president declared flatly that, rather than being forced to accept every condition and sign a humiliating contract, it would be better to let these negotiations break down.",
+    "answers": [
+      "くらいなら"
+    ],
+    "options": [
+      "くらいなら",
+      "ばかりに",
+      "とあって",
+      "が早いか"
+    ],
+    "explanation": "正解「くらいなら」表示『與其落到簽屈辱合約那種地步，還不如讓談判破裂』，正好呼應後句『～ほうがましだ（還比較好）』的對比結構。干擾「ばかりに」表示『就只因為…導致壞結果』，是因果，但句中是兩種選擇的取捨，並非『因為簽約所以…』；「とあって」表示『正因為是…這種特殊情況（所以）』，後接的應是隨之而來的反應，與『～ほうがましだ』的取捨不合；「が早いか」表示『一…就立刻…』的時間先後，與屈辱簽約並無『緊接著發生』的關係。只有「くらいなら」與「ましだ」呼應成立。"
+  },
+  {
+    "id": "exam-context:n1-context-nikagittakotodewanai",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "is not limited to… (not just this time / not just this one is like this)",
+    "sentence": "残業が深夜まで及ぶのは、今月___。一年を通して、この部署はずっと人手不足のままなのだ。",
+    "english": "Overtime running until late at night isn't something that only happens this month; this department has been short-staffed all year long.",
+    "answers": [
+      "に限ったことではない"
+    ],
+    "options": [
+      "に限ったことではない",
+      "をおいてほかにない",
+      "に越したことはない",
+      "ならまだしも"
+    ],
+    "explanation": "正解「に限ったことではない」表示『加班到深夜並非只有這個月才如此』，正好對應後句『一整年都人手不足』所揭示的長期常態。干擾「をおいてほかにない」意為『除此之外別無其他、非它莫屬』，是唯一最佳的肯定評價，與『長期都這樣』的語意相反；「に越したことはない」意為『最好是…、再好不過』，是表願望的慣用語，前接深夜加班這種負面事態完全不通；「ならまだしも」意為『如果是…的話倒還說得過去（但…）』，需與對比的後句搭配，但後句並非『但…更糟』的轉折評價、而是說明全年人手不足的常態，前後接不上。只有「に限ったことではない」成立。"
+  },
+  {
+    "id": "exam-context:n1-context-ngatameni",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "in order to…, with the aim of…",
+    "sentence": "彼は長年温めてきた自らの仮説を証明せ ___ 、何年もの間、寝る間も惜しんで実験を重ねてきた。その執念には誰もが舌を巻いた。",
+    "english": "For years he repeated experiments without sleep, all in order to prove the hypothesis he had long been developing; that dedication left everyone in awe.",
+    "answers": [
+      "んがために"
+    ],
+    "options": [
+      "んがために",
+      "んがための",
+      "るがために",
+      "んがためで"
+    ],
+    "explanation": "正解是「んがために」。「動詞未然形＋んがために」是書面語的強烈目的表現，意為『為了…而』，此處『為了證明假說』而長年實驗，目的與行動相符，後接逗號帶出主句，接續與語意皆成立。「んがための」是連體形，後須接名詞，但空格後是『、何年もの間』的主句結構，後面沒有名詞可修飾，接續不成立。「るがために」誤把前接形態當成辭書形，「証明する」的未然形是「証明せ」、不接「る」，「証明せるがために」形態錯誤。「んがためで」把「に」誤成「で」，「〜んがためで、」不成立，目的表現固定為「んがために」而非「んがためで」。四者形態相近，只有「んがために」前接、後續都正確。"
+  },
+  {
+    "id": "exam-context:n1-context-toattewa",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "since it's a situation where…, then of course…",
+    "sentence": "日頃から目をかけてくださる恩師が、わざわざ遠方から訪ねて来た ___ 、こちらも仕事を放り出してでも最大限のもてなしをしないわけにはいかない。",
+    "english": "Since my mentor, who always looks out for me, has traveled all this way to visit, I too have no choice but to drop my work and offer the utmost hospitality.",
+    "answers": [
+      "とあっては"
+    ],
+    "options": [
+      "とあっては",
+      "にひきかえ",
+      "ものを",
+      "ところを"
+    ],
+    "explanation": "正解是「とあっては」。「とあっては」承接一個既成的特殊情況，導出『在這種情況下當然必須…』的必然結論；恩師特地來訪這一事實，順理成章帶出『非好好款待不可』。「にひきかえ」表示前後反差對比，且需接名詞或の，『来たにひきかえ』接續與語意都不成立。「ものを」帶『明明…卻…』的責備或惋惜語氣，與『當然要盡力招待』的正向結論衝突。「ところを」多用於『（在您忙碌）之際』的客套或表動作被打斷，無法承接『特地來訪』而導出主動款待的結論。"
+  },
+  {
+    "id": "exam-context:n1-context-wohikaete",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "facing an upcoming…, with … drawing near",
+    "sentence": "いよいよ来週に卒業式 ___ 、生徒たちは式の練習や教室の飾りつけに追われ、慌ただしくも充実した毎日を送っている。",
+    "english": "With graduation finally coming next week, the students are busy rehearsing for the ceremony and decorating the classroom, spending each day in a hectic but fulfilling way.",
+    "answers": [
+      "を控えて"
+    ],
+    "options": [
+      "を控えて",
+      "をもって",
+      "を経て",
+      "をおいて"
+    ],
+    "explanation": "正解是「を控えて」。「Nを控えて」表示重要事件迫近眼前，因而出現相應的準備與忙碌，與『下週就是典禮、學生忙著排練佈置』完全契合。「をもって」表示『以…（截止／憑藉）』，無法表達事件臨近所引發的忙碌。「を経て」意為『經過…之後』，但典禮尚未舉行，學生仍在準備階段，時序前後矛盾。「をおいて」意為『除了…之外（沒有別的）』，多接『〜をおいて他にない』，語意與臨近準備毫無關聯。"
+  },
+  {
+    "id": "exam-context:shitagatte-wk1-1",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "therefore, so (drawing a natural conclusion)",
+    "sentence": "先月実施した健康診断の結果、社員の三割以上に運動不足が原因とみられる数値の悪化が確認された。とりわけ長時間のデスクワークが続く部署で、その傾向が顕著であった。___、当社は来月より全社員を対象に、就業時間内の軽い運動を義務づけることを決定した。",
+    "english": "According to the results of last month's health checkups, more than 30% of employees showed worsening figures apparently caused by lack of exercise. This tendency was especially pronounced in departments with prolonged desk work. Therefore, our company has decided that, starting next month, all employees will be required to do light exercise during working hours.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "その一方で",
+      "ところが",
+      "なお"
+    ],
+    "explanation": "前文以體檢數據陳述「三成以上員工因運動不足導致數值惡化、久坐部署尤其明顯」這一客觀根據，後文「公司決定義務化就業時間內運動」正是針對該根據所推導出的對應決策，前後構成清楚的因果推論，故選表示順接結論的「したがって」。「なお」是「另外、附帶補充」，只能在主述完畢後追加一條與前文並列、可獨立成立的注意事項，它無法把前述數據當成前提去「據此導出某項決定」；本題後句並非旁支補充，而是由前文直接推得的結論，邏輯上接不起來，故「なお」不成立。「その一方で」是「另一方面」，需要前後並列兩件對照的事，但此處後句是順著前句往下推、並無對立的另一面，故不通。「ところが」是「然而」，用於與預期相反的逆接，但依數據惡化而要求員工運動完全是順理成章、毫無意外，與逆接語氣矛盾，故不成立。"
+  },
+  {
+    "id": "exam-context:shitagatte-wk1-2",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "therefore, so (drawing a natural conclusion)",
+    "sentence": "この橋は建設から五十年が経ち、老朽化が進んでいる。重い車両が繰り返し通れば、損傷がさらに早まる恐れがある。___、五トンを超える車両の通行は当面禁止することにした。",
+    "english": "This bridge is fifty years old and increasingly deteriorated. If heavy vehicles pass over it repeatedly, the damage risks worsening even faster. Therefore, we have decided to ban vehicles over five tons for the time being.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "ところが",
+      "その一方で",
+      "それどころか"
+    ],
+    "explanation": "前文以「橋已老化、重車反覆通行會加速損壞」作為客觀理由，後文導出「禁止五噸以上車輛通行」這個必然的決定，因果順向相承，故選「したがって」。「ところが」是「然而」，用於與預期相反的意外發展，但這項禁令正是順著前述風險而來、並非意外；「その一方で」是「另一方面」，需要有一件對比的事物，此處只有單向的因果、無對照面；「それどころか」是「豈止如此，反而更甚」，須承接前文的否定或負面陳述再加碼推進，與本句的決策語氣不合。"
+  },
+  {
+    "id": "exam-context:shitagatte-wk1-3",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "therefore, so (drawing a natural conclusion)",
+    "sentence": "このプラスチック容器は、規定の重量を一グラムでも超えると郵便料金の区分が一つ上がる。今回の容器は計測の結果、その上限をわずかに上回っていた。___、今回はより高い料金が適用される。",
+    "english": "For this plastic container, exceeding the specified weight by even one gram bumps the postage bracket up a level. When measured, this container came in slightly over that limit. Therefore, the higher postage will apply this time.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "その一方で",
+      "ところが",
+      "なお"
+    ],
+    "explanation": "前文先給出客觀規則「超重一公克郵資就升一級」，再給出量測事實「這次略微超過上限」，後文導出唯一且必然的結果「適用較高郵資」，是邏輯嚴密的順向因果，故選「したがって」。「なお」是「此外、補充說明」，只能用來追加一條與前文並列的補述，但此處後句不是補充資訊，而是由前兩句規則與事實推算出來的唯一結論，硬接「なお」會讓「結論」被當成「附帶補述」，邏輯不通。「その一方で」是「另一方面」，須有兩種並陳對照的情況，本句只有單線推論、無對照對象。「ところが」是「然而」，用於與預期相反的轉折，但超過上限就升級正是規則的當然結果、毫無意外，故不成立。"
+  },
+  {
+    "id": "exam-context:mottomo-wk1-1",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "that said, though (adding a reservation)",
+    "sentence": "新しい駅ができて、駅前は一気ににぎやかになった。___、夜の十時を過ぎると人通りは急に途絶えてしまうのだが。",
+    "english": "After the new station opened, the area in front of it grew lively all at once. That said, once it's past ten at night, the foot traffic suddenly dies out.",
+    "answers": [
+      "もっとも"
+    ],
+    "options": [
+      "もっとも",
+      "それゆえ",
+      "そのうえ",
+      "したがって"
+    ],
+    "explanation": "正解「もっとも」用來在前句肯定陳述（站前變熱鬧）之後，補上一個但書／例外（過了十點人潮就斷），語氣正是「話雖如此」，與句尾「〜のだが」的保留口吻相合。「それゆえ」是「因此」，導出順接結論，但後句不是熱鬧造成的結果而是相反現象，方向不通。「そのうえ」是「而且」，要追加同方向（更熱鬧）的內容，但後句講的是冷清、方向相反，不成立。「したがって」也是「因此」的順接結論，後句並非前句的邏輯結果，故不通。"
+  },
+  {
+    "id": "exam-context:mottomo-wk1-2",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "that said, though (adding a reservation)",
+    "sentence": "この辞書は語釈が丁寧で、用例も豊富だと評判だ。___、私が引きたい新語はほとんど載っていなかったが。",
+    "english": "This dictionary has long been praised for its careful definitions and abundant example sentences. That said, hardly any of the new words I wanted to look up were included.",
+    "answers": [
+      "もっとも"
+    ],
+    "options": [
+      "もっとも",
+      "それどころか",
+      "そのうえ",
+      "それゆえ"
+    ],
+    "explanation": "正解「もっとも」用在「釋義細膩、例句豐富、廣受好評」這一肯定陳述後，對前句加上一句但書（對我而言想查的新詞幾乎沒收錄），是典型『話雖如此、不過』的保留／例外語氣；句尾的「〜載っていなかったが」以終助詞「が」收成輕描淡寫的補充保留，正與もっとも相呼應。「それどころか」是『豈止、不僅如此（反而更…）』，需把前句往同方向加碼推進，但後句並未把「好評」推得更誇張，反而是承認一個與好評相左的不足，方向相反，故不通。「そのうえ」是『而且』，追加同向優點，但後句講的是缺點（新詞沒收錄）、非再添一項好處，方向不合。「それゆえ」是『因此』，導出順接因果，須使後句為前句的邏輯結果；然而『釋義細膩、例句豐富、廣受好評』絕不會「因此」導致『我想查的新詞沒收錄』——收不收新詞與釋義品質無因果關係，後句反而是與好評矛盾的轉折保留，套上「それゆえ」會變成不成立的因果，故不通。"
+  },
+  {
+    "id": "exam-context:mottomo-wk1-3",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "that said, though (adding a reservation)",
+    "sentence": "この保険は手続きがとても簡単で、ネットだけで加入が完結し、書類の郵送も一切いらない。___、補償が始まるのは申し込みの翌月一日からなので、その点だけは気をつけてほしい。",
+    "english": "This insurance is very simple to sign up for — you can complete enrollment entirely online, with no need to mail any documents at all. That said, since coverage doesn't begin until the first of the month after you apply, please be careful about that one point.",
+    "answers": [
+      "もっとも"
+    ],
+    "options": [
+      "もっとも",
+      "そのうえ",
+      "それゆえ",
+      "それどころか"
+    ],
+    "explanation": "正解「もっとも」在「手續簡單、純線上即可投保、連郵寄都免」這串一面倒的肯定陳述後，補上一個須留意的但書（保障要等次月一號才生效），正是「話雖如此」式的保留口吻，與後句「気をつけてほしい」相合。「そのうえ」是「而且」，要再追加一個同向優點，但後句是要當心的限制、非優點，方向相反。「それゆえ」是「因此」，導出順接結論，但生效時間限制並非手續簡單的邏輯結果，不通。「それどころか」是「豈止」，要把前句往更強的同方向推進，但後句並非更勁爆的好處、而是潑冷水般的注意事項，故不成立。"
+  },
+  {
+    "id": "exam-context:kaette-wk2-1",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "on the contrary; the opposite of what was expected",
+    "sentence": "部屋を片付ければ気分も晴れるだろうと、休日に思い切って大掃除をした。ところが慣れない作業で腰を痛め、その日は一歩も動けなくなってしまった。楽になるつもりが、___気分は重くなった。",
+    "english": "Thinking that tidying up the room would lift my mood too, I made up my mind on my day off and did a big cleanup. But because I wasn't used to the work, I strained my back, and that day I couldn't move a single step. I had meant to make life easier, yet my mood ended up heavier instead.",
+    "answers": [
+      "かえって"
+    ],
+    "options": [
+      "かえって",
+      "したがって",
+      "それゆえ",
+      "同時に"
+    ],
+    "explanation": "空格前以「楽になるつもりが（本想圖個輕鬆）」清楚標明說話者的盤算，而結果卻是「腰を痛め、動けず、気分は重くなった（閃腰、動不了、心情更沉重）」——正好是當初目的的相反面，並以「ところが」「つもりが」雙重逆接框死語氣，因此空格只能填表『與盤算相反、適得其反』的「かえって」。「したがって」「それゆえ」都是順接因果（因此／故），會把句子讀成『打掃所以心情變沉重』這種理所當然的合理推導，但本文強調的是『以為會變輕鬆、偏偏招來相反結果』的落差，與順接因果矛盾，故不通；「同時に」表兩件事同時並行，無法承接「つもりが」帶出的預期與現實的轉折。"
+  },
+  {
+    "id": "exam-context:kaette-wk2-3",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "on the contrary; the opposite of what was expected",
+    "sentence": "時間を節約しようと、いつもの大通りではなく細い裏道を選んで運転した。___、その裏道は信号が多くてスピードが出せず、普段より到着が遅くなってしまった。",
+    "english": "To save time, instead of my usual main road I chose to drive down a narrow back street. Unexpectedly, that back street had so many traffic lights that I couldn't pick up speed, and I arrived even later than usual.",
+    "answers": [
+      "かえって"
+    ],
+    "options": [
+      "かえって",
+      "したがって",
+      "それゆえ",
+      "同時に"
+    ],
+    "explanation": "前文是「為了省時間而特地改走小路」的盤算，後文卻是「比平常更晚抵達」的逆轉結果，正解「かえって」表達『反而、弄巧成拙』的出乎意料語氣。語境只陳述了相反的『期待落空』，並未提供導致遲到的客觀必然原因，因此順接因果的「したがって」「それゆえ」（因此）代入後並不自然——它們會預設前文已給出遲到的合理事由，把句子讀成單純的『所以遲到』推論，掩蓋了此處『與預期相反』的轉折；「同時に」表示同時並行，無法銜接前後的反向落差。"
+  },
+  {
+    "id": "exam-context:shitagatte-wk9-1",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "therefore; so (drawing a natural conclusion)",
+    "sentence": "今年は記録的な猛暑で野菜の生育が大幅に遅れ、出荷量が例年の半分以下にまで落ち込んだ。___、来月以降の小売価格はかなりの値上げが避けられない見通しだ。",
+    "english": "This year brought record-breaking heat, so vegetable growth was greatly delayed and shipment volumes plunged to less than half of a normal year. Therefore, retail prices from next month onward are expected to face a considerable, unavoidable increase.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "その一方で",
+      "ところが",
+      "なお"
+    ],
+    "explanation": "正解是「したがって」：前文陳述「出貨量降到一半以下」這個客觀原因，後文推導出「漲價無可避免」這個必然結論，前因後果完全成立。「その一方で」表示「另一方面」，用於並列對比兩個不同面向，但此處後文並非與前文對比的另一面，套入後語意不通。「ところが」是逆接，表示與預期相反的意外發展，但「出貨量大減→漲價」是順理成章而非意外，邏輯不符。「なお」用於補充說明，後文是延伸資訊而非主旨結論，但此處後文正是由前文導出的結論而非附加補充，故不成立。"
+  },
+  {
+    "id": "exam-context:shitagatte-wk9-2",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "therefore; so (drawing a natural conclusion)",
+    "sentence": "当社の主力工場では熟練作業員の退職が相次ぎ、深刻な人手不足に陥っている。___、年内はすべての受注に応じることができず、納期の延長をお願いせざるを得ない。",
+    "english": "At our company's main plant, skilled workers have been resigning one after another, leaving it in a serious labor shortage. Therefore, we cannot fill all orders within the year and have no choice but to ask for an extension of delivery deadlines.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "ところが",
+      "その一方で",
+      "それどころか"
+    ],
+    "explanation": "正解是「したがって」：前文是「陷入嚴重人手不足」這個客觀條件，後文順理成章導出「無法全數接單、必須延期」的必然決定，前因→結論成立。「ところが」是逆接表意外，但「缺人→產能不足」是必然而非意外轉折，套入後文意斷裂。「その一方で」表「另一方面」做對比，後文卻是前文造成的直接後果而非並列的另一面，邏輯不合。「それどころか」表「非但如此，反而更…」用於遞進到更甚的情況，但後文並非比前文程度更嚴重的並列事態，而是由前文推導的結論，故不成立。"
+  },
+  {
+    "id": "exam-context:shitagatte-wk9-3",
+    "category": "exam-context",
+    "level": "N1",
+    "pattern": "文章脈絡",
+    "meaning": "therefore; so (drawing a natural conclusion)",
+    "sentence": "本研究で用いた調査対象はいずれも特定の地域に偏っており、サンプル数も十分とは言えない。___、ここで得られた結論をそのまま全国に一般化することには慎重であるべきだ。",
+    "english": "The subjects used in this study are all skewed toward a specific region, and the sample size cannot be called sufficient either. Therefore, one should be cautious about generalizing the conclusions obtained here directly to the whole country.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "その一方で",
+      "ところが",
+      "それどころか"
+    ],
+    "explanation": "正解是「したがって」：前文指出「樣本偏頗且不足」這個客觀條件，後文順接導出「結論不宜直接一般化、應審慎」的必然判斷，因果連貫。「その一方で」表「另一方面」做對比，但後文是前文限制所推出的結論而非並列的另一面，套入不通。「ところが」是逆接表意外發展，而「樣本有限→宜審慎」是合理必然而非意外，邏輯相悖。「それどころか」表「非但如此反而更甚」的遞進，後文並非比前文更嚴重的事態，而是由前提導出的判斷，故不成立。"
+  },
+  {
+    "id": "exam-context:n2-text-ippoude",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "on the other hand",
+    "sentence": "電子申請は手続きの時間を短縮できる。___、高齢者には操作が難しいという声もある。",
+    "english": "Electronic applications can shorten the time it takes to process paperwork. On the other hand, some say the operation is difficult for older people.",
+    "answers": [
+      "一方で"
+    ],
+    "options": [
+      "一方で",
+      "とはいえ",
+      "もっとも",
+      "それに対して"
+    ],
+    "explanation": "四個都帶逆接／補述語氣，差別在語感：「一方で」是平衡並列兩個面向（優點 vs 課題）；「とはいえ」是承認前句之後的讓步（雖然...但...）；「もっとも」是補加例外或限制；「それに対して」是強烈直接的對比。本句一邊講優點、另一邊講困擾，最自然的是「一方で」。"
+  },
+  {
+    "id": "exam-context:n2-text-sonoue",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "on top of that, moreover",
+    "sentence": "このレストランは料金が手頃だ。___、味も本格的で評判がいい。",
+    "english": "This restaurant is reasonably priced. On top of that, the food is authentic and well regarded.",
+    "answers": [
+      "そのうえ"
+    ],
+    "options": [
+      "そのうえ",
+      "それにしても",
+      "そのため",
+      "つまり"
+    ],
+    "explanation": "前後同方向、後句再加一個優點，用「そのうえ」（再加上）。「それにしても」帶意外語氣；「そのため」是因果；「つまり」是換言之。"
+  },
+  {
+    "id": "exam-context:n2-text-tokoroga",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "however (unexpectedly)",
+    "sentence": "出発前は天気予報も晴れだった。___、現地に着くと急に雨が降り出した。",
+    "english": "We expected clear weather, but when we arrived it suddenly started to rain.",
+    "answers": [
+      "ところが"
+    ],
+    "options": [
+      "ところが",
+      "そして",
+      "それで",
+      "なお"
+    ],
+    "explanation": "「ところが」表示「結果與預期相反、出乎意料」。「そして」是並列；「それで」是因果；「なお」是補述。"
+  },
+  {
+    "id": "exam-context:n2-text-soredemo",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "even so, nonetheless",
+    "sentence": "何度も練習を重ねた。___、本番では失敗してしまった。",
+    "english": "Despite all the effort, he still failed on the day that counted.",
+    "answers": [
+      "それでも"
+    ],
+    "options": [
+      "それでも",
+      "だから",
+      "すなわち",
+      "そこで"
+    ],
+    "explanation": "「それでも」承認前句事實，但後句結果不如預期（讓步＋逆接）。「だから」是因果；「すなわち」是換言；「そこで」是「於是採取行動」。"
+  },
+  {
+    "id": "exam-context:text-ippoude-online",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "on the other hand",
+    "sentence": "オンライン授業は、通学時間を減らせる点で学生の負担を軽くする。録画を見直せるため、復習もしやすい。___、学生同士が偶然に話す機会は生まれにくい。",
+    "english": "Online classes cut commuting time, which lightens the burden on students. Because they can rewatch recordings, reviewing is also easier. On the other hand, chances for students to strike up a casual conversation are hard to come by.",
+    "answers": [
+      "一方で"
+    ],
+    "options": [
+      "一方で",
+      "したがって",
+      "それにしても",
+      "なお"
+    ],
+    "explanation": "「一方で」對照同一主題的另一面。「したがって」是順接結論；「それにしても」是承認後的評價語氣；「なお」是補充，不形成明確對照。"
+  },
+  {
+    "id": "exam-context:text-shitagatte-yosan",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "therefore",
+    "sentence": "今年度の予算は、当初の見込みを下回ることが確実となった。新規事業に充てられる資金も限られている。___、各部署には計画の優先順位を見直してもらう必要がある。",
+    "english": "Because the budget is below expectations and funds for new ventures are limited, each department needs to reconsider its project priorities.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "ところが",
+      "もっとも",
+      "その一方で"
+    ],
+    "explanation": "「したがって」表示由前文條件自然導出的結論。「ところが」是反轉；「もっとも」是補充限制；「その一方で」是對照另一面。"
+  },
+  {
+    "id": "exam-context:text-nao-password",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "in addition; also",
+    "sentence": "会場では無料のWi-Fiをご利用いただけます。接続が不安定な場合は、近くのスタッフまでお声がけください。___、パスワードは当日受付でお渡しする資料に記載されています。",
+    "english": "Free Wi-Fi is available at the venue. If your connection is unstable, please let a nearby staff member know. In addition, the password is printed on the materials handed to you at the reception desk on the day.",
+    "answers": [
+      "なお"
+    ],
+    "options": [
+      "なお",
+      "ところが",
+      "それにもかかわらず",
+      "そのため"
+    ],
+    "explanation": "「なお」用於公告或說明中的補充資訊。「ところが」是轉折；「それにもかかわらず」是逆接；「そのため」是原因結果。"
+  },
+  {
+    "id": "exam-context:reinforce-adv-nimokakawarazu",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "even though... still...",
+    "sentence": "今回の説明会は、全部署に三週間前から繰り返し周知していた。___、当日の出席率は半数にも届かなかった。",
+    "english": "This briefing session had been repeatedly announced to every department starting three weeks in advance; even so, the attendance rate on the day fell short of even half.",
+    "answers": [
+      "にもかかわらず"
+    ],
+    "options": [
+      "にもかかわらず",
+      "それを受けて",
+      "したがって",
+      "それゆえ"
+    ],
+    "explanation": "前句「再三宣導」按常理應帶來高出席率，後句卻是「出席率不到半數」，屬強烈逆接，用「にもかかわらず」。「それを受けて」是「承接前項而採取下一步」（順接發展）；「したがって」「それゆえ」都是「因此」（順接因果），三者方向皆與本句的反差結果相反，故唯有「にもかかわらず」成立。"
+  },
+  {
+    "id": "exam-context:issue79-context-shitagatte-buhin",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "therefore",
+    "sentence": "この部品は熱に弱く、80度を超える環境では性能が落ちる。___、高温の場所で使う機械には採用しないことにした。",
+    "english": "This part is not heat-resistant, and its performance drops in environments above 80 degrees; therefore, they decided not to use it in machines operated in high-temperature locations.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "一方",
+      "ところが",
+      "たとえば"
+    ],
+    "explanation": "「したがって」表示根據前述理由導出結論。本句由「高溫下性能下降」推出「不採用於高溫設備」。「一方」用於並列對比兩件事，但後句是前句的直接結果、不是對比；「ところが」是逆接；「たとえば」是舉例，皆不形成因果結論，唯「したがって」成立。"
+  },
+  {
+    "id": "exam-context:issue79-context-shitagatte-kaijou",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "therefore",
+    "sentence": "応募者が定員を大きく超えたため、会場の席数を増やす必要が出てきた。___、説明会は予定より大きいホールで行う。",
+    "english": "Because applicants far exceeded the capacity, more seats had to be added; therefore, the briefing will be held in a larger hall than originally planned.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "それでも",
+      "一方で",
+      "ちなみに"
+    ],
+    "explanation": "前句是報名人數超過名額、需要增加座位，後句是改用較大會場，兩者為原因與結論，故「したがって」最自然。「それでも」是逆接；「一方で」是對比並列；「ちなみに」是補充旁枝資訊，皆不符合，唯「したがって」成立。"
+  },
+  {
+    "id": "exam-context:reinforce-round2-tadashi-member",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "however, with a proviso",
+    "sentence": "会員登録は無料です。___、一部の機能を利用するには本人確認が必要です。",
+    "english": "Membership registration is free. However, identity verification is required to use some features.",
+    "answers": [
+      "ただし"
+    ],
+    "options": [
+      "ただし",
+      "したがって",
+      "つまり",
+      "一方で"
+    ],
+    "explanation": "「ただし」用於在前述內容上追加條件、例外或限制。本句在「免費註冊」的說明後，補上需本人驗證的條件。「したがって」是「因此」；「つまり」是「換言之」；「一方で」是「另一方面」，皆不合。"
+  },
+  {
+    "id": "exam-context:n2-context-sokode",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "and so; therefore",
+    "sentence": "駅前の駐輪場はいつも満車で、利用者から不満の声が上がっていた。___、市は新しい駐輪施設を増設することを決めた。",
+    "english": "The bicycle parking in front of the station is always full, and users have been voicing complaints. And so the city decided to build additional new parking facilities.",
+    "answers": [
+      "そこで"
+    ],
+    "options": [
+      "そこで",
+      "それでも",
+      "ところが",
+      "もっとも"
+    ],
+    "explanation": "「そこで」承接前句的問題狀況，導出說話者為此而採取的對策行動，前句「不滿聲浪」與後句「決定增設」正是「狀況→因應」的順接，最自然。「それでも」是逆接讓步（即便如此結果仍不變），但後句不是「仍舊維持原狀」而是積極因應，方向不合。「ところが」表意外轉折，但增設設施是面對不滿的合理結果、並非意料之外，故不成立。「もっとも」是補充例外或限制（不過、話說回來），無法連接「問題→對策」的因果流向。"
+  },
+  {
+    "id": "exam-context:n2-context-tohaie",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "that said; even so",
+    "sentence": "在宅勤務は通勤の負担がなく、時間も自由に使えて快適だ。___、一日中家にこもっていると、気分の切り替えがうまくできないこともある。",
+    "english": "Working from home is comfortable — no commuting burden and you can use your time freely. That said, being cooped up at home all day, there are times you can't switch your mood well.",
+    "answers": [
+      "とはいえ"
+    ],
+    "options": [
+      "とはいえ",
+      "だからこそ",
+      "そのため",
+      "すなわち"
+    ],
+    "explanation": "「とはいえ」先承認前句（居家工作很舒適）為真，再帶出與之相反的修正面（也有切換不了心情的困擾），正是「肯定優點→坦承缺點」的讓步逆接。「だからこそ」是「正因如此」，會推出「正因為舒適，才更要切換心情」之類的強化句，但後句是負面困擾而非由舒適導出的積極結論，前後極性相反，讀不通。「そのため」表「因此」的因果，「舒適」並不會造成「難以切換心情」，因果關係不成立。「すなわち」是換言之的同位說明，後句並非前句的重述，故不成立。"
+  },
+  {
+    "id": "exam-context:n2-context-sonokawari",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "in exchange; to make up for it",
+    "sentence": "この旅館は駅から遠く、アクセスは少し不便だ。___、温泉も料理も申し分なく、料金も手ごろで満足できる。",
+    "english": "This inn is far from the station, so access is a little inconvenient. But to make up for it, the hot spring and the food are impeccable, and the price is reasonable too — it's very satisfying.",
+    "answers": [
+      "そのかわり"
+    ],
+    "options": [
+      "そのかわり",
+      "そのうえ",
+      "それどころか",
+      "したがって"
+    ],
+    "explanation": "「そのかわり」表示前句有一項缺點或付出，後句以另一項優點作為相對的補償，前句「交通不便」與後句「溫泉、料理、價格都好」正是「缺點←→補償優點」的對照，最自然。「そのうえ」是同方向追加（而且、再加上），但前句負面、後句正面方向相反，加法不成立。「それどころか」用於把前項往同一極性推得更極端或反駁前句，後句卻是不相干的正面優點，連接不上。「したがって」表因果結論（因此），但「交通不便」推不出「溫泉料理很好」，因果不通。"
+  },
+  {
+    "id": "exam-context:n2-context-suruto",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "and then, whereupon",
+    "sentence": "差出人の名前のない封筒が届いた。気になって、そっと封を開けてみた。___、中には一枚の古い写真が入っていた。",
+    "english": "An envelope arrived with no sender's name. Curious, you quietly open it, and inside is a single old photograph.",
+    "answers": [
+      "すると"
+    ],
+    "options": [
+      "すると",
+      "それでは",
+      "ところで",
+      "もしくは"
+    ],
+    "explanation": "「すると」表示「做了某動作之後，緊接著出現的結果或發現」：打開信封後，眼前出現一張舊照片，正是動作後自然浮現的結果。「それでは」用於收束場面或轉入下一步（「那麼…」），此處不是要結束或切換話題；「ところで」是岔開話題（「對了」），後句卻與打開信封直接相連、並非另起話題；「もしくは」是並列選項（「或者」），句中沒有可供選擇的兩項。三者接續成立但語意都不合，僅「すると」能銜接動作與其後浮現的結果。"
+  },
+  {
+    "id": "exam-context:n2-context-sorenara",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "in that case, then",
+    "sentence": "友人に週末会おうと誘ったが、土曜の夜は家族の用事があると言われた。___、昼間のうちに少しだけお茶でもしようと提案した。",
+    "english": "You invite a friend to meet over the weekend; they say they have a family commitment Saturday evening, so you suggest meeting for a bit over tea during the day instead.",
+    "answers": [
+      "それなら"
+    ],
+    "options": [
+      "それなら",
+      "それでも",
+      "ところが",
+      "なぜなら"
+    ],
+    "explanation": "「それなら」承接對方提出的情況（晚上有事）作為前提，順勢提出相應的替代方案（改白天）。「それでも」是逆接讓步（「即使如此仍…」），但後句並非不顧對方情況硬要照原計畫，而是順著對方情況調整；「ところが」表示出乎意料的轉折，可是改約白天是合理回應、毫無意外；「なぜなら」後面要接理由說明，但後句是一個提案、不是解釋原因。三者接續成立但語意都不合，僅「それなら」能由前提導向對應的提議。"
+  },
+  {
+    "id": "exam-context:n2-context-shitagatte-r2a",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "therefore",
+    "sentence": "市立図書館は来月いっぱい、館内の改修工事のため休館することになった。___、現在貸し出している本の返却期限は、一か月後まで自動的に延長される。",
+    "english": "The city library will be closed all of next month for interior renovation work. Therefore, the due date for books currently on loan will be automatically extended by one month.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "ところが",
+      "ただし",
+      "たとえば"
+    ],
+    "explanation": "前句陳述客觀條件（圖書館下個月整月閉館，無法辦理歸還），後句是由此剛性導出的處置（歸還期限自動延長），屬「客觀條件→結論」的順接因果，したがって（因此）唯一成立。ところが（逆接「然而」）會把延長期限說成出乎意料的轉折，與「閉館故無法歸還→順理延長」的自然方向矛盾，不通。ただし（但書「不過/唯」）用來補充例外或限制條件，但後句不是對閉館的例外，而是其直接結果，語意不合。たとえば（舉例「例如」）要求後句是前句的具體例子，延長期限並非閉館的例子，邏輯斷裂。四個都是接續詞、接續上皆通，但只有したがって符合順接結論。"
+  },
+  {
+    "id": "exam-context:n2-context-shitagatte-r2b",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "therefore",
+    "sentence": "ダイヤ改正により、この路線の終電の発車時刻が三十分早まることになった。___、夜のイベントに参加する人は、これまでより早めに会場を出る必要がある。",
+    "english": "Due to a timetable revision, the last train on this line will now depart thirty minutes earlier. Therefore, people attending evening events will need to leave the venue earlier than before.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "それが",
+      "もっとも",
+      "その一方で"
+    ],
+    "explanation": "前句是客觀條件（末班車提早三十分鐘發車），後句是由此剛性推出的行動建議（參加晚間活動者須更早離場），屬順接因果，したがって（因此）唯一成立。それが（逆接「不料/沒想到」）用於陳述與預期相反的意外發展，但「末班車提早→須早離場」完全順理，無轉折可言，不通。もっとも（但書「話雖如此/不過」）用來追加保留或例外，後句並非對前句的保留，而是直接後果，語意不合。その一方で（對照「另一方面」）要求前後並列兩個對比面向，但此處只有單一因果鏈、無對照對象，邏輯不成立。四者皆為接續詞且接續通順，只有したがって符合順接結論，無近義雙解。"
+  },
+  {
+    "id": "exam-context:n2-context-tokoroga-r2a",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "however; unexpectedly",
+    "sentence": "前から評判のラーメン屋に行こうと、楽しみにして駅から二十分も歩いた。___、店の前まで来ると「本日臨時休業」の張り紙があった。",
+    "english": "Wanting to go to that ramen shop I'd heard good things about for ages, I eagerly walked a full twenty minutes from the station. However, when I got to the shop, there was a notice reading \"Closed today for special holiday.\"",
+    "answers": [
+      "ところが"
+    ],
+    "options": [
+      "ところが",
+      "そして",
+      "だから",
+      "それに"
+    ],
+    "explanation": "前句敘述「滿心期待走了二十分鐘去吃拉麵」這個打算與期待，後句出現「到店門口卻臨時公休」這個出乎意料、與期待相反的結果，正是「ところが（然而、沒想到）」的逆接用法，故為唯一正解。干擾「そして」是順接並列，會把公休讀成『接著發生的下一步』，但走到門口看到公休是與期待相反的轉折，不通；「だから」是因果順接（所以），前面的期待無法當作公休的原因，語意矛盾；「それに」是追加（而且），用於再補上同方向的事項，但公休與期待方向相反，不能當作補充。三個干擾在接續上都接得上句子，但代回後母語者都會覺得語意不順，因此都不成立。陷阱類型：順接／因果／追加誤用於逆接語境。"
+  },
+  {
+    "id": "exam-context:n2-context-tokoroga-r2b",
+    "category": "exam-context",
+    "level": "N2",
+    "pattern": "文章脈絡",
+    "meaning": "however; unexpectedly",
+    "sentence": "有名なシェフのレシピを見ながら、材料も分量もそのとおりに作った。___、出来上がったケーキはまったく膨らまなかった。",
+    "english": "Following a famous chef's recipe, I made it exactly as written, matching both ingredients and amounts. However, the finished cake didn't rise at all.",
+    "answers": [
+      "ところが"
+    ],
+    "options": [
+      "ところが",
+      "つまり",
+      "だから",
+      "さらに"
+    ],
+    "explanation": "前句敘述「完全照名廚食譜、連分量都照做」這個應當成功的常態前提，後句出現「蛋糕完全沒膨脹」這個出乎意料、與預期相反的失敗結果，符合「ところが（然而、沒想到）」前後相反的逆接，故為唯一正解。干擾「つまり」是換句話說/總結（即、也就是說），後句須是前句的歸納或換一種說法，但『蛋糕沒膨脹』並非『照食譜做』的同義重述，邏輯不接；「だから」是因果（所以），照食譜做不會是『所以失敗』的原因，語意矛盾；「さらに」是追加（更進一步），用於再加上同方向資訊，但失敗與『照做應成功』方向相反，無法當作追加。三個干擾接續上都通順，但代回後語意皆不被接受。陷阱類型：總結／因果／追加誤用於逆接語境。"
+  },
+  {
+    "id": "exam-context:n3-context-sorede",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "therefore / so",
+    "sentence": "朝から大雨が降っていた。 ___ 、今日の試合は中止になった。",
+    "english": "It had been pouring since morning, so today's game was called off.",
+    "answers": [
+      "それで"
+    ],
+    "options": [
+      "それで",
+      "それに",
+      "ところが",
+      "それとも"
+    ],
+    "explanation": "「それで」承接前因、帶出結果「因此」，本句「一早就下大雨，因此比賽取消了」。「それに」是「而且」（追加）；「ところが」是「然而」（出乎意料）；「それとも」是「或者」（選擇）。表因果，唯「それで」成立。"
+  },
+  {
+    "id": "exam-context:n3-context-tsumari",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "in other words",
+    "sentence": "彼は私の母の弟だ。 ___ 、私のおじにあたる。",
+    "english": "He is my mother's younger brother; in other words, he's my uncle.",
+    "answers": [
+      "つまり"
+    ],
+    "options": [
+      "つまり",
+      "しかし",
+      "それで",
+      "たとえば"
+    ],
+    "explanation": "「つまり」用於換句話說、歸結，本句「他是我媽媽的弟弟，也就是說是我舅舅」。「しかし」是「但是」；「それで」是「所以」；「たとえば」是「例如」。表「換言之」，唯「つまり」成立。"
+  },
+  {
+    "id": "exam-context:n3-context-tokorode-meeting",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "by the way (changing the topic)",
+    "sentence": "明日の発表資料は完成しました。 ___ 、会議は何時からですか。",
+    "english": "Tomorrow's presentation materials are done. By the way, what time does the meeting start?",
+    "answers": [
+      "ところで"
+    ],
+    "options": [
+      "ところで",
+      "だから",
+      "それでも",
+      "つまり"
+    ],
+    "explanation": "「ところで」用於轉換話題，本句先說資料完成，接著轉問會議時間。「だから」表示所以（因果）；「それでも」表示即使如此（逆接）；「つまり」表示換言之（歸結），皆不適合話題轉換。唯「ところで」成立。"
+  },
+  {
+    "id": "exam-context:n3-context-sonotame",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "therefore, so, for that reason",
+    "sentence": "大きな台風が近づいている。 ___ 、この地域の電車はすべて止まっている。",
+    "english": "A powerful typhoon is approaching. Therefore, all the trains in this area have stopped.",
+    "answers": [
+      "そのため"
+    ],
+    "options": [
+      "そのため",
+      "それなのに",
+      "たとえば",
+      "ところで"
+    ],
+    "explanation": "「そのため」承接前面的原因、帶出後面的結果「因此」，本句「颱風接近，因此電車全停」原因結果一線到底，最自然。「それなのに」是「儘管如此卻」（逆接），會變成「颱風接近，卻電車全停」與常理矛盾；「たとえば」是「例如」（舉例），後句並非前句的例子；「ところで」是「話說回來」（轉換話題），後句仍緊扣同一件事不算換題。表因果結果，唯「そのため」成立。"
+  },
+  {
+    "id": "exam-context:n3-context-sorenanoni",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "and yet, but, however",
+    "sentence": "今日の三時に駅で会う約束をした。 ___ 、彼は時間になっても来なかった。",
+    "english": "We arranged to meet at the station at three o'clock today. And yet, even when the time came, he didn't show up.",
+    "answers": [
+      "それなのに"
+    ],
+    "options": [
+      "それなのに",
+      "だから",
+      "そのうえ",
+      "つまり"
+    ],
+    "explanation": "「それなのに」表示後句與前句的預期相反「儘管如此卻」，本句「約好見面，卻沒來」是違反約定的意外，最自然。「だから」是「所以」（順接因果），會變成「約好了所以沒來」前後矛盾；「そのうえ」是「而且」（同方向追加），但後句並非再加一項好事，方向不合；「つまり」是「換言之」，後句不是對前句的歸結。表逆接·違反預期，唯「それなのに」成立。"
+  },
+  {
+    "id": "exam-context:n3-context-suruto",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "whereupon, and then (immediately following)",
+    "sentence": "受付で赤いボタンを押してみた。 ___ 、急に大きな音が鳴り出した。",
+    "english": "I tried pressing the red button at the reception desk. Whereupon, a loud sound suddenly started blaring.",
+    "answers": [
+      "すると"
+    ],
+    "options": [
+      "すると",
+      "それでも",
+      "または",
+      "ただし"
+    ],
+    "explanation": "「すると」表示前項動作之後緊接著出現某現象「於是」，本句「按了按鈕，於是突然響起聲音」是動作後立即發生的結果，最自然。「それでも」是「儘管如此」（逆接讓步），會變成「按了按鈕儘管如此卻響起聲音」語意不通；「または」是「或者」（選擇），後句不是另一個選項；「ただし」是「但是·附帶條件」，後句不是對前句的限制條件。表動作後緊接的結果，唯「すると」成立。"
+  },
+  {
+    "id": "exam-context:n3-context-soretomo",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "or, or else (in an either/or question)",
+    "sentence": "週末の旅行はどうしますか。海にしますか。___、山にしますか。",
+    "english": "What should we do for the weekend trip? The beach? Or the mountains?",
+    "answers": [
+      "それとも"
+    ],
+    "options": [
+      "それとも",
+      "それから",
+      "そのうえ",
+      "だから"
+    ],
+    "explanation": "前後是兩個疑問句並列，要對方在「海にしますか」和「山にしますか」之間二選一，正是「それとも」。「それから」表動作先後接續（先去海再去山），但這裡是兩個並列的「するか」疑問句、要對方擇一決定，不是依序兩個都做，套上「それから」變成「先做海、然後做山」語意不通；「そのうえ」是再加一項（而且還…），但兩處是互斥選項非累加，不成立；「だから」表因果，前句不是後句的原因，不成立。"
+  },
+  {
+    "id": "exam-context:n3-context-shitagatte",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "therefore, so (a formal cause-and-effect conclusion)",
+    "sentence": "台風が近づいているため、強い風と雨が予想されます。___、明日の運動会は中止いたします。",
+    "english": "Because a typhoon is approaching, strong wind and rain are expected. Therefore, tomorrow's sports day will be canceled.",
+    "answers": [
+      "したがって"
+    ],
+    "options": [
+      "したがって",
+      "ただし",
+      "それでも",
+      "たとえば"
+    ],
+    "explanation": "前句陳述颱風惡劣天氣的原因，後句是依此正式導出的結論「停辦」，書面正式因果用「したがって」。「ただし」是補充例外條件，後句並非例外而是直接結果，不成立；「それでも」表逆接（即使如此仍照辦），但後句是順著原因停辦不是硬辦，不成立；「たとえば」是舉例，後句不是前句的例子，不成立。"
+  },
+  {
+    "id": "exam-context:n3-context-tadashi",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "however, but (adding an exception or condition)",
+    "sentence": "この図書館は誰でも自由に利用できます。___、本を借りるには会員カードが必要です。",
+    "english": "Anyone may use this library freely. However, a membership card is required to borrow books.",
+    "answers": [
+      "ただし"
+    ],
+    "options": [
+      "ただし",
+      "そのうえ",
+      "つまり",
+      "なぜなら"
+    ],
+    "explanation": "前句講大原則「誰都能用」，後句補上一個附帶的限制條件「借書要會員卡」，正是補充例外條件的「ただし」。「そのうえ」是再添一個同向優點（而且還…），但後句是限制非加分，不成立；「つまり」是換句總結同一意思，後句是新增條件非歸納，不成立；「なぜなら」是說明理由，後句不是前句的原因，不成立。"
+  },
+  {
+    "id": "exam-context:n3-context-sokode",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "so; therefore (taking action in response to the preceding situation)",
+    "sentence": "駅前の店はいつも混んでいて、なかなか席が空かない。___、少し歩いて、静かな喫茶店に入ることにした。",
+    "english": "The shop in front of the station is always crowded, and it's hard to get a free seat. So I decided to walk a bit farther and go into a quiet coffee shop.",
+    "answers": [
+      "そこで"
+    ],
+    "options": [
+      "そこで",
+      "しかし",
+      "また",
+      "それでも"
+    ],
+    "explanation": "前句描述「店很擠、等不到位子」這個困境，後句是因應這個困境而採取的行動（走遠一點換店），正是「そこで」表示『於是、便採取對應行動』的典型用法。「しかし」是逆接，但後句不是與前句相反的事實，而是順著前句去處理問題，語意不合。「また」表並列追加另一件事，但後句並非另起一件新事，而是針對前述狀況的應對。「それでも」表讓步逆接（即使如此仍…），需後句與前句的趨勢相抗（如『儘管擠仍在那家店等』），但這裡是離開換店、順理採取行動，語意不成立。只有「そこで」唯一成立。"
+  },
+  {
+    "id": "exam-context:n3-context-ippou",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "on the other hand (contrasting two parallel aspects)",
+    "sentence": "兄は外で体を動かすのが大好きで、休みの日はいつも山へ出かける。___、弟は家で本を読んだり絵を描いたりして過ごすのが好きだ。",
+    "english": "My older brother loves being active outdoors and always heads to the mountains on his days off. On the other hand, my younger brother likes to spend his time at home reading and drawing.",
+    "answers": [
+      "いっぽう"
+    ],
+    "options": [
+      "いっぽう",
+      "つまり",
+      "たとえば",
+      "おまけに"
+    ],
+    "explanation": "前句講哥哥愛戶外，後句講弟弟愛室內，兩者是相對照的兩個面向，正是「いっぽう」用來並列對比的核心用法。「つまり」是換言、把前句濃縮重述，但後句講的是另一個人完全不同的喜好，並非前句的同義整理，語意不合。「たとえば」要求後句是前句的具體例子，但弟弟的事不是哥哥的例子，而是對照組，不成立。「おまけに」表同方向的追加（而且還…），需前後同調再加碼，但此處前後是相反取向的對比，方向不符。只有「いっぽう」唯一成立。"
+  },
+  {
+    "id": "exam-context:n3-context-tada",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "only; however (affirming first, then adding a small reservation)",
+    "sentence": "今度のアパートは駅に近くて、部屋もとても広い。___、日当たりが悪いのが気になっている。",
+    "english": "This apartment is close to the station, and the rooms are very spacious. The only thing is, the poor sunlight has me a little concerned.",
+    "answers": [
+      "ただ"
+    ],
+    "options": [
+      "ただ",
+      "だから",
+      "さらに",
+      "やはり"
+    ],
+    "explanation": "前句先肯定公寓的優點（近、寬敞），後句補上一個美中不足的保留點（採光差），正是「ただ」先承認好處、再輕轉補充缺點的用法。「だから」是因果，但『近又寬敞』並不會『導致』採光差，後句也不是前句的結果，語意不合。「さらに」表同向遞進加碼，需後句再追加一個優點，但這裡後句是相反的缺點，方向不符。「やはり」表『果然如預期』，需前文已有某種預測或期待被印證，但前句只是陳述優點、沒有任何鋪墊讓『採光差』成為意料中事，不成立。只有「ただ」唯一成立。"
+  },
+  {
+    "id": "exam-context:n3-context-tokoroga",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "but, however (an unexpected turn)",
+    "sentence": "天気予報では今日は一日中晴れると言っていた。___、午後になって急に大雨が降ってきた。",
+    "english": "The weather forecast said it would be sunny all day today. However, in the afternoon it suddenly began to pour.",
+    "answers": [
+      "ところが"
+    ],
+    "options": [
+      "ところが",
+      "だから",
+      "そのうえ",
+      "つまり"
+    ],
+    "explanation": "正解「ところが」：前句預報晴天、後句卻下大雨，是與預期相反的意外轉折，正符合「ところが」的逆接出乎意料用法。「だから」表順接因果（因為預報晴天所以下雨）語意矛盾、不成立。「そのうえ」表追加（而且還…），但下雨不是晴天的附加情報、反而相反，不通。「つまり」表換句總結（也就是說），後句並非前句的歸納，語意不對。"
+  },
+  {
+    "id": "exam-context:n3-context-nazenara",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "because (giving the reason that follows)",
+    "sentence": "私は毎朝早く起きるようにしている。___、朝の時間がいちばん集中できるからだ。",
+    "english": "I try to get up early every morning. That's because the morning is when I can concentrate best.",
+    "answers": [
+      "なぜなら"
+    ],
+    "options": [
+      "なぜなら",
+      "それでも",
+      "ところで",
+      "たとえば"
+    ],
+    "explanation": "正解「なぜなら」：後句以「〜からだ」結尾說明早起的理由，「なぜなら〜からだ」是固定呼應的說明理由用法，完全吻合。「それでも」表逆接（即使如此還是），但後句是理由不是讓步、且與前句不對立，不通。「ところで」表轉換話題（話說回來），後句仍緊扣早起這件事、沒有轉題，不成立。「たとえば」表舉例，後句是原因而非例子，且句尾「からだ」也對不上，不對。"
+  },
+  {
+    "id": "exam-context:n3-context-sonoue",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "moreover, on top of that (adding in the same direction)",
+    "sentence": "この店のラーメンはとても安い。___、量も多くて味もいい。",
+    "english": "The ramen at this shop is very cheap. On top of that, the portions are large and it tastes good too.",
+    "answers": [
+      "そのうえ"
+    ],
+    "options": [
+      "そのうえ",
+      "それとも",
+      "そのため",
+      "ところが"
+    ],
+    "explanation": "正解「そのうえ」：前後句都是對這家拉麵的正面優點（便宜→量多味好），是同方向的累加，正合「そのうえ」追加好處的用法。「それとも」表二選一（還是…），後句不是另一個選項而是補充優點，語意不對。「そのため」表因果結果（因此），份量多味道好不是便宜造成的結果，不成立。「ところが」表出乎意料的逆接轉折，但後句也是優點、與前句同向、毫無意外，不通。"
+  },
+  {
+    "id": "exam-context:n3-context-sonokawari",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "on the other hand, in exchange (there's a trade-off)",
+    "sentence": "この部屋は駅から遠くて少し不便だ。___、家賃が安くて部屋も広い。",
+    "english": "This place is far from the station and a bit inconvenient. In exchange, though, the rent is cheap and the rooms are spacious.",
+    "answers": [
+      "そのかわり"
+    ],
+    "options": [
+      "そのかわり",
+      "そのうえ",
+      "ところで",
+      "すると"
+    ],
+    "explanation": "正解「そのかわり」：前句是缺點（遠、不便）、後句是補償的優點（便宜、寬敞），一缺一補互相抵換，正是「そのかわり」的用法。「そのうえ」表同方向追加，但後句是優點、和前句的缺點方向相反，不通。「ところで」表轉換話題（話說回來），但後句仍緊扣這間房子的條件、沒有換題，不成立。「すると」表緊接著發生或發現，後句不是接續發生的事件而是相對的優點，不對。"
+  },
+  {
+    "id": "exam-context:n3-context-soreni",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "and also; on top of that",
+    "sentence": "駅前にできた新しいパン屋は、値段がとても安い。___、味もなかなかおいしいので、最近よく買いに行っている。",
+    "english": "The new bakery that opened in front of the station is very cheap. On top of that, the food is quite tasty too, so I've been going to buy things there a lot lately.",
+    "answers": [
+      "それに"
+    ],
+    "options": [
+      "それに",
+      "けれども",
+      "だから",
+      "たとえば"
+    ],
+    "explanation": "前句說「値段が安い」、後句說「味もおいしい」，兩者都是這家店的優點，是同方向的補充加碼，用表示添加的「それに」最自然，後面還有「ので（所以常去買）」也順。「けれども」是逆接，但「便宜」和「好吃」都是好處、彼此不對立，接逆接讀不通。「だから」表因果，但「便宜」不會導致「好吃」，邏輯不成立。「たとえば」用於舉例，後句並非「便宜」的具體例子，搭配不上。"
+  },
+  {
+    "id": "exam-context:n3-context-soredemo",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "even so; nevertheless",
+    "sentence": "天気予報では、午後から強い雨が降ると言っていた。___、弟は傘を持たずに出かけてしまった。",
+    "english": "The weather forecast said heavy rain would fall from the afternoon. Even so, my little brother went out without an umbrella.",
+    "answers": [
+      "それでも"
+    ],
+    "options": [
+      "それでも",
+      "だから",
+      "それで",
+      "つまり"
+    ],
+    "explanation": "前句是「會下大雨」的預報、按常理應該帶傘，後句卻是「不帶傘出門」，前後相反，用表示逆接讓步的「それでも」（即使這樣還是…）最貼切。「だから」表因果順接，照理會導出「帶傘」，與「不帶傘」矛盾。「それで」也是順接因果，同樣會接「帶了傘」，接不帶傘讀不通。「つまり」用於換句話總結，後句不是對前句的歸納，語意不合。"
+  },
+  {
+    "id": "exam-context:n3-context-tatoeba",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "for example; for instance",
+    "sentence": "私は体を動かすことが好きだ。___、休みの日には水泳をしたり、近くの公園を走ったりしている。",
+    "english": "I like being physically active. For example, on my days off I go swimming or run in the nearby park.",
+    "answers": [
+      "たとえば"
+    ],
+    "options": [
+      "たとえば",
+      "しかし",
+      "それなのに",
+      "そのため"
+    ],
+    "explanation": "前句說「喜歡活動身體」、後句舉出「游泳、跑步」等具體活動當例子，用表示舉例的「たとえば」最自然。「しかし」是逆接，但後句的例子正好支持前句、並不對立，接逆接讀不通。「それなのに」表逆接讓步、暗示後句出乎意料，但後句符合前句喜好、沒有意外，語意不合。「そのため」表示原因導致的結果，但後句只是列舉喜歡的活動例子、不是「喜歡活動身體」造成的結果，搭配不上。"
+  },
+  {
+    "id": "exam-context:n3-context-tatoeba-x",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "rather than that; instead of doing so",
+    "sentence": "山田「映画を見に行きませんか。」田中「うーん、今日は雨だし……。___、出かけるより家でゆっくりお茶でも飲みましょうよ。」",
+    "english": "Yamada invites Tanaka to a movie; Tanaka, feeling it's rainy today, offers an alternative suggestion of relaxing over tea at home rather than going out.",
+    "answers": [
+      "それより"
+    ],
+    "options": [
+      "それより",
+      "そのうえ",
+      "それでも",
+      "それなら"
+    ],
+    "explanation": "正解「それより」：田中比起「出門看電影」這個提議，更傾向「在家喝茶」，用「それより」把話題從前者轉到自己更想做的後者，並以後句「出かけるより家でゆっくり」呼應此『與其…不如…』的比較替代語氣，鎖定唯一自然解。干擾「そのうえ」（而且、再加上）是累加，但後句不是在前句基礎上追加同向資訊，而是另提替代方案，語意不合。干擾「それでも」（即使如此還是）是逆接讓步，會變成「儘管下雨還是在家喝茶」，但下雨和在家喝茶不構成對立，邏輯不通。干擾「それなら」（那樣的話）需承接對方的條件做推論，但此處前後皆田中自言自語、後句又是『比起出門更想在家』的對比，而非依條件下結論，故不如『それより』貼切。"
+  },
+  {
+    "id": "exam-context:n3-context-souieba-x",
+    "category": "exam-context",
+    "level": "N3",
+    "pattern": "文章脈絡",
+    "meaning": "speaking of which; that reminds me",
+    "sentence": "A「来週、佐藤さんの結婚式があるね。」B「うん、楽しみだね。___、佐藤さんとは高校以来、ずっと会ってないなあ。」",
+    "english": "A mentions Sato's wedding next week, and B, from this present topic, connects to a longstanding impression he has of Sato himself.",
+    "answers": [
+      "そういえば"
+    ],
+    "options": [
+      "そういえば",
+      "それでは",
+      "ところで",
+      "けれども"
+    ],
+    "explanation": "正解「そういえば」：B 由前句『佐藤的婚禮』這個眼前話題，自然勾起對佐藤本人的既有記憶『高中之後就一直沒見過面』，用「そういえば」承接『由當下話題被觸發、浮現出的既有資訊』最貼切，且仍緊扣同一個人物話題。干擾「ところで」（話說回來、轉換話題）用於把話題岔開到另一件想說/想問的事，但這裡 B 並未轉去別的事，而是延續『佐藤』這個人物、補上一段相關回憶，用它不自然。干擾「それでは」（那麼）用於依前提收束、進入下一步行動或道別，與『接著補一句感想』不符。干擾「けれども」（可是）是逆接，但後句的感想和前句的期待不構成對立，邏輯不通。"
+  },
+  {
+    "id": "exam-context:n4-context-dakara",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "so; therefore",
+    "sentence": "今日は朝からとても暑かった。___、プールはたくさんの人でこんでいた。",
+    "english": "It was very hot all morning today. So the pool was crowded with people.",
+    "answers": [
+      "だから"
+    ],
+    "options": [
+      "だから",
+      "しかし",
+      "それとも",
+      "ところで"
+    ],
+    "explanation": "前句「很熱」是原因，後句「泳池很多人」是結果，用表因果的「だから」（所以）。「しかし」是逆接「但是」（很熱與人多不是相反）；「それとも」是「或者」（選擇）；「ところで」是「對了」（轉換話題）。表因果唯「だから」成立。"
+  },
+  {
+    "id": "exam-context:n4-context-demo",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "but; however",
+    "sentence": "薬を飲んで早く寝た。___、次の朝も熱は下がらなかった。",
+    "english": "I took medicine and went to bed early. But the next morning my fever still hadn't gone down.",
+    "answers": [
+      "でも"
+    ],
+    "options": [
+      "でも",
+      "だから",
+      "それで",
+      "そして"
+    ],
+    "explanation": "前句「吃藥早睡」讓人期待會好轉，後句卻是「沒退燒」，前後相反，用逆接的「でも」（可是）。「だから」「それで」都是因果（會變成「所以沒退燒」，邏輯矛盾）；「そして」是並列「然後」，無法表達轉折。表逆接唯「でも」成立。"
+  },
+  {
+    "id": "exam-context:n4-context-sonoato",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "after that; afterwards",
+    "sentence": "私は十時に駅で友だちに会った。___、いっしょに映画を見に行った。",
+    "english": "I met my friend at the station at ten. After that, we went to see a movie together.",
+    "answers": [
+      "その後"
+    ],
+    "options": [
+      "その後",
+      "だから",
+      "しかし",
+      "それとも"
+    ],
+    "explanation": "前句「碰面」與後句「去看電影」是依時間先後發生的兩件事，用表時間順序的「その後」（之後）。「だから」是因果（「所以去看電影」不自然）；「しかし」是逆接（前後不相反）；「それとも」是選擇。表時間先後唯「その後」成立。"
+  },
+  {
+    "id": "exam-context:n4-context-mata",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "also; in addition",
+    "sentence": "この店の料理はとてもおいしい。___、ねだんも安い。",
+    "english": "This restaurant's food is very tasty. Also, the prices are cheap.",
+    "answers": [
+      "また"
+    ],
+    "options": [
+      "また",
+      "でも",
+      "だから",
+      "それとも"
+    ],
+    "explanation": "前句「好吃」與後句「便宜」都是優點、同方向，後句再追加一項，用表並列追加的「また」（另外、還有）。「でも」是逆接（好吃與便宜不相反）；「だから」是因果（「所以便宜」不通）；「それとも」是選擇。表同方向追加唯「また」成立。"
+  },
+  {
+    "id": "exam-context:n4-context-sorede",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "therefore, so (picks up the cause in the previous sentence and leads to the result)",
+    "sentence": "きのうは あさから ねつが ありました。___、かいしゃを やすみました。",
+    "english": "Yesterday I had a fever from the morning on. So, I took the day off work.",
+    "answers": [
+      "それで"
+    ],
+    "options": [
+      "それで",
+      "それでも",
+      "ところで",
+      "たとえば"
+    ],
+    "explanation": "前句『一早就發燒』是後句『請假』的原因，用『それで（因此）』承接因果。『それでも（即使如此）』是逆接、『ところで（話說回來）』是轉換話題、『たとえば（例如）』是舉例，皆不合因果。故唯「それで」。"
+  },
+  {
+    "id": "exam-context:n4-context-tokoroga",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "however, unexpectedly (an unexpected reversal)",
+    "sentence": "てんきよほうでは きょうは はれると いって いました。___、ごごから あめが ふって きました。",
+    "english": "The weather forecast said it would be sunny today. However, it started raining from the afternoon.",
+    "answers": [
+      "ところが"
+    ],
+    "options": [
+      "ところが",
+      "だから",
+      "そのうえ",
+      "つまり"
+    ],
+    "explanation": "前句「預報說會晴」與後句「卻下雨了」是與預期相反的意外結果，逆接需用「ところが（不料、然而）」。干擾一「だから（所以）」表順接因果，但「預報晴→下雨」並非合理結果，語意矛盾。干擾二「そのうえ（而且、加上）」表追加同方向資訊，但兩句方向相反不能用累加。干擾三「つまり（也就是說）」是換句話總結，但後句不是前句的重述。陷阱：だから/そのうえ 接續通順但需前後同向，此處方向相反，唯逆接ところが成立。"
+  },
+  {
+    "id": "exam-context:n4-context-tsumari",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "in other words, that is to say (restating or summing up in different words)",
+    "sentence": "この みせは げつようびと かようびが やすみです。___、しゅうの はじめは あいて いません。",
+    "english": "This shop is closed on Mondays and Tuesdays. In other words, it isn't open on the first days of the week.",
+    "answers": [
+      "つまり"
+    ],
+    "options": [
+      "つまり",
+      "たとえば",
+      "それに",
+      "しかし"
+    ],
+    "explanation": "後句「週初不營業」是把前句「週一週二休息」換種說法重新歸結，需用「つまり（也就是說）」。干擾一「たとえば（例如）」用於舉具體例子，但後句不是舉例而是概括重述，方向相反。干擾二「それに（而且）」表追加新資訊，但後句沒有新內容、只是換句話說同一件事。干擾三「しかし（但是）」表逆接，但兩句語意一致並無轉折。陷阱：たとえば/それに 接續成立但功能不符（舉例、追加 vs 重述），只有歸納用的つまり正確。"
+  },
+  {
+    "id": "exam-context:n4-context-soreni",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "besides, on top of that (adds another point in the same direction)",
+    "sentence": "あたらしい アパートは えきから ちかいです。___、スーパーも ちかくて べんりです。",
+    "english": "The new apartment is close to the station, and the supermarket is nearby too, so it's convenient.",
+    "answers": [
+      "それに"
+    ],
+    "options": [
+      "それに",
+      "でも",
+      "それなら",
+      "では"
+    ],
+    "explanation": "前句『離車站近』與後句『超市也近、方便』是同方向的優點追加，用『それに（而且）』。『でも（但是）』是逆接、『それなら（那樣的話）』是承題建議、『では（那麼）』是轉換，皆不合追加語氣。故唯「それに」。"
+  },
+  {
+    "id": "exam-context:n4-context-shikashi",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "but, however (a reversal linking contrary content)",
+    "sentence": "きのうは いい てんきでした。___、きょうは あさから あめが ふって います。",
+    "english": "Yesterday was nice weather. But today it's been raining since the morning.",
+    "answers": [
+      "しかし"
+    ],
+    "options": [
+      "しかし",
+      "だから",
+      "それから",
+      "たとえば"
+    ],
+    "explanation": "前句『昨天天氣好』與後句『今天從早上就下雨』是相反的內容，需用逆接的『しかし（可是）』連接，文章流向才自然，故為唯一正解。『だから（所以）』表因果，但天氣好不會『所以』下雨，語意不成立。『それから（然後）』表時間先後或追加同類事項，無法連接兩個相反的狀況，方向錯誤。『たとえば（例如）』用於舉例，後句不是前句的例子，語意不合。"
+  },
+  {
+    "id": "exam-context:n4-context-suruto",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "then, whereupon (a result immediately following the preceding action)",
+    "sentence": "ボタンを おしました。___、きゅうに へやの でんきが きえました。",
+    "english": "I pressed the button. Then, the room's light suddenly went out.",
+    "answers": [
+      "すると"
+    ],
+    "options": [
+      "すると",
+      "けれども",
+      "それでは",
+      "ところで"
+    ],
+    "explanation": "前句『按了按鈕』之後，後句『燈突然熄了』是緊接著發生的結果，用『すると（於是、這麼一來）』連接最自然，故為唯一正解。『けれども（但是）』表逆接，但燈熄並非與按按鈕相反或意外對立的內容，方向錯誤。『それでは（那麼）』用於承接話題下結論或轉入下一步，無法表達『動作後立刻出現的結果』，語意不合。『ところで（話說、對了）』用於岔開、轉換到不相關的新話題，但後句仍緊扣前一動作，並未換話題，故不成立。"
+  },
+  {
+    "id": "exam-context:n4-context-sorekara",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "and then / next",
+    "sentence": "わたしは毎朝六時に起きます。___、顔を洗います。",
+    "english": "I get up at six every morning. Then I wash my face.",
+    "answers": [
+      "それから"
+    ],
+    "options": [
+      "それから",
+      "でも",
+      "だから",
+      "そのうえ"
+    ],
+    "explanation": "前一動作完成後緊接下一個動作，用『それから（然後）』表先後。『でも（但是）』逆接、『だから（所以）』因果、『そのうえ（而且）』追加，皆不合動作先後。唯『それから』成立。"
+  },
+  {
+    "id": "exam-context:n4-context-soshite",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "and / also",
+    "sentence": "この町はとても静かです。___、空気もきれいです。",
+    "english": "This town is very quiet. And the air is clean too.",
+    "answers": [
+      "そして"
+    ],
+    "options": [
+      "そして",
+      "しかし",
+      "それで",
+      "それなのに"
+    ],
+    "explanation": "前後兩句都在說同一地方的優點，用『そして（而且）』並列。『しかし（但是）』『それなのに（明明卻）』是逆接、『それで（於是）』是因果，皆不合並列追加。唯『そして』成立。"
+  },
+  {
+    "id": "exam-context:n4-context-tokorode",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "(changing the subject) by the way; oh, that reminds me",
+    "sentence": "会議のことはこれで終わりにしましょう。___、来週の出張のチケットはもう買いましたか。",
+    "english": "Let's wrap up the meeting there. By the way, have you already bought your ticket for next week's business trip?",
+    "answers": [
+      "ところで"
+    ],
+    "options": [
+      "ところで",
+      "それで",
+      "だから",
+      "つまり"
+    ],
+    "explanation": "正解「ところで」用於前後話題完全不同時，明確切換到新話題（會議→出差機票），最自然。干擾「それで」表示承接前事引出結果或追問（「然後呢？」），但機票與會議無因果關聯，語意不通。干擾「だから」表因果（所以），會議結束不會「導致」買機票，邏輯不成立。干擾「つまり」表換句總結（也就是說），後句不是前句的歸納，明顯不對。"
+  },
+  {
+    "id": "exam-context:n4-context-tatoeba",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "for example; for instance",
+    "sentence": "この町には外国人がたくさん住んでいます。___、私のとなりの家にはアメリカ人の家族がいます。",
+    "english": "Many foreigners live in this town. For example, the household next door to mine is an American family.",
+    "answers": [
+      "たとえば"
+    ],
+    "options": [
+      "たとえば",
+      "けれども",
+      "それでは",
+      "それなのに"
+    ],
+    "explanation": "正解「たとえば」用於前句講概括情況、後句舉具體例子（很多外國人→隔壁的美國人家庭），銜接最自然。干擾「けれども」表逆接（但是），後句是補充例證而非相反內容，語意矛盾。干擾「それでは」表承前提出結論或開始行動（那麼），此處不是下結論或行動，不合。干擾「それなのに」表轉折責怪（明明…卻），前後無對立關係，明顯讀不通。"
+  },
+  {
+    "id": "exam-context:n4-context-sonotame",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "therefore; for that reason",
+    "sentence": "今朝、電車が事故で止まっていました。___、私は会社に三十分遅れて着きました。",
+    "english": "This morning, the train was stopped because of an accident. Therefore, I arrived at work thirty minutes late.",
+    "answers": [
+      "そのため"
+    ],
+    "options": [
+      "そのため",
+      "それでも",
+      "たとえば",
+      "ところで"
+    ],
+    "explanation": "前句「電車停駛」是原因，後句「晚到公司」是其自然結果，「そのため」表因果，銜接成立。「それでも」是逆接（即便電車停了仍準時到），與「遲到」矛盾，不成立。「たとえば」用於舉例，但後句不是前句的例子，不成立。「ところで」用於轉換話題，但前後緊密相關、非換題，不成立。"
+  },
+  {
+    "id": "exam-context:n4-context-soredemo",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "even so; despite that",
+    "sentence": "外は朝から強い雨が降っていました。___、弟は傘を持たないで出かけて行きました。",
+    "english": "It had been raining hard outside since morning. Even so, my little brother went out without an umbrella.",
+    "answers": [
+      "それでも"
+    ],
+    "options": [
+      "それでも",
+      "それで",
+      "だから",
+      "だって"
+    ],
+    "explanation": "下大雨照常理應帶傘或不出門，但弟弟「沒帶傘就出門」與此期待相反，用逆接「それでも（即便如此）」最自然。「それで」是順接因果，會變成「因為下雨所以沒帶傘出門」，因果不合理，不成立。「だから」同樣是順接因果，「因為下雨所以不帶傘出門」邏輯顛倒，不成立。「だって」用於說明理由（因為…嘛），後句不是在解釋下雨的理由，不成立。"
+  },
+  {
+    "id": "exam-context:n4-context-sonoue",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "moreover; on top of that",
+    "sentence": "この店の料理はとても安いです。___、味もいいので、いつも人がたくさんいます。",
+    "english": "This restaurant's food is very cheap. On top of that, it tastes good too, so there are always a lot of people.",
+    "answers": [
+      "そのうえ"
+    ],
+    "options": [
+      "そのうえ",
+      "しかし",
+      "ところが",
+      "だから"
+    ],
+    "explanation": "前句「安い」與後句「味もいい」是同方向、互相加分的兩個優點，再加上「人がたくさんいます」的結論，需要追加的接續詞，故「そのうえ」（而且、再加上）成立。「しかし」「ところが」都是逆接，但前後兩件事都是正面、毫無轉折，母語者讀起來矛盾，不成立。「だから」表因果結論，但後面接的不是因「安い」而生的結果，而是再列一個並列優點「味もいい」，因果關係不通，故錯。"
+  },
+  {
+    "id": "exam-context:n4-context-soko-de",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "so; therefore (taking action)",
+    "sentence": "夜になって急に雨が降ってきました。___、近くのコンビニで傘を買いました。",
+    "english": "At night it suddenly started to rain. So I bought an umbrella at a nearby convenience store.",
+    "answers": [
+      "そこで"
+    ],
+    "options": [
+      "そこで",
+      "でも",
+      "ところが",
+      "けれども"
+    ],
+    "explanation": "前句是遇到狀況「雨が降ってきました」，後句是因應這個狀況而主動採取的行動「傘を買いました」，正是「そこで」（於是、因此就…）的典型用法，成立。「でも」「ところが」「けれども」全是逆接，但「下雨→買傘」是順理成章的因應行動，毫無轉折或意外，三者代回都矛盾，皆不成立，故答案唯一。"
+  },
+  {
+    "id": "exam-context:n4-context-sorenara",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "in that case; if that's so",
+    "sentence": "「土曜日はちょっと用事があるんです。」「___、日曜日に会いましょう。」",
+    "english": "\"I happen to have something to do on Saturday.\" \"In that case, let's meet on Sunday.\"",
+    "answers": [
+      "それなら"
+    ],
+    "options": [
+      "それなら",
+      "ところが",
+      "そのうえ",
+      "しかし"
+    ],
+    "explanation": "對方說星期六有事，說話者接收這個前提後給出對應建議「日曜日に会いましょう」，正是「それなら」（那樣的話）承接條件再下結論的用法，成立。「ところが」「しかし」是逆接，但後句不是與前句相反的事，而是順著前句調整方案，矛盾不成立。「そのうえ」表追加並列，後句並非再補一個同類事項，而是針對前句提出的解決提案，搭配不通，故錯。"
+  },
+  {
+    "id": "exam-context:n4-context-soretomo",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "or (choosing between two)",
+    "sentence": "週末、友だちとごはんを食べに行きます。和食にしますか。___、イタリアンにしますか。どちらでもいいです。",
+    "english": "On the weekend I'm going to eat out with a friend. Shall we have Japanese food? Or shall we have Italian? Either is fine.",
+    "answers": [
+      "それとも"
+    ],
+    "options": [
+      "それとも",
+      "だから",
+      "それで",
+      "そのうえ"
+    ],
+    "explanation": "前後是「和食」與「イタリアン」兩個並列的問句，要在兩者間二選一，連接兩個疑問句的「それとも（還是）」唯一成立。「だから（所以）」表結果，但後句不是前句造成的結果，語意不通。「それで（於是／後來）」承接前文推進事態，這裡是並列選項而非後續發展，不合。「そのうえ（而且）」表累加，但這裡不是要把兩件事加在一起，而是要二擇一，矛盾。"
+  },
+  {
+    "id": "exam-context:n4-context-nazenara",
+    "category": "exam-context",
+    "level": "N4",
+    "pattern": "文章脈絡",
+    "meaning": "because (giving a supplementary reason)",
+    "sentence": "今日は電車で会社へ行きました。___、朝、自転車のタイヤがパンクしていたからです。明日、店で直してもらいます。",
+    "english": "Today I went to work by train. That's because my bicycle tire went flat in the morning. I'll have it fixed at a shop tomorrow.",
+    "answers": [
+      "なぜなら"
+    ],
+    "options": [
+      "なぜなら",
+      "それでも",
+      "それとも",
+      "また"
+    ],
+    "explanation": "後句以「〜からです」結尾說明前句「搭電車去公司」的原因，句首要用引出理由的「なぜなら（因為）」才呼應「からです」，唯一成立。「それでも（即使如此）」表逆接，但後句不是與前句相反的結果，且與「からです」搭配不通。「それとも（還是）」用於二選一的疑問，這裡沒有選項，不合。「また（另外／又）」表並列追加，但後句是理由不是另一件事，且與「からです」不搭。"
+  },
+  {
+    "id": "exam-context:n5-context-soshite",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "and; moreover",
+    "sentence": "この みせの ケーキは おいしいです。 ___ 、ねだんも 安いです。",
+    "english": "This shop's cakes are delicious. And they're cheap, too.",
+    "answers": [
+      "そして"
+    ],
+    "options": [
+      "そして",
+      "でも",
+      "だから",
+      "それとも"
+    ],
+    "explanation": "前句「好吃」與後句「便宜」都是優點、方向相同，後句再追加一項，用表並列追加的「そして」（而且）。「でも」是逆接『可是』（好吃與便宜不相反）；「だから」是因果『所以』（『所以便宜』不合邏輯）；「それとも」是選擇『還是』。表同方向追加唯「そして」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-sorekara",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "then; after that",
+    "sentence": "あさ おきて、かおを あらいました。 ___ 、あさごはんを 食べました。",
+    "english": "In the morning I got up and washed my face. Then I ate breakfast.",
+    "answers": [
+      "それから"
+    ],
+    "options": [
+      "それから",
+      "しかし",
+      "だから",
+      "それとも"
+    ],
+    "explanation": "前句「洗臉」與後句「吃早餐」是依時間先後發生的兩個動作，用表時間順序的「それから」（接著、然後）。「しかし」是逆接『可是』（前後不相反）；「だから」是因果『所以』（『所以吃早餐』不自然）；「それとも」是選擇『還是』。表時間先後唯「それから」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-shikashi",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "but; however",
+    "sentence": "きのうは いい てんきでした。 ___ 、きょうは あさから 雨です。",
+    "english": "Yesterday the weather was nice. But today it has been raining since morning.",
+    "answers": [
+      "しかし"
+    ],
+    "options": [
+      "しかし",
+      "だから",
+      "そして",
+      "それから"
+    ],
+    "explanation": "前句「昨天好天氣」讓人期待今天也好，後句卻是「下雨」，前後相反，用逆接的「しかし」（但是）。「だから」是因果『所以』（『所以下雨』邏輯矛盾）；「そして」是並列『而且』（無法表轉折）；「それから」是時間先後『接著』（前後不是順接）。表逆接唯「しかし」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-soretomo",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "or",
+    "sentence": "のみものは コーヒーが いいですか。 ___ 、おちゃが いいですか。",
+    "english": "For your drink, would you like coffee? Or would you like tea?",
+    "answers": [
+      "それとも"
+    ],
+    "options": [
+      "それとも",
+      "そして",
+      "だから",
+      "しかし"
+    ],
+    "explanation": "前後是「咖啡」與「茶」兩個選項，句子在問對方要二擇一，用表選擇的「それとも」（還是）。「そして」是並列『而且』（不是二擇一）；「だから」是因果『所以』（句中無因果）；「しかし」是逆接『可是』（兩者非相反對立）。表二選一的疑問唯「それとも」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-demo",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "but, however",
+    "sentence": "この りょうりは からいです。 ___ 、ぜんぶ 食べました。",
+    "english": "This dish is spicy. But I still ate all of it.",
+    "answers": [
+      "でも"
+    ],
+    "options": [
+      "でも",
+      "だから",
+      "それから",
+      "そして"
+    ],
+    "explanation": "前句『很辣』與後句『全部吃完了』形成『雖然辣，但還是吃完』的逆接，用「でも」（可是）。「だから（所以）」因果不成立；「それから（然後）」「そして（而且）」是順接/追加，無法表達『辣卻仍吃完』的轉折。唯「でも」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-mata",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "also, moreover",
+    "sentence": "わたしの へやは ひろいです。 ___ 、まどから うみが みえます。",
+    "english": "My room is spacious. What's more, you can see the sea from the window.",
+    "answers": [
+      "また"
+    ],
+    "options": [
+      "また",
+      "でも",
+      "だから",
+      "それとも"
+    ],
+    "explanation": "前句「房間寬敞」與後句「能看見海」都是房間的優點、方向相同，後句再補充一項，用表並列補充的「また」（另外、再者）。「でも」是逆接『可是』（兩者皆優點、不相反）；「だから」是因果『所以』（『寬敞所以看得見海』無因果關係）；「それとも」是選擇『還是』（句中不是要二擇一）。表同方向補充唯「また」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-dakara",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "so, therefore",
+    "sentence": "あたまが いたいです。 ___ 、きょうは はやく ねます。",
+    "english": "My head hurts. So I'm going to sleep early today.",
+    "answers": [
+      "だから"
+    ],
+    "options": [
+      "だから",
+      "でも",
+      "それとも",
+      "しかし"
+    ],
+    "explanation": "前句「頭痛」是原因，後句「早點睡」是因應這原因而採取的行動，前後是因果關係，用表結果的「だから」（所以）。「でも」是逆接『可是』（頭痛與早睡不相反，無轉折）；「それとも」是選擇『還是』（句中沒有兩個選項要二擇一）；「しかし」是逆接『但是』（前後非相反）。表因果唯「だから」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-sorede",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "so; therefore",
+    "sentence": "きのう おそく まで しごとを しました。 ___ 、けさは とても ねむいです。",
+    "english": "I worked until late yesterday. So this morning I am very sleepy.",
+    "answers": [
+      "それで"
+    ],
+    "options": [
+      "それで",
+      "でも",
+      "それとも",
+      "また"
+    ],
+    "explanation": "前句「工作到很晚」是原因，後句「今天早上很睏」是順著前句自然產生的結果，用表結果的「それで」（於是、因此）。「でも」是逆接『可是』（工作到很晚而想睡是合理的，前後不相反，無轉折）；「それとも」是選擇『還是』（句中沒有兩個選項要二擇一）；「また」是並列追加『另外』（後句不是再補一項同方向的事物，而是前句造成的結果）。表自然結果唯「それで」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-jaa",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "then; in that case",
+    "sentence": "そとは さむいですね。 ___ 、まどを しめましょう。",
+    "english": "It's cold outside, isn't it. In that case, let's close the window.",
+    "answers": [
+      "じゃあ"
+    ],
+    "options": [
+      "じゃあ",
+      "でも",
+      "それとも",
+      "しかし"
+    ],
+    "explanation": "前句「外面好冷」是一個狀況，後句承接這個狀況提出「關窗吧」的對應提議，用表承接前提作回應的「じゃあ」（那麼、那就）。「でも」是逆接『可是』（因為冷而關窗是合理的因應，前後不相反）；「それとも」是選擇『還是』（句中沒有兩個選項要二擇一）；「しかし」是逆接『但是』（前後並非相反對立）。承接前提作出回應唯「じゃあ」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-deha",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "well then, so then",
+    "sentence": "きょうの じゅぎょうは これで おわりです。___、みなさん さようなら。また あした。",
+    "english": "Today's class ends here. Well then, goodbye everyone. See you tomorrow.",
+    "answers": [
+      "では"
+    ],
+    "options": [
+      "では",
+      "でも",
+      "なぜなら",
+      "しかし"
+    ],
+    "explanation": "正解「では」：用於話題告一段落、接著要做下一個動作或結束時，宣布下課後接著道別非常自然。干擾「でも」(可是)：表逆接，前後沒有轉折關係，不合。干擾「なぜなら」(因為)：表理由說明，後句不是在解釋前句的原因，語法可接但脈絡不合。干擾「しかし」(然而)：表強烈轉折，此處無對立內容，不合。代回後只有「では」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-soreni",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "moreover, on top of that",
+    "sentence": "この みせの ラーメンは やすいです。___、りょうも おおいです。だから よく きます。",
+    "english": "This shop's ramen is cheap. On top of that, the portions are big too. So I come often.",
+    "answers": [
+      "それに"
+    ],
+    "options": [
+      "それに",
+      "でも",
+      "それとも",
+      "しかし"
+    ],
+    "explanation": "正解「それに」：前後都是對這家店的正面評價（便宜＋份量多），用來追加同向資訊最自然。干擾「でも」(可是)：表逆接，「便宜」與「份量多」皆為優點、無轉折可言，逆接完全不通。干擾「それとも」(還是)：表二選一疑問，後句非選項，不合。干擾「しかし」(然而)：表轉折對立，此處兩句同方向皆為優點，逆接不成立。代回後只有「それに」成立。"
+  },
+  {
+    "id": "exam-context:n5-context-keredomo",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "but; however (contrastive)",
+    "sentence": "きのうは うみへ およぎに 行きました。___、みずが つめたくて すぐ あがりました。",
+    "english": "Yesterday I went to the sea to swim. But the water was cold, so I got out right away.",
+    "answers": [
+      "けれども"
+    ],
+    "options": [
+      "けれども",
+      "だから",
+      "そのうえ",
+      "それなら"
+    ],
+    "explanation": "正解「けれども」是逆接：去游泳（期待愉快）卻因水太冷馬上上岸，前後形成轉折，唯一成立。「だから」是順接因果，但「去游泳」不會『因此』水很冷，邏輯顛倒不成立。「そのうえ」表添加（而且），需後句是同向的追加事項，但這裡後句是相反結果，語意不合。「それなら」表承接對方話而做判斷（那樣的話），需有對話或假設前提，這段是單純敘述，無此語境。代回只有「けれども」自然。"
+  },
+  {
+    "id": "exam-context:n5-context-desukara",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "so; therefore (polite cause-and-effect connective)",
+    "sentence": "あしたは しけんが あります。___、こんばんは はやく ねます。",
+    "english": "I have an exam tomorrow. So I'm going to sleep early tonight.",
+    "answers": [
+      "ですから"
+    ],
+    "options": [
+      "ですから",
+      "それでも",
+      "ところが",
+      "それとも"
+    ],
+    "explanation": "正解「ですから」表因果：因為明天有考試，所以今晚早睡，前因後果完全成立。「それでも」是逆接（即使如此還是），需後句與前句期待相反，但早睡正是考試前的合理行動、非相反，故不成立。「ところが」表出乎意料的轉折，需後句是意外結果，這裡早睡毫不意外，語意不合。「それとも」是二選一的並列詢問，需有兩個選項供選擇，此句無疑問也無對比選項，不成立。代回只有「ですから」順。"
+  },
+  {
+    "id": "exam-context:n5-context-tokorode",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "by the way; anyway (changing the topic)",
+    "sentence": "きょうは いい てんきですね。___、らいしゅうの りょこうは どこへ 行きますか。",
+    "english": "The weather is really nice today. By the way, where are we going on next week's trip?",
+    "answers": [
+      "ところで"
+    ],
+    "options": [
+      "ところで",
+      "だから",
+      "けれども",
+      "そして"
+    ],
+    "explanation": "正解「ところで」用於轉換話題：從聊天氣突然轉問旅行，是典型的換話題接續，唯一成立。「だから」表因果，但天氣好不會『所以』問旅行去哪，毫無因果關係。「けれども」是逆接，需前後句語意對立，閒聊天氣與問旅行並非對立，不成立。「そして」表並列承接，要求前後句是同一話題的連續事項，但這裡明顯換了話題、非接續同一件事，語意不合。代回只有「ところで」自然。"
+  },
+  {
+    "id": "exam-context:n5-context-suruto",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "and then, whereupon (the second event follows right after the first action)",
+    "sentence": "へやが くらかったので、でんきを つけました。___、ねこが いすの 上で ねて いました。",
+    "english": "The room was dark, so I turned on the light. Whereupon, a cat was sleeping on the chair.",
+    "answers": [
+      "すると"
+    ],
+    "options": [
+      "すると",
+      "でも",
+      "それでは",
+      "それとも"
+    ],
+    "explanation": "正解「すると」：開燈這個動作之後，緊接著映入眼簾「貓在椅子上睡覺」，前後是「做了動作→隨即發現/發生」的自然順接，最貼合。「でも（可是）」表逆接，開燈與看見貓睡覺之間沒有任何轉折對立，語意不通。「それでは（那麼）」用於承前做出結論或轉換話題（如「那麼開始吧」），這裡只是描述眼前發生的事，放不進去。「それとも（還是）」用於二選一的疑問句，後句不是提問也沒有兩個選項，完全不成立。故只有「すると」讀得通。"
+  },
+  {
+    "id": "exam-context:n5-context-desuga",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "but, however (polite-form contrast)",
+    "sentence": "この みせの ケーキは やすいです。___、あまり おいしく ありません。",
+    "english": "The cake at this shop is cheap. But it isn't very tasty.",
+    "answers": [
+      "ですが"
+    ],
+    "options": [
+      "ですが",
+      "ですから",
+      "それから",
+      "そして"
+    ],
+    "explanation": "正解「ですが」：前句「便宜」是正面，後句「不太好吃」是負面，兩者明顯對立，需要禮貌體逆接「ですが」來連接。「ですから（所以）」表因果，「便宜」不會導致「不好吃」，語意矛盾。「それから（然後）」表動作或事項的先後並列，這裡是兩個對比評價而非時間順序，接不上。「そして（而且/接著）」表同方向的順接添加，但前句褒、後句貶方向相反，用「そして」會讓人覺得不自然，不成立。故只有「ですが」讀得通。"
+  },
+  {
+    "id": "exam-context:n5-context-sorenara",
+    "category": "exam-context",
+    "level": "N5",
+    "pattern": "文章脈絡",
+    "meaning": "in that case, if so (offering a suggestion based on what the other person said)",
+    "sentence": "「あたまが いたいです。」「___、はやく うちへ かえった ほうが いいですよ。」",
+    "english": "\"I have a headache.\" \"In that case, you'd better go home early.\"",
+    "answers": [
+      "それなら"
+    ],
+    "options": [
+      "それなら",
+      "けれども",
+      "ところが",
+      "それとも"
+    ],
+    "explanation": "正解「それなら」：對方說「頭痛」，承接這個前提而給出建議「那樣的話，早點回家比較好」，是「既然如此就…」的自然回應。「けれども（可是）」表逆接，回應者並沒有要反駁「頭痛」這件事，語意不合。「ところが（沒想到）」用於敘述出乎意料的轉折結果，這裡是順著對方的話給建議，不是意外轉折。「それとも（還是）」用於提出兩個選項二選一，後句只有一個建議、不是選擇疑問，不成立。故只有「それなら」讀得通。"
+  }
+]

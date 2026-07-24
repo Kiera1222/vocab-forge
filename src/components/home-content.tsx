@@ -10,6 +10,10 @@ import { formatLevelLabel } from "@/lib/levels";
 import { getPhraseLevels } from "@/data/phrases";
 import { getGrammarLevels } from "@/data/grammar";
 import {
+  getChallengeCategories,
+  getChallengeLevels,
+} from "@/data/challenge";
+import {
   getCompletionByLevel,
   getOverallCompletion,
   getWrongAnswers,
@@ -24,25 +28,44 @@ import {
   getGrammarOverall,
   getGrammarWrongAnswers,
 } from "@/lib/grammar-storage";
+import {
+  getChallengeCompletion,
+  getChallengeOverall,
+  getChallengeWrongAnswers,
+} from "@/lib/challenge-storage";
 import { QUIZ_COUNTS } from "@/lib/quiz";
 import type { LanguageCode, Level, LevelCompletion } from "@/types/vocabulary";
 import type { PhraseCompletion, PhraseLevel } from "@/types/phrases";
 import type { GrammarCompletion } from "@/types/grammar";
+import type {
+  ChallengeCategory,
+  ChallengeCompletion,
+} from "@/types/challenge";
+import {
+  CHALLENGE_CATEGORY_GROUPS,
+  CHALLENGE_CATEGORY_LABELS,
+} from "@/types/challenge";
 
 export function HomeContent({ lang }: { lang: LanguageCode }) {
   const config = getLanguage(lang)!;
   const phraseLevels = getPhraseLevels(lang);
   const grammarLevels = getGrammarLevels(lang);
+  const challengeCategories = getChallengeCategories(lang);
+  const challengeLevels = getChallengeLevels();
   const [quizType, setQuizType] = useState<
-    "vocab" | "phrases" | "grammar"
+    "vocab" | "phrases" | "grammar" | "challenge"
   >("vocab");
+  const [challengeCategory, setChallengeCategory] =
+    useState<ChallengeCategory>("exam");
   const [selectedCount, setSelectedCount] = useState<number>(10);
   const [selectedWordLevels, setSelectedWordLevels] = useState<Level[]>([]);
   const [selectedPhraseLevels, setSelectedPhraseLevels] = useState<PhraseLevel[]>([]);
   const [selectedGrammarLevels, setSelectedGrammarLevels] = useState<Level[]>([]);
+  const [selectedChallengeLevels, setSelectedChallengeLevels] = useState<Level[]>([]);
   const [wordWrongCount, setWordWrongCount] = useState(0);
   const [phraseWrongCount, setPhraseWrongCount] = useState(0);
   const [grammarWrongCount, setGrammarWrongCount] = useState(0);
+  const [challengeWrongCount, setChallengeWrongCount] = useState(0);
   const [wordCompletion, setWordCompletion] = useState<LevelCompletion[]>([]);
   const [phraseCompletion, setPhraseCompletion] = useState<PhraseCompletion[]>([]);
   const [grammarCompletion, setGrammarCompletion] = useState<GrammarCompletion[]>([]);
@@ -53,6 +76,14 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
     percent: 0,
   });
   const [grammarOverall, setGrammarOverall] = useState({
+    mastered: 0,
+    total: 0,
+    percent: 0,
+  });
+  const [challengeCompletion, setChallengeCompletion] = useState<
+    ChallengeCompletion[]
+  >([]);
+  const [challengeOverall, setChallengeOverall] = useState({
     mastered: 0,
     total: 0,
     percent: 0,
@@ -68,7 +99,10 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
     setGrammarWrongCount(getGrammarWrongAnswers(lang).length);
     setGrammarCompletion(getGrammarCompletion(lang));
     setGrammarOverall(getGrammarOverall(lang));
-  }, [lang]);
+    setChallengeWrongCount(getChallengeWrongAnswers(challengeCategory).length);
+    setChallengeCompletion(getChallengeCompletion(challengeCategory));
+    setChallengeOverall(getChallengeOverall(challengeCategory));
+  }, [lang, challengeCategory]);
 
   const toggleWordLevel = (level: Level) => {
     setSelectedWordLevels((prev) =>
@@ -94,60 +128,84 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
     );
   };
 
+  const toggleChallengeLevel = (level: Level) => {
+    setSelectedChallengeLevels((prev) =>
+      prev.includes(level)
+        ? prev.filter((item) => item !== level)
+        : [...prev, level]
+    );
+  };
+
   const levels =
-    quizType === "grammar"
-      ? grammarLevels
-      : quizType === "phrases"
-        ? phraseLevels
-        : config.levels;
+    quizType === "challenge"
+      ? challengeLevels
+      : quizType === "grammar"
+        ? grammarLevels
+        : quizType === "phrases"
+          ? phraseLevels
+          : config.levels;
   const selectedLevels =
-    quizType === "grammar"
-      ? selectedGrammarLevels
-      : quizType === "phrases"
-        ? selectedPhraseLevels
-        : selectedWordLevels;
+    quizType === "challenge"
+      ? selectedChallengeLevels
+      : quizType === "grammar"
+        ? selectedGrammarLevels
+        : quizType === "phrases"
+          ? selectedPhraseLevels
+          : selectedWordLevels;
   const hasLevels = selectedLevels.length > 0;
   const levelsQuery = selectedLevels.join(",");
 
   const quizHref = hasLevels
-    ? quizType === "grammar"
-      ? `/${lang}/grammar/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
-      : quizType === "phrases"
-        ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
-        : `/${lang}/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+    ? quizType === "challenge"
+      ? `/ja/challenge/quiz?category=${challengeCategory}&count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+      : quizType === "grammar"
+        ? `/${lang}/grammar/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+        : quizType === "phrases"
+          ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
+          : `/${lang}/quiz?count=${selectedCount}&mode=mixed&levels=${levelsQuery}`
     : "#";
   const wrongOnlyHref = hasLevels
-    ? quizType === "grammar"
-      ? `/${lang}/grammar/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
-      : quizType === "phrases"
-        ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
-        : `/${lang}/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+    ? quizType === "challenge"
+      ? `/ja/challenge/quiz?category=${challengeCategory}&count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+      : quizType === "grammar"
+        ? `/${lang}/grammar/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+        : quizType === "phrases"
+          ? `/${lang}/phrases/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
+          : `/${lang}/quiz?count=${selectedCount}&mode=wrong-only&levels=${levelsQuery}`
     : "#";
 
   const activeWrongCount =
-    quizType === "grammar"
-      ? grammarWrongCount
-      : quizType === "phrases"
-        ? phraseWrongCount
-        : wordWrongCount;
+    quizType === "challenge"
+      ? challengeWrongCount
+      : quizType === "grammar"
+        ? grammarWrongCount
+        : quizType === "phrases"
+          ? phraseWrongCount
+          : wordWrongCount;
   const activeCompletion =
-    quizType === "grammar"
-      ? grammarCompletion
-      : quizType === "phrases"
-        ? phraseCompletion
-        : wordCompletion;
+    quizType === "challenge"
+      ? challengeCompletion
+      : quizType === "grammar"
+        ? grammarCompletion
+        : quizType === "phrases"
+          ? phraseCompletion
+          : wordCompletion;
   const activeOverall =
-    quizType === "grammar"
-      ? grammarOverall
-      : quizType === "phrases"
-        ? phraseOverall
-        : wordOverall;
+    quizType === "challenge"
+      ? challengeOverall
+      : quizType === "grammar"
+        ? grammarOverall
+        : quizType === "phrases"
+          ? phraseOverall
+          : wordOverall;
   const isLevelSelected = (level: Level | PhraseLevel) =>
-    quizType === "grammar"
-      ? selectedGrammarLevels.includes(level as Level)
-      : quizType === "phrases"
-      ? selectedPhraseLevels.includes(level as PhraseLevel)
-      : selectedWordLevels.includes(level as Level);
+    quizType === "challenge"
+      ? selectedChallengeLevels.includes(level as Level)
+      : quizType === "grammar"
+        ? selectedGrammarLevels.includes(level as Level)
+        : quizType === "phrases"
+          ? selectedPhraseLevels.includes(level as PhraseLevel)
+          : selectedWordLevels.includes(level as Level);
 
   return (
     <div className="flex flex-1 flex-col items-center justify-center px-6 py-16">
@@ -162,14 +220,16 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
             {config.homeTitle}
           </h1>
           <p className="text-sm text-muted-foreground">
-            {quizType === "grammar"
-              ? `${config.framework} grammar pattern fill-in quiz`
-              : quizType === "phrases"
-                ? "Phrases & idioms fill-in quiz"
-                : config.framework}
+            {quizType === "challenge"
+              ? "JLPT challenge banks from Jabiko"
+              : quizType === "grammar"
+                ? `${config.framework} grammar pattern fill-in quiz`
+                : quizType === "phrases"
+                  ? "Phrases & idioms fill-in quiz"
+                  : config.framework}
           </p>
           <div className="flex justify-center">
-            <div className="inline-flex items-center gap-1 rounded-full border border-border bg-card p-1">
+            <div className="inline-flex flex-wrap items-center justify-center gap-1 rounded-full border border-border bg-card p-1">
               <button
                 type="button"
                 onClick={() => setQuizType("vocab")}
@@ -203,8 +263,54 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
               >
                 Grammar
               </button>
+              {challengeCategories.length > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => setQuizType("challenge")}
+                  className={`rounded-full px-3 py-1.5 text-sm transition-colors ${
+                    quizType === "challenge"
+                      ? "bg-foreground text-background"
+                      : "text-muted-foreground hover:text-foreground"
+                  }`}
+                >
+                  Challenge
+                </button>
+              ) : null}
             </div>
           </div>
+          {quizType === "challenge" ? (
+            <div className="space-y-3">
+              {CHALLENGE_CATEGORY_GROUPS.map((group) => {
+                const categories = group.categories.filter((category) =>
+                  challengeCategories.includes(category)
+                );
+                if (categories.length === 0) return null;
+                return (
+                  <div key={group.id} className="space-y-2">
+                    <p className="text-center text-xs text-muted-foreground">
+                      {group.label}
+                    </p>
+                    <div className="flex flex-wrap justify-center gap-2">
+                      {categories.map((category) => (
+                        <button
+                          key={category}
+                          type="button"
+                          onClick={() => setChallengeCategory(category)}
+                          className={`rounded-full px-3 py-1.5 text-xs transition-colors ${
+                            challengeCategory === category
+                              ? "border border-foreground bg-foreground text-background"
+                              : "border border-border bg-card text-muted-foreground hover:text-foreground"
+                          }`}
+                        >
+                          {CHALLENGE_CATEGORY_LABELS[category]}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          ) : null}
         </header>
 
         <section className="space-y-4">
@@ -250,11 +356,13 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
                 key={level}
                 type="button"
                 onClick={() =>
-                  quizType === "grammar"
-                    ? toggleGrammarLevel(level as Level)
-                    : quizType === "phrases"
-                      ? togglePhraseLevel(level as PhraseLevel)
-                      : toggleWordLevel(level as Level)
+                  quizType === "challenge"
+                    ? toggleChallengeLevel(level as Level)
+                    : quizType === "grammar"
+                      ? toggleGrammarLevel(level as Level)
+                      : quizType === "phrases"
+                        ? togglePhraseLevel(level as PhraseLevel)
+                        : toggleWordLevel(level as Level)
                 }
                 className={`rounded-full px-4 py-2 text-sm transition-colors ${
                   isLevelSelected(level as Level | PhraseLevel)
@@ -274,11 +382,13 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
               href={quizHref}
               className="h-14 w-full rounded-2xl text-base font-normal"
             >
-              {quizType === "grammar"
-                ? "Start grammar quiz"
-                : quizType === "phrases"
-                  ? "Start phrase quiz"
-                  : "Start quiz"}
+              {quizType === "challenge"
+                ? "Start challenge quiz"
+                : quizType === "grammar"
+                  ? "Start grammar quiz"
+                  : quizType === "phrases"
+                    ? "Start phrase quiz"
+                    : "Start quiz"}
             </LinkButton>
           ) : (
             <LinkButton
@@ -286,11 +396,13 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
               aria-disabled
               className="h-14 w-full rounded-2xl text-base font-normal pointer-events-none opacity-50"
             >
-              {quizType === "grammar"
-                ? "Start grammar quiz"
-                : quizType === "phrases"
-                  ? "Start phrase quiz"
-                  : "Start quiz"}
+              {quizType === "challenge"
+                ? "Start challenge quiz"
+                : quizType === "grammar"
+                  ? "Start grammar quiz"
+                  : quizType === "phrases"
+                    ? "Start phrase quiz"
+                    : "Start quiz"}
             </LinkButton>
           )}
 
@@ -318,20 +430,24 @@ export function HomeContent({ lang }: { lang: LanguageCode }) {
 
           <LinkButton
             href={
-              quizType === "grammar"
-                ? `/${lang}/grammar/stats`
-                : quizType === "phrases"
-                  ? `/${lang}/phrases/stats`
-                  : `/${lang}/stats`
+              quizType === "challenge"
+                ? `/ja/challenge/stats?category=${challengeCategory}`
+                : quizType === "grammar"
+                  ? `/${lang}/grammar/stats`
+                  : quizType === "phrases"
+                    ? `/${lang}/phrases/stats`
+                    : `/${lang}/stats`
             }
             variant="ghost"
             className="h-12 w-full rounded-2xl text-base font-normal text-muted-foreground"
           >
-            {quizType === "grammar"
-              ? "View grammar stats"
-              : quizType === "phrases"
-                ? "View phrase stats"
-                : "View stats"}
+            {quizType === "challenge"
+              ? "View challenge stats"
+              : quizType === "grammar"
+                ? "View grammar stats"
+                : quizType === "phrases"
+                  ? "View phrase stats"
+                  : "View stats"}
           </LinkButton>
         </section>
       </div>
