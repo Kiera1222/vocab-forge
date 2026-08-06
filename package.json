@@ -16,7 +16,14 @@
     "phrases:filter": "node scripts/filter-vocab-phrases.mjs",
     "vocab:ja-grammar": "node scripts/build-japanese-grammar.mjs",
     "grammar:validate": "node scripts/validate-grammar.mjs",
-    "challenge:import": "node scripts/import-jabiko-challenge.mjs"
+    "challenge:import": "node scripts/import-jabiko-challenge.mjs",
+    "articles:build": "node scripts/build-articles.mjs",
+    "articles:de": "node scripts/build-german-articles.mjs",
+    "articles:fr": "node scripts/build-french-articles.mjs",
+    "articles:es": "node scripts/build-spanish-articles.mjs",
+    "articles:pt": "node scripts/build-portuguese-articles.mjs",
+    "articles:it": "node scripts/build-italian-articles.mjs",
+    "articles:ko": "node scripts/build-korean-articles.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",

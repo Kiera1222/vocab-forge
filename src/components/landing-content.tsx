@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { getLanguageOverallCompletion } from "@/lib/language-completion";
 import { LANGUAGES } from "@/lib/languages";
-import { getOverallCompletion } from "@/lib/storage";
 import type { LanguageCode } from "@/types/vocabulary";
 
 type CompletionMap = Record<
@@ -24,7 +24,7 @@ export function LandingContent() {
     const next = emptyCompletion();
     for (const language of LANGUAGES) {
       if (language.available) {
-        next[language.code] = getOverallCompletion(language.code);
+        next[language.code] = getLanguageOverallCompletion(language.code);
       }
     }
     setCompletion(next);

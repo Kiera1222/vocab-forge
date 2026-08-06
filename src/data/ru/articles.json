@@ -1,0 +1,458 @@
+[
+  {
+    "id": "ru-article-a1-001-q1",
+    "level": "A1",
+    "title": "Мой день",
+    "source": "ТРКИ A1 · Чтение",
+    "passage": "Здравствуйте, меня зовут Анна. Я встаю в семь часов. Завтракаю и еду на работу на автобусе. Вечером читаю книгу и ложусь спать в одиннадцать.",
+    "question": "Как Анна едет на работу?",
+    "english": "How does Anna go to work?",
+    "options": [
+      "На машине",
+      "На автобусе",
+      "Пешком",
+      "На поезде"
+    ],
+    "answers": [
+      "На автобусе"
+    ],
+    "passageEnglish": "Hello, my name is Anna. I get up at seven. I have breakfast and go to work by bus. In the evening I read a book and go to bed at eleven."
+  },
+  {
+    "id": "ru-article-a1-002-q2",
+    "level": "A1",
+    "title": "Мой день",
+    "source": "ТРКИ A1 · Чтение",
+    "passage": "Здравствуйте, меня зовут Анна. Я встаю в семь часов. Завтракаю и еду на работу на автобусе. Вечером читаю книгу и ложусь спать в одиннадцать.",
+    "question": "Что она делает вечером?",
+    "english": "What does she do in the evening?",
+    "options": [
+      "Готовит",
+      "Читает книгу",
+      "Играет в футбол",
+      "Работает"
+    ],
+    "answers": [
+      "Читает книгу"
+    ],
+    "passageEnglish": "Hello, my name is Anna. I get up at seven. I have breakfast and go to work by bus. In the evening I read a book and go to bed at eleven."
+  },
+  {
+    "id": "ru-article-a1-003-q1",
+    "level": "A1",
+    "title": "В супермаркете",
+    "source": "ТРКИ A1 · Чтение",
+    "passage": "Сегодня Иван идёт в супермаркет. Ему нужны молоко, хлеб и яблоки. Он платит картой и несёт пакет домой.",
+    "question": "Что Ивану не нужно?",
+    "english": "What does Ivan not need?",
+    "options": [
+      "Молоко",
+      "Хлеб",
+      "Яблоки",
+      "Сыр"
+    ],
+    "answers": [
+      "Сыр"
+    ],
+    "passageEnglish": "Today Ivan goes to the supermarket. He needs milk, bread, and apples. He pays by card and carries the bag home."
+  },
+  {
+    "id": "ru-article-a1-004-q2",
+    "level": "A1",
+    "title": "В супермаркете",
+    "source": "ТРКИ A1 · Чтение",
+    "passage": "Сегодня Иван идёт в супермаркет. Ему нужны молоко, хлеб и яблоки. Он платит картой и несёт пакет домой.",
+    "question": "Как он платит?",
+    "english": "How does he pay?",
+    "options": [
+      "Наличными",
+      "Картой",
+      "Чеком",
+      "Онлайн"
+    ],
+    "answers": [
+      "Картой"
+    ],
+    "passageEnglish": "Today Ivan goes to the supermarket. He needs milk, bread, and apples. He pays by card and carries the bag home."
+  },
+  {
+    "id": "ru-article-a2-005-q1",
+    "level": "A2",
+    "title": "Выходные в Москве",
+    "source": "ТРКИ A2 · Чтение",
+    "passage": "В прошлые выходные я был в Москве с сестрой. В субботу мы посетили музей. В воскресенье шёл дождь, поэтому мы пошли в кино. Вечером вернулись домой на поезде.",
+    "question": "Почему они пошли в кино в воскресенье?",
+    "english": "Why did they go to the cinema on Sunday?",
+    "options": [
+      "Потому что билеты были дешёвые",
+      "Потому что шёл дождь",
+      "Потому что была встреча",
+      "Потому что музей был закрыт"
+    ],
+    "answers": [
+      "Потому что шёл дождь"
+    ],
+    "passageEnglish": "Last weekend I was in the city with my sibling. On Saturday we visited a museum. On Sunday it rained, so we went to the cinema. In the evening we returned home by train."
+  },
+  {
+    "id": "ru-article-a2-006-q2",
+    "level": "A2",
+    "title": "Выходные в Москве",
+    "source": "ТРКИ A2 · Чтение",
+    "passage": "В прошлые выходные я был в Москве с сестрой. В субботу мы посетили музей. В воскресенье шёл дождь, поэтому мы пошли в кино. Вечером вернулись домой на поезде.",
+    "question": "Как они вернулись домой?",
+    "english": "How did they return home?",
+    "options": [
+      "На автобусе",
+      "На машине",
+      "На поезде",
+      "Пешком"
+    ],
+    "answers": [
+      "На поезде"
+    ],
+    "passageEnglish": "Last weekend I was in the city with my sibling. On Saturday we visited a museum. On Sunday it rained, so we went to the cinema. In the evening we returned home by train."
+  },
+  {
+    "id": "ru-article-a2-007-q1",
+    "level": "A2",
+    "title": "Спортивный клуб",
+    "source": "ТРКИ A2 · Чтение",
+    "passage": "С января я хожу в спортзал два раза в неделю. Сначала было трудно, но сейчас я чувствую себя лучше. На следующей неделе хочу попробовать йогу.",
+    "question": "Как часто он ходит в спортзал?",
+    "english": "How often does he go to the gym?",
+    "options": [
+      "Раз в неделю",
+      "Два раза в неделю",
+      "Каждый день",
+      "Только в субботу"
+    ],
+    "answers": [
+      "Два раза в неделю"
+    ],
+    "passageEnglish": "Since January I go to the gym twice a week. At first I was tired, but now I feel better. Next week I want to try yoga."
+  },
+  {
+    "id": "ru-article-a2-008-q2",
+    "level": "A2",
+    "title": "Спортивный клуб",
+    "source": "ТРКИ A2 · Чтение",
+    "passage": "С января я хожу в спортзал два раза в неделю. Сначала было трудно, но сейчас я чувствую себя лучше. На следующей неделе хочу попробовать йогу.",
+    "question": "Что он хочет попробовать?",
+    "english": "What does he want to try?",
+    "options": [
+      "Плавание",
+      "Йогу",
+      "Футбол",
+      "Танцы"
+    ],
+    "answers": [
+      "Йогу"
+    ],
+    "passageEnglish": "Since January I go to the gym twice a week. At first I was tired, but now I feel better. Next week I want to try yoga."
+  },
+  {
+    "id": "ru-article-b1-009-q1",
+    "level": "B1",
+    "title": "Удалённая работа",
+    "source": "ТРКИ B1 · Чтение",
+    "passage": "Всё больше компаний разрешают работать из дома. Это снижает стресс от дороги, но некоторым не хватает общения с коллегами. Эксперты рекомендуют смешанную модель.",
+    "question": "Какой недостаток упоминается?",
+    "english": "Which drawback is mentioned?",
+    "options": [
+      "Меньшая зарплата",
+      "Меньше общения с коллегами",
+      "Более длинный день",
+      "Медленный интернет"
+    ],
+    "answers": [
+      "Меньше общения с коллегами"
+    ],
+    "passageEnglish": "More and more companies allow working from home. That reduces commuting stress, but some people miss contact with colleagues. Experts recommend a hybrid model."
+  },
+  {
+    "id": "ru-article-b1-010-q2",
+    "level": "B1",
+    "title": "Удалённая работа",
+    "source": "ТРКИ B1 · Чтение",
+    "passage": "Всё больше компаний разрешают работать из дома. Это снижает стресс от дороги, но некоторым не хватает общения с коллегами. Эксперты рекомендуют смешанную модель.",
+    "question": "Что рекомендуют эксперты?",
+    "english": "What do experts recommend?",
+    "options": [
+      "Только офис",
+      "Только дом",
+      "Смешанную модель",
+      "Меньше встреч"
+    ],
+    "answers": [
+      "Смешанную модель"
+    ],
+    "passageEnglish": "More and more companies allow working from home. That reduces commuting stress, but some people miss contact with colleagues. Experts recommend a hybrid model."
+  },
+  {
+    "id": "ru-article-b1-011-q1",
+    "level": "B1",
+    "title": "Городская библиотека",
+    "source": "ТРКИ B1 · Чтение",
+    "passage": "Библиотека открыта с понедельника по пятницу с 9 до 19, в субботу с 10 до 14. Читатели могут взять до десяти книг на три недели. В следующем месяце начинается цикл чтений для подростков.",
+    "question": "Часы работы в субботу?",
+    "english": "Saturday hours?",
+    "options": [
+      "9–19",
+      "10–14",
+      "Закрыто",
+      "14–18"
+    ],
+    "answers": [
+      "10–14"
+    ],
+    "passageEnglish": "The library is open Monday to Friday from 9 to 19 and Saturdays from 10 to 14. Members can borrow up to ten books for three weeks. Next month a reading series for young people begins."
+  },
+  {
+    "id": "ru-article-b1-012-q2",
+    "level": "B1",
+    "title": "Городская библиотека",
+    "source": "ТРКИ B1 · Чтение",
+    "passage": "Библиотека открыта с понедельника по пятницу с 9 до 19, в субботу с 10 до 14. Читатели могут взять до десяти книг на три недели. В следующем месяце начинается цикл чтений для подростков.",
+    "question": "Что начинается в следующем месяце?",
+    "english": "What starts next month?",
+    "options": [
+      "Ремонт",
+      "Цикл чтений для подростков",
+      "Компьютерный курс",
+      "Ярмарка"
+    ],
+    "answers": [
+      "Цикл чтений для подростков"
+    ],
+    "passageEnglish": "The library is open Monday to Friday from 9 to 19 and Saturdays from 10 to 14. Members can borrow up to ten books for three weeks. Next month a reading series for young people begins."
+  },
+  {
+    "id": "ru-article-b2-013-q1",
+    "level": "B2",
+    "title": "Устойчивый туризм",
+    "source": "ТРКИ B2 · Чтение",
+    "passage": "Устойчивый туризм растёт по всему миру. Путешественники хотят поддерживать местный бизнес и беречь природу. Однако слово «устойчивый» иногда используют только для рекламы. Требуют более прозрачных сертификаций.",
+    "question": "Чего требуют?",
+    "english": "What is requested?",
+    "options": [
+      "Больше рекламы",
+      "Более прозрачных сертификаций",
+      "Бесплатных авиабилетов",
+      "Меньше отелей"
+    ],
+    "answers": [
+      "Более прозрачных сертификаций"
+    ],
+    "passageEnglish": "Sustainable tourism is growing worldwide. Travelers want to support local businesses and protect the environment. However, the “sustainable” label is sometimes used only for marketing. More transparent certifications are requested."
+  },
+  {
+    "id": "ru-article-b2-014-q2",
+    "level": "B2",
+    "title": "Устойчивый туризм",
+    "source": "ТРКИ B2 · Чтение",
+    "passage": "Устойчивый туризм растёт по всему миру. Путешественники хотят поддерживать местный бизнес и беречь природу. Однако слово «устойчивый» иногда используют только для рекламы. Требуют более прозрачных сертификаций.",
+    "question": "Какая проблема отмечена?",
+    "english": "What problem is noted?",
+    "options": [
+      "Нехватка туристов",
+      "Использование «устойчивый» для рекламы",
+      "Закрытые музеи",
+      "Слишком низкие цены"
+    ],
+    "answers": [
+      "Использование «устойчивый» для рекламы"
+    ],
+    "passageEnglish": "Sustainable tourism is growing worldwide. Travelers want to support local businesses and protect the environment. However, the “sustainable” label is sometimes used only for marketing. More transparent certifications are requested."
+  },
+  {
+    "id": "ru-article-b2-015-q1",
+    "level": "B2",
+    "title": "Цифровое образование",
+    "source": "ТРКИ B2 · Чтение",
+    "passage": "Цифровизация меняет школы. Платформы дают более индивидуальное обучение, но отмечают проблемы концентрации и цифровой разрыв. Обсуждают программы поддержки.",
+    "question": "Какие проблемы названы?",
+    "english": "Which problems are named?",
+    "options": [
+      "Только нехватка учителей",
+      "Концентрация и цифровой разрыв",
+      "Дорогие обеды",
+      "Короткие каникулы"
+    ],
+    "answers": [
+      "Концентрация и цифровой разрыв"
+    ],
+    "passageEnglish": "Digitization is changing classrooms. Platforms allow more personal learning, but there are also concentration problems and a digital divide. Support programs are being discussed."
+  },
+  {
+    "id": "ru-article-b2-016-q2",
+    "level": "B2",
+    "title": "Цифровое образование",
+    "source": "ТРКИ B2 · Чтение",
+    "passage": "Цифровизация меняет школы. Платформы дают более индивидуальное обучение, но отмечают проблемы концентрации и цифровой разрыв. Обсуждают программы поддержки.",
+    "question": "О чём идёт речь?",
+    "english": "What is being discussed?",
+    "options": [
+      "Форма",
+      "Программы поддержки",
+      "Более строгие оценки",
+      "Закрытие школ"
+    ],
+    "answers": [
+      "Программы поддержки"
+    ],
+    "passageEnglish": "Digitization is changing classrooms. Platforms allow more personal learning, but there are also concentration problems and a digital divide. Support programs are being discussed."
+  },
+  {
+    "id": "ru-article-c1-017-q1",
+    "level": "C1",
+    "title": "Городская мобильность",
+    "source": "ТРКИ C1 · Чтение",
+    "passage": "Из-за пробок города развивают мультимодальную мобильность: каршеринг, велодорожки и доступный транспорт. Исследования показывают: инфраструктура плюс стимулы эффективнее одних запретов. Реформы встречают сопротивление, когда затрагивают привилегии.",
+    "question": "Что эффективнее по исследованиям?",
+    "english": "What is more effective according to research?",
+    "options": [
+      "Только запреты",
+      "Инфраструктура и стимулы вместе",
+      "Больше рекламы",
+      "Только рост цен на топливо"
+    ],
+    "answers": [
+      "Инфраструктура и стимулы вместе"
+    ],
+    "passageEnglish": "Faced with growing traffic, cities promote multimodal mobility: car sharing, bike lanes, and affordable public transport. Studies show infrastructure and incentives together work better than bans alone. Reforms meet resistance when privileges are questioned."
+  },
+  {
+    "id": "ru-article-c1-018-q2",
+    "level": "C1",
+    "title": "Городская мобильность",
+    "source": "ТРКИ C1 · Чтение",
+    "passage": "Из-за пробок города развивают мультимодальную мобильность: каршеринг, велодорожки и доступный транспорт. Исследования показывают: инфраструктура плюс стимулы эффективнее одних запретов. Реформы встречают сопротивление, когда затрагивают привилегии.",
+    "question": "Почему есть сопротивление?",
+    "english": "Why is there resistance?",
+    "options": [
+      "Низкая стоимость",
+      "Затрагиваются привилегии",
+      "Нет исследований",
+      "Слишком много велосипедов"
+    ],
+    "answers": [
+      "Затрагиваются привилегии"
+    ],
+    "passageEnglish": "Faced with growing traffic, cities promote multimodal mobility: car sharing, bike lanes, and affordable public transport. Studies show infrastructure and incentives together work better than bans alone. Reforms meet resistance when privileges are questioned."
+  },
+  {
+    "id": "ru-article-c1-019-q1",
+    "level": "C1",
+    "title": "Наука и медиа",
+    "source": "ТРКИ C1 · Чтение",
+    "passage": "Ясно объяснять результаты исследований — важный навык. Соцсети ускоряют распространение, но несут упрощение и дезинформацию. Научные общества просят стандарты качества и сотрудничество с журналистами без потери строгости.",
+    "question": "Какой риск связан с соцсетями?",
+    "english": "What risk is linked to social media?",
+    "options": [
+      "Медленное распространение",
+      "Упрощение и дезинформация",
+      "Стоимость печати",
+      "Меньше читателей"
+    ],
+    "answers": [
+      "Упрощение и дезинформация"
+    ],
+    "passageEnglish": "Communicating science clearly is essential. Networks speed up dissemination but also simplification and misinformation. Scientific societies ask for quality standards and cooperation with journalists without losing rigor."
+  },
+  {
+    "id": "ru-article-c1-020-q2",
+    "level": "C1",
+    "title": "Наука и медиа",
+    "source": "ТРКИ C1 · Чтение",
+    "passage": "Ясно объяснять результаты исследований — важный навык. Соцсети ускоряют распространение, но несут упрощение и дезинформацию. Научные общества просят стандарты качества и сотрудничество с журналистами без потери строгости.",
+    "question": "Чего просят научные общества?",
+    "english": "What do scientific societies ask for?",
+    "options": [
+      "Меньше публикаций",
+      "Стандарты и сотрудничество с журналистами",
+      "Запрет соцсетей",
+      "Только внутренние отчёты"
+    ],
+    "answers": [
+      "Стандарты и сотрудничество с журналистами"
+    ],
+    "passageEnglish": "Communicating science clearly is essential. Networks speed up dissemination but also simplification and misinformation. Scientific societies ask for quality standards and cooperation with journalists without losing rigor."
+  },
+  {
+    "id": "ru-article-c2-021-q1",
+    "level": "C2",
+    "title": "Культура сомнения",
+    "source": "ТРКИ C2 · Чтение",
+    "passage": "В демократиях сомнение защищает от догматизма. Чрезмерный релятивизм, однако, может ослабить способность решать. Текст призывает серьёзно относиться к доказательствам, не требуя окончательных истин.",
+    "question": "К чему может привести чрезмерный релятивизм?",
+    "english": "What can excessive relativism lead to?",
+    "options": [
+      "К большему догматизму",
+      "К ослаблению способности решать",
+      "К росту исследований",
+      "К принудительному консенсусу"
+    ],
+    "answers": [
+      "К ослаблению способности решать"
+    ],
+    "passageEnglish": "In democracies, doubt protects against dogmatism. Extreme relativism can weaken the ability to decide. The text recommends taking evidence seriously without demanding definitive truths."
+  },
+  {
+    "id": "ru-article-c2-022-q2",
+    "level": "C2",
+    "title": "Культура сомнения",
+    "source": "ТРКИ C2 · Чтение",
+    "passage": "В демократиях сомнение защищает от догматизма. Чрезмерный релятивизм, однако, может ослабить способность решать. Текст призывает серьёзно относиться к доказательствам, не требуя окончательных истин.",
+    "question": "Какая позиция рекомендуется?",
+    "english": "Which stance is recommended?",
+    "options": [
+      "Абсолютная уверенность",
+      "Полный релятивизм",
+      "Серьёзно относиться к доказательствам без окончательных истин",
+      "Избегать сомнения"
+    ],
+    "answers": [
+      "Серьёзно относиться к доказательствам без окончательных истин"
+    ],
+    "passageEnglish": "In democracies, doubt protects against dogmatism. Extreme relativism can weaken the ability to decide. The text recommends taking evidence seriously without demanding definitive truths."
+  },
+  {
+    "id": "ru-article-c2-023-q1",
+    "level": "C2",
+    "title": "Труд и автоматизация",
+    "source": "ТРКИ C2 · Чтение",
+    "passage": "Автоматизация меняет и интеллектуальные профессии. Оптимисты ждут роста производительности; скептики подчёркивают неравенство и поляризацию. Решающим станет своевременная адаптация системы переобучения.",
+    "question": "Что будет решающим?",
+    "english": "What will be decisive?",
+    "options": [
+      "Снижение налогов",
+      "Адаптация переобучения",
+      "Запрет автоматизации",
+      "Удлинение рабочего дня"
+    ],
+    "answers": [
+      "Адаптация переобучения"
+    ],
+    "passageEnglish": "Automation is also transforming knowledge professions. Optimists expect productivity; skeptics emphasize inequality and polarization. What will be decisive is adapting continuing education in time."
+  },
+  {
+    "id": "ru-article-c2-024-q2",
+    "level": "C2",
+    "title": "Труд и автоматизация",
+    "source": "ТРКИ C2 · Чтение",
+    "passage": "Автоматизация меняет и интеллектуальные профессии. Оптимисты ждут роста производительности; скептики подчёркивают неравенство и поляризацию. Решающим станет своевременная адаптация системы переобучения.",
+    "question": "Что подчёркивают скептики?",
+    "english": "What do skeptics emphasize?",
+    "options": [
+      "Только производительность",
+      "Неравенство и поляризацию",
+      "Больше досуга",
+      "Меньше технологий"
+    ],
+    "answers": [
+      "Неравенство и поляризацию"
+    ],
+    "passageEnglish": "Automation is also transforming knowledge professions. Optimists expect productivity; skeptics emphasize inequality and polarization. What will be decisive is adapting continuing education in time."
+  }
+]

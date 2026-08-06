@@ -1,0 +1,458 @@
+[
+  {
+    "id": "ar-article-a1-001-q1",
+    "level": "A1",
+    "title": "يومي",
+    "source": "ALPT A1 · القراءة",
+    "passage": "مرحباً، اسمي سارة. أستيقظ في الساعة السابعة. أتناول الإفطار وأذهب إلى العمل بالحافلة. في المساء أقرأ كتاباً وأنام في الحادية عشرة.",
+    "question": "كيف تذهب سارة إلى العمل؟",
+    "english": "How does Sara go to work?",
+    "options": [
+      "بالسيارة",
+      "بالحافلة",
+      "مشياً",
+      "بالقطار"
+    ],
+    "answers": [
+      "بالحافلة"
+    ],
+    "passageEnglish": "Hello, my name is Sara. I wake up at seven. I have breakfast and go to work by bus. In the evening I read a book and sleep at eleven."
+  },
+  {
+    "id": "ar-article-a1-002-q2",
+    "level": "A1",
+    "title": "يومي",
+    "source": "ALPT A1 · القراءة",
+    "passage": "مرحباً، اسمي سارة. أستيقظ في الساعة السابعة. أتناول الإفطار وأذهب إلى العمل بالحافلة. في المساء أقرأ كتاباً وأنام في الحادية عشرة.",
+    "question": "ماذا تفعل في المساء؟",
+    "english": "What does she do in the evening?",
+    "options": [
+      "تطبخ",
+      "تقرأ كتاباً",
+      "تلعب كرة القدم",
+      "تعمل أكثر"
+    ],
+    "answers": [
+      "تقرأ كتاباً"
+    ],
+    "passageEnglish": "Hello, my name is Sara. I wake up at seven. I have breakfast and go to work by bus. In the evening I read a book and sleep at eleven."
+  },
+  {
+    "id": "ar-article-a1-003-q1",
+    "level": "A1",
+    "title": "في السوبرماركت",
+    "source": "ALPT A1 · القراءة",
+    "passage": "اليوم يذهب أحمد إلى السوبرماركت. يحتاج إلى حليب وخبز وتفاح. يدفع بالبطاقة ثم يعود إلى البيت.",
+    "question": "ماذا لا يحتاج أحمد؟",
+    "english": "What does Ahmad not need?",
+    "options": [
+      "حليب",
+      "خبز",
+      "تفاح",
+      "جبن"
+    ],
+    "answers": [
+      "جبن"
+    ],
+    "passageEnglish": "Today Ahmad goes to the supermarket. He needs milk, bread, and apples. He pays by card then returns home."
+  },
+  {
+    "id": "ar-article-a1-004-q2",
+    "level": "A1",
+    "title": "في السوبرماركت",
+    "source": "ALPT A1 · القراءة",
+    "passage": "اليوم يذهب أحمد إلى السوبرماركت. يحتاج إلى حليب وخبز وتفاح. يدفع بالبطاقة ثم يعود إلى البيت.",
+    "question": "كيف يدفع؟",
+    "english": "How does he pay?",
+    "options": [
+      "نقداً",
+      "بالبطاقة",
+      "بشيك",
+      "عبر الإنترنت"
+    ],
+    "answers": [
+      "بالبطاقة"
+    ],
+    "passageEnglish": "Today Ahmad goes to the supermarket. He needs milk, bread, and apples. He pays by card then returns home."
+  },
+  {
+    "id": "ar-article-a2-005-q1",
+    "level": "A2",
+    "title": "عطلة نهاية الأسبوع",
+    "source": "ALPT A2 · القراءة",
+    "passage": "في نهاية الأسبوع الماضي ذهبت مع أخي إلى المدينة. يوم السبت زرنا متحفاً. يوم الأحد أمطرت السماء فذهبنا إلى السينما. في المساء عدنا بالقطار.",
+    "question": "لماذا ذهبا إلى السينما يوم الأحد؟",
+    "english": "Why did they go to the cinema on Sunday?",
+    "options": [
+      "لأن التذاكر رخيصة",
+      "لأنها أمطرت",
+      "لأن عندهما موعداً",
+      "لأن المتحف مغلق"
+    ],
+    "answers": [
+      "لأنها أمطرت"
+    ],
+    "passageEnglish": "Last weekend I was in the city with my sibling. On Saturday we visited a museum. On Sunday it rained, so we went to the cinema. In the evening we returned home by train."
+  },
+  {
+    "id": "ar-article-a2-006-q2",
+    "level": "A2",
+    "title": "عطلة نهاية الأسبوع",
+    "source": "ALPT A2 · القراءة",
+    "passage": "في نهاية الأسبوع الماضي ذهبت مع أخي إلى المدينة. يوم السبت زرنا متحفاً. يوم الأحد أمطرت السماء فذهبنا إلى السينما. في المساء عدنا بالقطار.",
+    "question": "كيف عادا إلى البيت؟",
+    "english": "How did they return home?",
+    "options": [
+      "بالحافلة",
+      "بالسيارة",
+      "بالقطار",
+      "مشياً"
+    ],
+    "answers": [
+      "بالقطار"
+    ],
+    "passageEnglish": "Last weekend I was in the city with my sibling. On Saturday we visited a museum. On Sunday it rained, so we went to the cinema. In the evening we returned home by train."
+  },
+  {
+    "id": "ar-article-a2-007-q1",
+    "level": "A2",
+    "title": "نادي الرياضة",
+    "source": "ALPT A2 · القراءة",
+    "passage": "منذ يناير أذهب إلى النادي مرتين في الأسبوع. في البداية كنت متعباً، لكنني الآن أشعر بتحسن. الأسبوع القادم أريد تجربة اليوغا.",
+    "question": "كم مرة يذهب إلى النادي؟",
+    "english": "How often does he go to the club?",
+    "options": [
+      "مرة",
+      "مرتين في الأسبوع",
+      "كل يوم",
+      "في العطلة فقط"
+    ],
+    "answers": [
+      "مرتين في الأسبوع"
+    ],
+    "passageEnglish": "Since January I go to the gym twice a week. At first I was tired, but now I feel better. Next week I want to try yoga."
+  },
+  {
+    "id": "ar-article-a2-008-q2",
+    "level": "A2",
+    "title": "نادي الرياضة",
+    "source": "ALPT A2 · القراءة",
+    "passage": "منذ يناير أذهب إلى النادي مرتين في الأسبوع. في البداية كنت متعباً، لكنني الآن أشعر بتحسن. الأسبوع القادم أريد تجربة اليوغا.",
+    "question": "ماذا يريد أن يجرب؟",
+    "english": "What does he want to try?",
+    "options": [
+      "السباحة",
+      "اليوغا",
+      "كرة القدم",
+      "الرقص"
+    ],
+    "answers": [
+      "اليوغا"
+    ],
+    "passageEnglish": "Since January I go to the gym twice a week. At first I was tired, but now I feel better. Next week I want to try yoga."
+  },
+  {
+    "id": "ar-article-b1-009-q1",
+    "level": "B1",
+    "title": "العمل من المنزل",
+    "source": "ALPT B1 · القراءة",
+    "passage": "تسمح شركات كثيرة بالعمل من المنزل. يقلل ذلك ضغط التنقل، لكن بعض الموظفين يفتقدون التواصل مع الزملاء. ينصح الخبراء بنموذج مختلط.",
+    "question": "ما العيب المذكور؟",
+    "english": "Which drawback is mentioned?",
+    "options": [
+      "رواتب أقل",
+      "تواصل أقل مع الزملاء",
+      "ساعات أطول",
+      "إنترنت بطيء"
+    ],
+    "answers": [
+      "تواصل أقل مع الزملاء"
+    ],
+    "passageEnglish": "More and more companies allow working from home. That reduces commuting stress, but some people miss contact with colleagues. Experts recommend a hybrid model."
+  },
+  {
+    "id": "ar-article-b1-010-q2",
+    "level": "B1",
+    "title": "العمل من المنزل",
+    "source": "ALPT B1 · القراءة",
+    "passage": "تسمح شركات كثيرة بالعمل من المنزل. يقلل ذلك ضغط التنقل، لكن بعض الموظفين يفتقدون التواصل مع الزملاء. ينصح الخبراء بنموذج مختلط.",
+    "question": "بماذا ينصح الخبراء؟",
+    "english": "What do experts recommend?",
+    "options": [
+      "المكتب فقط",
+      "المنزل فقط",
+      "نموذج مختلط",
+      "اجتماعات أقل"
+    ],
+    "answers": [
+      "نموذج مختلط"
+    ],
+    "passageEnglish": "More and more companies allow working from home. That reduces commuting stress, but some people miss contact with colleagues. Experts recommend a hybrid model."
+  },
+  {
+    "id": "ar-article-b1-011-q1",
+    "level": "B1",
+    "title": "المكتبة العامة",
+    "source": "ALPT B1 · القراءة",
+    "passage": "تفتح المكتبة من الاثنين إلى الجمعة من التاسعة إلى السابعة، ويوم السبت من العاشرة إلى الثانية. يمكن للأعضاء استعارة حتى عشرة كتب لمدة ثلاثة أسابيع. الشهر القادم تبدأ سلسلة قراءات للشباب.",
+    "question": "ما أوقات السبت؟",
+    "english": "Saturday hours?",
+    "options": [
+      "9–19",
+      "10–14",
+      "مغلقة",
+      "14–18"
+    ],
+    "answers": [
+      "10–14"
+    ],
+    "passageEnglish": "The library is open Monday to Friday from 9 to 19 and Saturdays from 10 to 14. Members can borrow up to ten books for three weeks. Next month a reading series for young people begins."
+  },
+  {
+    "id": "ar-article-b1-012-q2",
+    "level": "B1",
+    "title": "المكتبة العامة",
+    "source": "ALPT B1 · القراءة",
+    "passage": "تفتح المكتبة من الاثنين إلى الجمعة من التاسعة إلى السابعة، ويوم السبت من العاشرة إلى الثانية. يمكن للأعضاء استعارة حتى عشرة كتب لمدة ثلاثة أسابيع. الشهر القادم تبدأ سلسلة قراءات للشباب.",
+    "question": "ماذا يبدأ الشهر القادم؟",
+    "english": "What starts next month?",
+    "options": [
+      "أعمال ترميم",
+      "سلسلة قراءات للشباب",
+      "دورة حاسوب",
+      "سوق"
+    ],
+    "answers": [
+      "سلسلة قراءات للشباب"
+    ],
+    "passageEnglish": "The library is open Monday to Friday from 9 to 19 and Saturdays from 10 to 14. Members can borrow up to ten books for three weeks. Next month a reading series for young people begins."
+  },
+  {
+    "id": "ar-article-b2-013-q1",
+    "level": "B2",
+    "title": "السياحة المستدامة",
+    "source": "ALPT B2 · القراءة",
+    "passage": "تنمو السياحة المستدامة عالمياً. يريد المسافرون دعم الأعمال المحلية وحماية البيئة. لكن وصف «مستدام» يُستخدم أحياناً للتسويق فقط، لذا تُطلب شهادات أكثر شفافية.",
+    "question": "ما المطلوب؟",
+    "english": "What is requested?",
+    "options": [
+      "مزيد من الإعلانات",
+      "شهادات أكثر شفافية",
+      "تذاكر طيران مجانية",
+      "فنادق أقل"
+    ],
+    "answers": [
+      "شهادات أكثر شفافية"
+    ],
+    "passageEnglish": "Sustainable tourism is growing worldwide. Travelers want to support local businesses and protect the environment. However, the “sustainable” label is sometimes used only for marketing. More transparent certifications are requested."
+  },
+  {
+    "id": "ar-article-b2-014-q2",
+    "level": "B2",
+    "title": "السياحة المستدامة",
+    "source": "ALPT B2 · القراءة",
+    "passage": "تنمو السياحة المستدامة عالمياً. يريد المسافرون دعم الأعمال المحلية وحماية البيئة. لكن وصف «مستدام» يُستخدم أحياناً للتسويق فقط، لذا تُطلب شهادات أكثر شفافية.",
+    "question": "ما المشكلة المذكورة؟",
+    "english": "What problem is mentioned?",
+    "options": [
+      "نقص السياح",
+      "استخدام «مستدام» للتسويق",
+      "إغلاق المتاحف",
+      "أسعار منخفضة جداً"
+    ],
+    "answers": [
+      "استخدام «مستدام» للتسويق"
+    ],
+    "passageEnglish": "Sustainable tourism is growing worldwide. Travelers want to support local businesses and protect the environment. However, the “sustainable” label is sometimes used only for marketing. More transparent certifications are requested."
+  },
+  {
+    "id": "ar-article-b2-015-q1",
+    "level": "B2",
+    "title": "التعليم الرقمي",
+    "source": "ALPT B2 · القراءة",
+    "passage": "يغيّر التحول الرقمي الصفوف الدراسية. تتيح المنصات تعلماً أكثر فردية، لكن هناك أيضاً مشكلات في التركيز وفجوة رقمية. يناقش المسؤولون برامج دعم.",
+    "question": "ما المشكلات المذكورة؟",
+    "english": "Which problems are mentioned?",
+    "options": [
+      "نقص المعلمين فقط",
+      "التركيز والفجوة الرقمية",
+      "وجبات غالية",
+      "عطلات قصيرة"
+    ],
+    "answers": [
+      "التركيز والفجوة الرقمية"
+    ],
+    "passageEnglish": "Digitization is changing classrooms. Platforms allow more personal learning, but there are also concentration problems and a digital divide. Support programs are being discussed."
+  },
+  {
+    "id": "ar-article-b2-016-q2",
+    "level": "B2",
+    "title": "التعليم الرقمي",
+    "source": "ALPT B2 · القراءة",
+    "passage": "يغيّر التحول الرقمي الصفوف الدراسية. تتيح المنصات تعلماً أكثر فردية، لكن هناك أيضاً مشكلات في التركيز وفجوة رقمية. يناقش المسؤولون برامج دعم.",
+    "question": "عمّ يُناقش؟",
+    "english": "What is being discussed?",
+    "options": [
+      "الزي المدرسي",
+      "برامج الدعم",
+      "درجات أشد",
+      "إغلاق المدارس"
+    ],
+    "answers": [
+      "برامج الدعم"
+    ],
+    "passageEnglish": "Digitization is changing classrooms. Platforms allow more personal learning, but there are also concentration problems and a digital divide. Support programs are being discussed."
+  },
+  {
+    "id": "ar-article-c1-017-q1",
+    "level": "C1",
+    "title": "تنقل المدن",
+    "source": "ALPT C1 · القراءة",
+    "passage": "أمام ازدحام المرور، تعتمد المدن حلولاً متعددة الأنماط: مشاركة السيارات ومسارات الدراجات ونقل عام ميسور. تشير الدراسات إلى أن البنية التحتية والحوافز معاً أنجع من الحظر وحده. تواجه الإصلاحات مقاومة عندما تُمسّ الامتيازات.",
+    "question": "ما الأكثر فعالية حسب الدراسات؟",
+    "english": "What is most effective according to studies?",
+    "options": [
+      "الحظر وحده",
+      "البنية التحتية والحوافز معاً",
+      "المزيد من الإعلان",
+      "رفع سعر الوقود وحده"
+    ],
+    "answers": [
+      "البنية التحتية والحوافز معاً"
+    ],
+    "passageEnglish": "Faced with growing traffic, cities promote multimodal mobility: car sharing, bike lanes, and affordable public transport. Studies show infrastructure and incentives together work better than bans alone. Reforms meet resistance when privileges are questioned."
+  },
+  {
+    "id": "ar-article-c1-018-q2",
+    "level": "C1",
+    "title": "تنقل المدن",
+    "source": "ALPT C1 · القراءة",
+    "passage": "أمام ازدحام المرور، تعتمد المدن حلولاً متعددة الأنماط: مشاركة السيارات ومسارات الدراجات ونقل عام ميسور. تشير الدراسات إلى أن البنية التحتية والحوافز معاً أنجع من الحظر وحده. تواجه الإصلاحات مقاومة عندما تُمسّ الامتيازات.",
+    "question": "لماذا توجد مقاومة؟",
+    "english": "Why is there resistance?",
+    "options": [
+      "تكلفة منخفضة",
+      "لأن الامتيازات تُمسّ",
+      "غياب الدراسات",
+      "كثرة الدراجات"
+    ],
+    "answers": [
+      "لأن الامتيازات تُمسّ"
+    ],
+    "passageEnglish": "Faced with growing traffic, cities promote multimodal mobility: car sharing, bike lanes, and affordable public transport. Studies show infrastructure and incentives together work better than bans alone. Reforms meet resistance when privileges are questioned."
+  },
+  {
+    "id": "ar-article-c1-019-q1",
+    "level": "C1",
+    "title": "العلم والإعلام",
+    "source": "ALPT C1 · القراءة",
+    "passage": "توضيح نتائج البحث بوضوح مهارة أساسية. تسرّع الشبكات الانتشار لكنها قد تبسّط المعلومات وتنشر الخطأ. تطالب الجمعيات العلمية بمعايير جودة والتعاون مع الصحفيين دون التخلي عن الدقة.",
+    "question": "ما خطر الشبكات؟",
+    "english": "What risk do networks pose?",
+    "options": [
+      "انتشار بطيء",
+      "التبسيط والمعلومات الخاطئة",
+      "تكاليف الطباعة",
+      "قلة القراء"
+    ],
+    "answers": [
+      "التبسيط والمعلومات الخاطئة"
+    ],
+    "passageEnglish": "Communicating science clearly is essential. Networks speed up dissemination but also simplification and misinformation. Scientific societies ask for quality standards and cooperation with journalists without losing rigor."
+  },
+  {
+    "id": "ar-article-c1-020-q2",
+    "level": "C1",
+    "title": "العلم والإعلام",
+    "source": "ALPT C1 · القراءة",
+    "passage": "توضيح نتائج البحث بوضوح مهارة أساسية. تسرّع الشبكات الانتشار لكنها قد تبسّط المعلومات وتنشر الخطأ. تطالب الجمعيات العلمية بمعايير جودة والتعاون مع الصحفيين دون التخلي عن الدقة.",
+    "question": "ماذا تطلب الجمعيات العلمية؟",
+    "english": "What do scientific societies ask for?",
+    "options": [
+      "منشورات أقل",
+      "معايير والتعاون مع الصحفيين",
+      "حظر الشبكات",
+      "تقارير داخلية فقط"
+    ],
+    "answers": [
+      "معايير والتعاون مع الصحفيين"
+    ],
+    "passageEnglish": "Communicating science clearly is essential. Networks speed up dissemination but also simplification and misinformation. Scientific societies ask for quality standards and cooperation with journalists without losing rigor."
+  },
+  {
+    "id": "ar-article-c2-021-q1",
+    "level": "C2",
+    "title": "ثقافة الشك",
+    "source": "ALPT C2 · القراءة",
+    "passage": "في الديمقراطيات يحمي الشك من الجزم. لكن النسبية المفرطة قد تضعف القدرة على القرار. يدعو النص إلى أخذ الدليل بجدية دون ادعاء حقائق نهائية.",
+    "question": "ماذا قد تسبب النسبية المفرطة؟",
+    "english": "What can excessive relativism cause?",
+    "options": [
+      "مزيد من الجزم",
+      "إضعاف القدرة على القرار",
+      "مزيد من البحث",
+      "إجماعاً قسرياً"
+    ],
+    "answers": [
+      "إضعاف القدرة على القرار"
+    ],
+    "passageEnglish": "In democracies, doubt protects against dogmatism. Extreme relativism can weaken the ability to decide. The text recommends taking evidence seriously without demanding definitive truths."
+  },
+  {
+    "id": "ar-article-c2-022-q2",
+    "level": "C2",
+    "title": "ثقافة الشك",
+    "source": "ALPT C2 · القراءة",
+    "passage": "في الديمقراطيات يحمي الشك من الجزم. لكن النسبية المفرطة قد تضعف القدرة على القرار. يدعو النص إلى أخذ الدليل بجدية دون ادعاء حقائق نهائية.",
+    "question": "ما الموقف الموصى به؟",
+    "english": "Which attitude is recommended?",
+    "options": [
+      "يقين مطلق",
+      "نسبية تامة",
+      "أخذ الدليل بجدية دون حقائق نهائية",
+      "تجنب الشك"
+    ],
+    "answers": [
+      "أخذ الدليل بجدية دون حقائق نهائية"
+    ],
+    "passageEnglish": "In democracies, doubt protects against dogmatism. Extreme relativism can weaken the ability to decide. The text recommends taking evidence seriously without demanding definitive truths."
+  },
+  {
+    "id": "ar-article-c2-023-q1",
+    "level": "C2",
+    "title": "العمل والأتمتة",
+    "source": "ALPT C2 · القراءة",
+    "passage": "تغير الأتمتة أيضاً المهن المعرفية. يتوقع المتفائلون إنتاجية أعلى، بينما يؤكد المتشككون على عدم المساواة والاستقطاب. الأمر الحاسم هو تكييف منظومة التدريب المستمر بسرعة كافية.",
+    "question": "ما الأمر الحاسم؟",
+    "english": "What is decisive?",
+    "options": [
+      "خفض الضرائب",
+      "تكييف التدريب المستمر",
+      "حظر الأتمتة",
+      "إطالة ساعات العمل"
+    ],
+    "answers": [
+      "تكييف التدريب المستمر"
+    ],
+    "passageEnglish": "Automation is also transforming knowledge professions. Optimists expect productivity; skeptics emphasize inequality and polarization. What will be decisive is adapting continuing education in time."
+  },
+  {
+    "id": "ar-article-c2-024-q2",
+    "level": "C2",
+    "title": "العمل والأتمتة",
+    "source": "ALPT C2 · القراءة",
+    "passage": "تغير الأتمتة أيضاً المهن المعرفية. يتوقع المتفائلون إنتاجية أعلى، بينما يؤكد المتشككون على عدم المساواة والاستقطاب. الأمر الحاسم هو تكييف منظومة التدريب المستمر بسرعة كافية.",
+    "question": "علامَ يؤكد المتشككون؟",
+    "english": "What do skeptics emphasize?",
+    "options": [
+      "الإنتاجية فقط",
+      "عدم المساواة والاستقطاب",
+      "مزيد من الفراغ",
+      "تكنولوجيا أقل"
+    ],
+    "answers": [
+      "عدم المساواة والاستقطاب"
+    ],
+    "passageEnglish": "Automation is also transforming knowledge professions. Optimists expect productivity; skeptics emphasize inequality and polarization. What will be decisive is adapting continuing education in time."
+  }
+]

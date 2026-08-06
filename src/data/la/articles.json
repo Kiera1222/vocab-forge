@@ -1,0 +1,458 @@
+[
+  {
+    "id": "la-article-a1-001-q1",
+    "level": "A1",
+    "title": "Dies meus",
+    "source": "LatinCert A1 · Lectio",
+    "passage": "Salve! Nomen mihi est Marcus. Septima hora surgo. Panem et aquam sumo. Ad scholam ambulo. Vespere librum lego et undecima hora dormio.",
+    "question": "Quomodo Marcus ad scholam it?",
+    "english": "How does Marcus go to school?",
+    "options": [
+      "Curru",
+      "Pedibus",
+      "Nave",
+      "Equo"
+    ],
+    "answers": [
+      "Pedibus"
+    ],
+    "passageEnglish": "Hello! My name is Marcus. I rise at the seventh hour. I take bread and water. I walk to school. In the evening I read a book and sleep at the eleventh hour."
+  },
+  {
+    "id": "la-article-a1-002-q2",
+    "level": "A1",
+    "title": "Dies meus",
+    "source": "LatinCert A1 · Lectio",
+    "passage": "Salve! Nomen mihi est Marcus. Septima hora surgo. Panem et aquam sumo. Ad scholam ambulo. Vespere librum lego et undecima hora dormio.",
+    "question": "Quid vespere facit?",
+    "english": "What does he do in the evening?",
+    "options": [
+      "Coquit",
+      "Librum legit",
+      "Ludit",
+      "Laborat"
+    ],
+    "answers": [
+      "Librum legit"
+    ],
+    "passageEnglish": "Hello! My name is Marcus. I rise at the seventh hour. I take bread and water. I walk to school. In the evening I read a book and sleep at the eleventh hour."
+  },
+  {
+    "id": "la-article-a1-003-q1",
+    "level": "A1",
+    "title": "In foro",
+    "source": "LatinCert A1 · Lectio",
+    "passage": "Hodie Lucius ad forum it. Lac, panem et mala emit. Pecunia numerata solvit. Deinde domum redit.",
+    "question": "Quid Lucius non emit?",
+    "english": "What does Lucius not buy?",
+    "options": [
+      "Lac",
+      "Panem",
+      "Mala",
+      "Caseum"
+    ],
+    "answers": [
+      "Caseum"
+    ],
+    "passageEnglish": "Today Lucius goes to the market. He buys milk, bread, and apples. He pays in cash. Then he returns home."
+  },
+  {
+    "id": "la-article-a1-004-q2",
+    "level": "A1",
+    "title": "In foro",
+    "source": "LatinCert A1 · Lectio",
+    "passage": "Hodie Lucius ad forum it. Lac, panem et mala emit. Pecunia numerata solvit. Deinde domum redit.",
+    "question": "Quomodo solvit?",
+    "english": "How does he pay?",
+    "options": [
+      "Pecunia numerata",
+      "Charta",
+      "Cheque",
+      "Per retia"
+    ],
+    "answers": [
+      "Pecunia numerata"
+    ],
+    "passageEnglish": "Today Lucius goes to the market. He buys milk, bread, and apples. He pays in cash. Then he returns home."
+  },
+  {
+    "id": "la-article-a2-005-q1",
+    "level": "A2",
+    "title": "Romae",
+    "source": "LatinCert A2 · Lectio",
+    "passage": "Priore hebdomade cum sorore Romae fui. Sabbato museum visitavimus. Die Solis pluit; itaque ad theatrum ivimus. Vespere trenó domum rediimus.",
+    "question": "Cur die Solis ad theatrum iverunt?",
+    "english": "Why did they go to the theatre on Sunday?",
+    "options": [
+      "Quia tesserae baratae erant",
+      "Quia pluit",
+      "Quia amicos convenire volebant",
+      "Quia museum clausum erat"
+    ],
+    "answers": [
+      "Quia pluit"
+    ],
+    "passageEnglish": "Last weekend I was in the city with my sibling. On Saturday we visited a museum. On Sunday it rained, so we went to the cinema. In the evening we returned home by train."
+  },
+  {
+    "id": "la-article-a2-006-q2",
+    "level": "A2",
+    "title": "Romae",
+    "source": "LatinCert A2 · Lectio",
+    "passage": "Priore hebdomade cum sorore Romae fui. Sabbato museum visitavimus. Die Solis pluit; itaque ad theatrum ivimus. Vespere trenó domum rediimus.",
+    "question": "Quomodo domum redierunt?",
+    "english": "How did they return home?",
+    "options": [
+      "Autobusi",
+      "Curru",
+      "Trenó",
+      "Pedibus"
+    ],
+    "answers": [
+      "Trenó"
+    ],
+    "passageEnglish": "Last weekend I was in the city with my sibling. On Saturday we visited a museum. On Sunday it rained, so we went to the cinema. In the evening we returned home by train."
+  },
+  {
+    "id": "la-article-a2-007-q1",
+    "level": "A2",
+    "title": "Exercitatio",
+    "source": "LatinCert A2 · Lectio",
+    "passage": "Ab Ianuario bis in hebdomada gymnasium frequento. Primis diebus fessus eram, nunc melius me habeo. Proxima hebdomada yoga temptare volo.",
+    "question": "Quotiens gymnasium frequentat?",
+    "english": "How often does he go to the gym?",
+    "options": [
+      "Semel",
+      "Bis in hebdomada",
+      "Cotidie",
+      "Tantum sabbato"
+    ],
+    "answers": [
+      "Bis in hebdomada"
+    ],
+    "passageEnglish": "Since January I go to the gym twice a week. At first I was tired, but now I feel better. Next week I want to try yoga."
+  },
+  {
+    "id": "la-article-a2-008-q2",
+    "level": "A2",
+    "title": "Exercitatio",
+    "source": "LatinCert A2 · Lectio",
+    "passage": "Ab Ianuario bis in hebdomada gymnasium frequento. Primis diebus fessus eram, nunc melius me habeo. Proxima hebdomada yoga temptare volo.",
+    "question": "Quid temptare vult?",
+    "english": "What does he want to try?",
+    "options": [
+      "Natationem",
+      "Yoga",
+      "Pediludium",
+      "Saltationem"
+    ],
+    "answers": [
+      "Yoga"
+    ],
+    "passageEnglish": "Since January I go to the gym twice a week. At first I was tired, but now I feel better. Next week I want to try yoga."
+  },
+  {
+    "id": "la-article-b1-009-q1",
+    "level": "B1",
+    "title": "Labor domi",
+    "source": "LatinCert B1 · Lectio",
+    "passage": "Plures societates laborare domi permittunt. Iter minus onerosum est, sed nonnulli colloquia cum collegis desiderant. Periti rationem mixtam suadent.",
+    "question": "Quod incommodum memoratur?",
+    "english": "Which drawback is mentioned?",
+    "options": [
+      "Minores mercedes",
+      "Minus colloquiorum cum collegis",
+      "Longiores horae",
+      "Tardum interrete"
+    ],
+    "answers": [
+      "Minus colloquiorum cum collegis"
+    ],
+    "passageEnglish": "More and more companies allow working from home. That reduces commuting stress, but some people miss contact with colleagues. Experts recommend a hybrid model."
+  },
+  {
+    "id": "la-article-b1-010-q2",
+    "level": "B1",
+    "title": "Labor domi",
+    "source": "LatinCert B1 · Lectio",
+    "passage": "Plures societates laborare domi permittunt. Iter minus onerosum est, sed nonnulli colloquia cum collegis desiderant. Periti rationem mixtam suadent.",
+    "question": "Quid periti suadent?",
+    "english": "What do experts recommend?",
+    "options": [
+      "Tantum officium",
+      "Tantum domum",
+      "Rationem mixtam",
+      "Pauciora colloquia"
+    ],
+    "answers": [
+      "Rationem mixtam"
+    ],
+    "passageEnglish": "More and more companies allow working from home. That reduces commuting stress, but some people miss contact with colleagues. Experts recommend a hybrid model."
+  },
+  {
+    "id": "la-article-b1-011-q1",
+    "level": "B1",
+    "title": "Bibliotheca",
+    "source": "LatinCert B1 · Lectio",
+    "passage": "Bibliotheca a Lunae die ad Veneris diem ab hora nona ad undevicesimam patet, Sabbato ab decima ad quartam decimam. Socii usque ad decem libros per tres hebdomadas mutuari possunt. Proximo mense circulus lectionum iuvenibus incipiet.",
+    "question": "Quae horae Sabbato?",
+    "english": "Saturday hours?",
+    "options": [
+      "9–19",
+      "10–14",
+      "Clausa",
+      "14–18"
+    ],
+    "answers": [
+      "10–14"
+    ],
+    "passageEnglish": "The library is open Monday to Friday from 9 to 19 and Saturdays from 10 to 14. Members can borrow up to ten books for three weeks. Next month a reading series for young people begins."
+  },
+  {
+    "id": "la-article-b1-012-q2",
+    "level": "B1",
+    "title": "Bibliotheca",
+    "source": "LatinCert B1 · Lectio",
+    "passage": "Bibliotheca a Lunae die ad Veneris diem ab hora nona ad undevicesimam patet, Sabbato ab decima ad quartam decimam. Socii usque ad decem libros per tres hebdomadas mutuari possunt. Proximo mense circulus lectionum iuvenibus incipiet.",
+    "question": "Quid proximo mense incipit?",
+    "english": "What starts next month?",
+    "options": [
+      "Refectio",
+      "Circulus lectionum iuvenibus",
+      "Cursus computatorius",
+      "Nundinae"
+    ],
+    "answers": [
+      "Circulus lectionum iuvenibus"
+    ],
+    "passageEnglish": "The library is open Monday to Friday from 9 to 19 and Saturdays from 10 to 14. Members can borrow up to ten books for three weeks. Next month a reading series for young people begins."
+  },
+  {
+    "id": "la-article-b2-013-q1",
+    "level": "B2",
+    "title": "Peregrinatio sustinibilis",
+    "source": "LatinCert B2 · Lectio",
+    "passage": "Peregrinatio sustinibilis crescit. Viatores negotia localia sustentare et naturam servare cupiunt. Attamen vocabulum «sustinibile» interdum solum ad mercaturam adhibetur. Certificationes apertiores poscuntur.",
+    "question": "Quid poscitur?",
+    "english": "What is requested?",
+    "options": [
+      "Plus advertisementi",
+      "Certificationes apertiores",
+      "Volatus gratuiti",
+      "Pauciora deversoria"
+    ],
+    "answers": [
+      "Certificationes apertiores"
+    ],
+    "passageEnglish": "Sustainable tourism is growing worldwide. Travelers want to support local businesses and protect the environment. However, the “sustainable” label is sometimes used only for marketing. More transparent certifications are requested."
+  },
+  {
+    "id": "la-article-b2-014-q2",
+    "level": "B2",
+    "title": "Peregrinatio sustinibilis",
+    "source": "LatinCert B2 · Lectio",
+    "passage": "Peregrinatio sustinibilis crescit. Viatores negotia localia sustentare et naturam servare cupiunt. Attamen vocabulum «sustinibile» interdum solum ad mercaturam adhibetur. Certificationes apertiores poscuntur.",
+    "question": "Quod problema notatur?",
+    "english": "What problem is noted?",
+    "options": [
+      "Inopia viatorum",
+      "Usus verbi «sustinibile» ad mercaturam",
+      "Musea clausa",
+      "Pretia nimis parva"
+    ],
+    "answers": [
+      "Usus verbi «sustinibile» ad mercaturam"
+    ],
+    "passageEnglish": "Sustainable tourism is growing worldwide. Travelers want to support local businesses and protect the environment. However, the “sustainable” label is sometimes used only for marketing. More transparent certifications are requested."
+  },
+  {
+    "id": "la-article-b2-015-q1",
+    "level": "B2",
+    "title": "Educatio digitalis",
+    "source": "LatinCert B2 · Lectio",
+    "passage": "Digitalis conversio scholas mutat. Platformae discendi personalem rationem dant, sed difficultates attentionis et inaequalitas instrumentorum quoque memorantur. De subsidiis disputatur.",
+    "question": "Quae difficultates memorantur?",
+    "english": "Which difficulties are mentioned?",
+    "options": [
+      "Inopia magistrorum sola",
+      "Attentio et inaequalitas instrumentorum",
+      "Cenae cara",
+      "Feriae breves"
+    ],
+    "answers": [
+      "Attentio et inaequalitas instrumentorum"
+    ],
+    "passageEnglish": "Digitization is changing classrooms. Platforms allow more personal learning, but there are also concentration problems and a digital divide. Support programs are being discussed."
+  },
+  {
+    "id": "la-article-b2-016-q2",
+    "level": "B2",
+    "title": "Educatio digitalis",
+    "source": "LatinCert B2 · Lectio",
+    "passage": "Digitalis conversio scholas mutat. Platformae discendi personalem rationem dant, sed difficultates attentionis et inaequalitas instrumentorum quoque memorantur. De subsidiis disputatur.",
+    "question": "De quo disputatur?",
+    "english": "What is being discussed?",
+    "options": [
+      "Vestes",
+      "Subsidia",
+      "Notae severiores",
+      "Clausura scholarum"
+    ],
+    "answers": [
+      "Subsidia"
+    ],
+    "passageEnglish": "Digitization is changing classrooms. Platforms allow more personal learning, but there are also concentration problems and a digital divide. Support programs are being discussed."
+  },
+  {
+    "id": "la-article-c1-017-q1",
+    "level": "C1",
+    "title": "Mobilitas urbana",
+    "source": "LatinCert C1 · Lectio",
+    "passage": "Crescenti frequentia vehiculorum, urbes rationes multimodales promovent: communionem curruum, vias birotariorum, publicum vecturam. Investigationes monstrant infrastructuram et incentiva coniuncta efficaciora esse quam sola interdicta. Reformationes resistunt ubi privilegia in discrimen vocantur.",
+    "question": "Quid efficacius est secundum investigationes?",
+    "english": "What is more effective according to studies?",
+    "options": [
+      "Sola interdicta",
+      "Infrastructura et incentiva coniuncta",
+      "Plus advertisementi",
+      "Sola pretia carburantis aucta"
+    ],
+    "answers": [
+      "Infrastructura et incentiva coniuncta"
+    ],
+    "passageEnglish": "Faced with growing traffic, cities promote multimodal mobility: car sharing, bike lanes, and affordable public transport. Studies show infrastructure and incentives together work better than bans alone. Reforms meet resistance when privileges are questioned."
+  },
+  {
+    "id": "la-article-c1-018-q2",
+    "level": "C1",
+    "title": "Mobilitas urbana",
+    "source": "LatinCert C1 · Lectio",
+    "passage": "Crescenti frequentia vehiculorum, urbes rationes multimodales promovent: communionem curruum, vias birotariorum, publicum vecturam. Investigationes monstrant infrastructuram et incentiva coniuncta efficaciora esse quam sola interdicta. Reformationes resistunt ubi privilegia in discrimen vocantur.",
+    "question": "Cur est resistentia?",
+    "english": "Why is there resistance?",
+    "options": [
+      "Pretium humile",
+      "Privilegia in discrimen vocantur",
+      "Desunt investigationes",
+      "Nimiae birotae"
+    ],
+    "answers": [
+      "Privilegia in discrimen vocantur"
+    ],
+    "passageEnglish": "Faced with growing traffic, cities promote multimodal mobility: car sharing, bike lanes, and affordable public transport. Studies show infrastructure and incentives together work better than bans alone. Reforms meet resistance when privileges are questioned."
+  },
+  {
+    "id": "la-article-c1-019-q1",
+    "level": "C1",
+    "title": "Scientia et media",
+    "source": "LatinCert C1 · Lectio",
+    "passage": "Clare enuntiare inventa scientifica ars necessaria est. Retia socialia diffusionem accelerant, sed etiam simplicationem et errorem ferunt. Societates scientificae normas qualitatis et cooperationem cum diurnariis poscunt, rigorositate servata.",
+    "question": "Quod periculum retibus adhaeret?",
+    "english": "What risk accompanies networks?",
+    "options": [
+      "Diffusio tarda",
+      "Simplicatio et error",
+      "Sumptus typographici",
+      "Pauciores lectores"
+    ],
+    "answers": [
+      "Simplicatio et error"
+    ],
+    "passageEnglish": "Communicating science clearly is essential. Networks speed up dissemination but also simplification and misinformation. Scientific societies ask for quality standards and cooperation with journalists without losing rigor."
+  },
+  {
+    "id": "la-article-c1-020-q2",
+    "level": "C1",
+    "title": "Scientia et media",
+    "source": "LatinCert C1 · Lectio",
+    "passage": "Clare enuntiare inventa scientifica ars necessaria est. Retia socialia diffusionem accelerant, sed etiam simplicationem et errorem ferunt. Societates scientificae normas qualitatis et cooperationem cum diurnariis poscunt, rigorositate servata.",
+    "question": "Quid societates poscunt?",
+    "english": "What do societies demand?",
+    "options": [
+      "Pauciora scripta",
+      "Normas et cooperationem cum diurnariis",
+      "Interdictum retium",
+      "Tantum relationes internas"
+    ],
+    "answers": [
+      "Normas et cooperationem cum diurnariis"
+    ],
+    "passageEnglish": "Communicating science clearly is essential. Networks speed up dissemination but also simplification and misinformation. Scientific societies ask for quality standards and cooperation with journalists without losing rigor."
+  },
+  {
+    "id": "la-article-c2-021-q1",
+    "level": "C2",
+    "title": "Cultura dubitationis",
+    "source": "LatinCert C2 · Lectio",
+    "passage": "In civitatibus democraticis dubitatio a dogmatismo tuetur. Nimis relativismus tamen facultatem decidendi debilitare potest. Textus suadet evidentiam serio accipi sine veritatibus absolutis exigendis.",
+    "question": "Quid nimis relativismus efficere potest?",
+    "english": "What can excessive relativism cause?",
+    "options": [
+      "Plus dogmatismi",
+      "Facultatem decidendi debilitare",
+      "Plus investigationis",
+      "Consensus coactus"
+    ],
+    "answers": [
+      "Facultatem decidendi debilitare"
+    ],
+    "passageEnglish": "In democracies, doubt protects against dogmatism. Extreme relativism can weaken the ability to decide. The text recommends taking evidence seriously without demanding definitive truths."
+  },
+  {
+    "id": "la-article-c2-022-q2",
+    "level": "C2",
+    "title": "Cultura dubitationis",
+    "source": "LatinCert C2 · Lectio",
+    "passage": "In civitatibus democraticis dubitatio a dogmatismo tuetur. Nimis relativismus tamen facultatem decidendi debilitare potest. Textus suadet evidentiam serio accipi sine veritatibus absolutis exigendis.",
+    "question": "Quae habitudo suadetur?",
+    "english": "Which attitude is recommended?",
+    "options": [
+      "Certitudo absoluta",
+      "Relativismus totalis",
+      "Evidentiam serio accipere sine veritatibus absolutis",
+      "Dubitationem vitare"
+    ],
+    "answers": [
+      "Evidentiam serio accipere sine veritatibus absolutis"
+    ],
+    "passageEnglish": "In democracies, doubt protects against dogmatism. Extreme relativism can weaken the ability to decide. The text recommends taking evidence seriously without demanding definitive truths."
+  },
+  {
+    "id": "la-article-c2-023-q1",
+    "level": "C2",
+    "title": "Labor et automatio",
+    "source": "LatinCert C2 · Lectio",
+    "passage": "Automatio etiam professiones scientiae mutat. Optimistae productivitatem exspectant; sceptici inaequalitatem et polarizationem exaggerant. Caput erit institutionem continuam tempestive adaptare.",
+    "question": "Quid erit caput?",
+    "english": "What will be decisive?",
+    "options": [
+      "Vectigalia minuere",
+      "Institutionem continuam adaptare",
+      "Automationem interdicere",
+      "Horas laboris extendere"
+    ],
+    "answers": [
+      "Institutionem continuam adaptare"
+    ],
+    "passageEnglish": "Automation is also transforming knowledge professions. Optimists expect productivity; skeptics emphasize inequality and polarization. What will be decisive is adapting continuing education in time."
+  },
+  {
+    "id": "la-article-c2-024-q2",
+    "level": "C2",
+    "title": "Labor et automatio",
+    "source": "LatinCert C2 · Lectio",
+    "passage": "Automatio etiam professiones scientiae mutat. Optimistae productivitatem exspectant; sceptici inaequalitatem et polarizationem exaggerant. Caput erit institutionem continuam tempestive adaptare.",
+    "question": "Quid sceptici exaggerant?",
+    "english": "What do skeptics emphasize?",
+    "options": [
+      "Solam productivitatem",
+      "Inaequalitatem et polarizationem",
+      "Plus otii",
+      "Minus technologiae"
+    ],
+    "answers": [
+      "Inaequalitatem et polarizationem"
+    ],
+    "passageEnglish": "Automation is also transforming knowledge professions. Optimists expect productivity; skeptics emphasize inequality and polarization. What will be decisive is adapting continuing education in time."
+  }
+]
