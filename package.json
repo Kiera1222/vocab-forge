@@ -23,7 +23,10 @@
     "articles:es": "node scripts/build-spanish-articles.mjs",
     "articles:pt": "node scripts/build-portuguese-articles.mjs",
     "articles:it": "node scripts/build-italian-articles.mjs",
-    "articles:ko": "node scripts/build-korean-articles.mjs"
+    "articles:ko": "node scripts/build-korean-articles.mjs",
+    "articles:ar": "node scripts/build-arabic-articles.mjs",
+    "articles:ru": "node scripts/build-russian-articles.mjs",
+    "articles:la": "node scripts/build-latin-articles.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",

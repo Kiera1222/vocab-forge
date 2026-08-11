@@ -16,7 +16,7 @@ import { spawnSync } from "node:child_process";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = join(ROOT, "src/data");
 
-// German, French, Spanish, Portuguese, Italian & Korean banks are generated separately (≥50 passages per level).
+// German, French, Spanish, Portuguese, Italian, Korean, Arabic, Russian & Latin banks are generated separately (≥50 passages per level).
 for (const [label, script] of [
   ["German", "build-german-articles.mjs"],
   ["French", "build-french-articles.mjs"],
@@ -24,6 +24,9 @@ for (const [label, script] of [
   ["Portuguese", "build-portuguese-articles.mjs"],
   ["Italian", "build-italian-articles.mjs"],
   ["Korean", "build-korean-articles.mjs"],
+  ["Arabic", "build-arabic-articles.mjs"],
+  ["Russian", "build-russian-articles.mjs"],
+  ["Latin", "build-latin-articles.mjs"],
 ]) {
   console.log(`Building ${label} article bank…`);
   const result = spawnSync(
